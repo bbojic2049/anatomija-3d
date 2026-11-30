@@ -1,0 +1,705 @@
+﻿english,latin,serbian,alt,status
+Parietal bone,Os parietale,temena kost,,confirmed
+Sinus of frontal bone,Sinus ossis frontalis,čeoni sinus,,confirmed
+Frontal bone,Os frontale,čeona kost,,confirmed
+Occipital bone,Os occipitale,potiljačna kost,,confirmed
+Sinus of sphenoid bone,Sinus ossis sphenoidei,klinasti sinus,sfenoidalni sinus,confirmed
+Sphenoid bone,Os sphenoideum,klinasta kost,sfenoidna kost,confirmed
+Temporal bone,Os temporale,slepoočna kost,temporalna kost,confirmed
+Ethmoid bone,Os ethmoideum,sitasta kost,etmoidna kost,confirmed
+Inferior nasal concha bone,Concha nasalis inferior,donja nosna školjka,,confirmed
+Lacrimal bone,Os lacrimale,suzna kost,,confirmed
+Nasal bone,Os nasale,nosna kost,,confirmed
+Maxilla,Maxilla,gornja vilica,,confirmed
+Palatine bone,Os palatinum,nepčana kost,,confirmed
+Zygomatic bone,Os zygomaticum,jabučna kost,jagodična kost,confirmed
+Mandible,Mandibula,donja vilica,,confirmed
+Hyoid bone,Os hyoideum,podjezična kost,hioidna kost,confirmed
+Malleus,Malleus,čekić,,confirmed
+Incus,Incus,nakovanj,,confirmed
+Stapes,Stapes,uzengija,stremen,confirmed
+Upper medial incisor,Dens incisivus medialis superioris,gornji centralni sekutić,gornji medijalni sekutić; gornji prvi sekutić,derived
+Upper lateral incisor,Dens incisivus lateralis superioris,gornji lateralni sekutić,gornji bočni sekutić; gornji drugi sekutić,derived
+Upper canine,Dens caninus superioris,gornji očnjak,,derived
+Lower medial incisor,Dens incisivus medialis inferioris,donji centralni sekutić,donji medijalni sekutić; donji prvi sekutić,derived
+Lower lateral incisor,Dens incisivus lateralis inferioris,donji lateralni sekutić,donji bočni sekutić; donji drugi sekutić,derived
+Lower canine,Dens caninus inferioris,donji očnjak,,derived
+Upper first premolar,Dens premolaris primus superioris,gornji prvi pretkutnjak,gornji prvi premolar,derived
+Upper second premolar,Dens premolaris secundus superioris,gornji drugi pretkutnjak,gornji drugi premolar,derived
+Upper first molar tooth,Dens molaris primus suprioris,gornji prvi kutnjak,gornji prvi molar,derived
+Upper second molar tooth,Dens molaris secundus superioris,gornji drugi kutnjak,gornji drugi molar,derived
+Lower first premolar,Dens premolaris primus inferioris,donji prvi pretkutnjak,donji prvi premolar,derived
+Lower second premolar,Dens premolaris secundus inferioris,donji drugi pretkutnjak,donji drugi premolar,derived
+Lower first molar tooth,Dens molaris primus inferioris,donji prvi kutnjak,donji prvi molar,derived
+Lower second molar tooth,Dens molaris secundus inferioris,donji drugi kutnjak,donji drugi molar,derived
+Major alar cartilage,Cartilago alaris major,velika krilna hrskavica nosa,velika alarna hrskavica,unconfirmed
+Lateral process of nasal septal cartilage,Processus lateralis cartilaginis septi nasi,spoljašnji nastavak hrskavice nosne pregrade,bočna hrskavica nosa,derived
+Nasal septal cartilage,Cartilago septi nasi,hrskavica nosne pregrade,,confirmed
+Thyroid cartilage,Cartilago thyreoidea,štitasta hrskavica,štitna hrskavica; tiroidna hrskavica,confirmed
+Cricoid cartilage,Cartilago cricoidea,prstenasta hrskavica,krikoidna hrskavica,confirmed
+Arytenoid cartilage,Cartilago arytenoidea,aritenoidna hrskavica,piramidalna hrskavica,unconfirmed
+Corniculate cartilage,Cartilago corniculata,rožičasta hrskavica,kornikulatna hrskavica; Santorinijeva hrskavica,unconfirmed
+Atlas (C1),Atlas (C1),atlas,prvi vratni pršljen,confirmed
+Vertebra C6,Vertebra cervicalis VI,šesti vratni pršljen,C6; šesti cervikalni pršljen,derived
+Vertebra C3,Vertebra cervicalis III,treći vratni pršljen,C3; treći cervikalni pršljen,derived
+Vertebra C5,Vertebra cervicalis V,peti vratni pršljen,C5; peti cervikalni pršljen,derived
+Vertebra C7,Vertebra cervicalis VII,sedmi vratni pršljen,vertebra prominens,confirmed
+Vertebra C4,Vertebra cervicalis IV,četvrti vratni pršljen,C4; četvrti cervikalni pršljen,derived
+Vertebra T2,Vertebra thoracis II,drugi grudni pršljen,T2; drugi torakalni pršljen,derived
+Vertebra T3,Vertebra thoracis III,treći grudni pršljen,T3; treći torakalni pršljen,derived
+Vertebra T4,Vertebra thoracis IV,četvrti grudni pršljen,T4; četvrti torakalni pršljen,derived
+Vertebra T5,Vertebra thoracis V,peti grudni pršljen,T5; peti torakalni pršljen,derived
+Vertebra T6,Vertebra thoracis VI,šesti grudni pršljen,T6; šesti torakalni pršljen,derived
+Vertebra T7,Vertebra thoracis VII,sedmi grudni pršljen,T7; sedmi torakalni pršljen,derived
+Vertebra T9,Vertebra thoracis IX,deveti grudni pršljen,T9; deveti torakalni pršljen,derived
+Vertebra T10,Vertebra thoracis X,deseti grudni pršljen,T10; deseti torakalni pršljen,derived
+Vertebra T11,Vertebra thoracis XI,jedanaesti grudni pršljen,T11; jedanaesti torakalni pršljen,derived
+Vertebra T12,Vertebra thoracis XII,dvanaesti grudni pršljen,T12; dvanaesti torakalni pršljen,derived
+Vertebra T8,Vertebra thoracis VIII,osmi grudni pršljen,T8; osmi torakalni pršljen,derived
+Vertebra T1,Vertebra thoracis I,prvi grudni pršljen,T1; prvi torakalni pršljen,confirmed
+Vertebra L1,Vertebra lumborum I,prvi slabinski pršljen,L1; prvi lumbalni pršljen,derived
+Vertebra L2,Vertebra lumborum II,drugi slabinski pršljen,L2; drugi lumbalni pršljen,derived
+Vertebra L4,Vertebra lumborum IV,četvrti slabinski pršljen,L4; četvrti lumbalni pršljen,derived
+Vertebra L5,Vertebra lumborum V,peti slabinski pršljen,L5; peti lumbalni pršljen,derived
+Vertebra L3,Vertebra lumborum III,treći slabinski pršljen,L3; treći lumbalni pršljen,derived
+Coccyx,Os coccygis,trtična kost,repna kost,confirmed
+Fifth rib,Quinta costa,peto rebro,,derived
+First rib,Costa prima,prvo rebro,,confirmed
+Fourth rib,Quarta costa,četvrto rebro,,derived
+Second rib,Costa secunda,drugo rebro,,derived
+Seventh rib,Septima costa,sedmo rebro,,derived
+Sixth rib,Sexta costa,šesto rebro,,derived
+Third rib,Tertia costa,treće rebro,,derived
+Eleventh rib,Undecima costa,jedanaesto rebro,,derived
+Twelfth rib,Duodecima costa,dvanaesto rebro,,derived
+Eighth rib,Octava costa,osmo rebro,,derived
+Ninth rib,Nona costa,deveto rebro,,derived
+Tenth rib,Decima costa,deseto rebro,,derived
+Manubrium of sternum,Manubrium sterni,drška grudne kosti,ručica grudne kosti; manubrijum,confirmed
+Xiphoid process,Processus xiphoideus,mačni nastavak,ksifoidni nastavak; mačasti nastavak; sabljasti nastavak,unconfirmed
+Body of sternum,Corpus sterni,telo grudne kosti,,confirmed
+Costal cartilage of first rib,Cartilago costae primae costae,rebarna hrskavica prvog rebra,hrskavica prvog rebra,derived
+Costal cartilage of second rib,Cartilago costae secundae costae,rebarna hrskavica drugog rebra,hrskavica drugog rebra,derived
+Costal cartilage of third rib,Cartilago costae tertiae costae,rebarna hrskavica trećeg rebra,hrskavica trećeg rebra,derived
+Costal cartilage of fourth rib,Cartilago costae quarti costae,rebarna hrskavica četvrtog rebra,hrskavica četvrtog rebra,derived
+Costal cartilage of fifth rib,Cartilago costae quinti costae,rebarna hrskavica petog rebra,hrskavica petog rebra,derived
+Costal cartilage of sixth rib,Cartilago costae sextae costae,rebarna hrskavica šestog rebra,hrskavica šestog rebra,derived
+Costal cartilage of seventh rib,Cartilago costae septimi costae,rebarna hrskavica sedmog rebra,hrskavica sedmog rebra,derived
+Costal cartilage of eighth rib,Cartilago costae octavae costae,rebarna hrskavica osmog rebra,hrskavica osmog rebra,derived
+Costal cartilage of tenth rib,Cartilago costae decimae costae,rebarna hrskavica desetog rebra,hrskavica desetog rebra,derived
+Costal cartilage of ninth rib,Costa cartilago nonae costae,rebarna hrskavica devetog rebra,hrskavica devetog rebra,derived
+Clavicle,Clavicula,ključna kost,ključnjača,confirmed
+Humerus,Humerus,ramena kost,ramenica; ramenjača; nadlakatna kost,confirmed
+Patella,Patella,čašica,,confirmed
+Talus,Os tali,skočna kost,gležanjska kost,confirmed
+Calcaneus,Calcaneus,petna kost,,confirmed
+Navicular bone,Os naviculare,čunasta kost,,confirmed
+Cuboid bone,Os cuboideum,kockasta kost,,confirmed
+Intermediate cuneiform bone,Os cuneiforme intermedium,srednja klinasta kost,,confirmed
+Lateral cuneiform bone,Os cuneiforme laterale,spoljašnja klinasta kost,lateralna klinasta kost,confirmed
+Medial cuneiform bone,Os cuneiforme mediale,unutrašnja klinasta kost,medijalna klinasta kost,confirmed
+First metatarsal bone,Os primum metatarsi,prva kost donožja,I metatarzalna kost,confirmed
+Fifth metatarsal bone,Os quintum metatarsi,peta kost donožja,V metatarzalna kost,confirmed
+Second metatarsal bone,Os secundum metatarsi,druga kost donožja,II metatarzalna kost,confirmed
+Third metatarsal bone,Os tertium metatarsi,treća kost donožja,III metatarzalna kost,confirmed
+Fourth metatarsal bone,Os quatum metatarsi,četvrta kost donožja,IV metatarzalna kost,confirmed
+Distal phalanx of fifth finger of foot,Phalanx distalis quintum digitorum pedis,distalni članak petog prsta stopala,distalni članak malog prsta stopala,derived
+Distal phalanx of first finger of foot,Phalanx distalis primum digitorum pedis,distalni članak prvog prsta stopala,distalni članak palca stopala,derived
+Distal phalanx of fourth finger of foot,Phalanx distalis quartum digitorum pedis,distalni članak četvrtog prsta stopala,,derived
+Distal phalanx of second finger of foot,Phalanx distalis secundum digitorum pedis,distalni članak drugog prsta stopala,,derived
+Distal phalanx of third finger of foot,Phalanx distalis tertium digitorum pedis,distalni članak trećeg prsta stopala,,derived
+Middle phalanx of second finger of foot,Phalanx media secundum digitorum pedis,srednji članak drugog prsta stopala,,derived
+Middle phalanx of third finger of foot,Phalanx media tertium digitorum pedis,srednji članak trećeg prsta stopala,,derived
+Middle phalanx of fourth finger of foot,Phalanx media quartum digitorum pedis,srednji članak četvrtog prsta stopala,,derived
+Middle phalanx of fifth finger of foot,Phalanx media quintum digitorum pedis,srednji članak petog prsta stopala,srednji članak malog prsta stopala,derived
+Proximal phalanx of first finger of foot,Phalanx proximalis primum digitorum pedis,proksimalni članak prvog prsta stopala,proksimalni članak palca stopala,derived
+Proximal phalanx of second finger of foot,Phalanx proximalis secundum digitorum pedis,proksimalni članak drugog prsta stopala,,derived
+Proximal phalanx of third finger of foot,Phalanx proximalis tertium digitorum pedis,proksimalni članak trećeg prsta stopala,,derived
+Proximal phalanx of fourth finger of foot,Phalanx proximalis quartum digitorum pedis,proksimalni članak četvrtog prsta stopala,,derived
+Proximal phalanx of fifth finger of foot,Phalanx proximalis quintum digitorum pedis,proksimalni članak petog prsta stopala,proksimalni članak malog prsta stopala,derived
+Sesamoid bones of foot,Ossa sesamoidea pedis,sezamoidne kosti stopala,,derived
+Distal phalanx of first finger of hand,Phalanx distalis primum digitorum manus,distalni članak prvog prsta šake,distalni članak palca,derived
+Distal phalanx of second finger of hand,Phalanx distalis secundum digitorum manus,distalni članak drugog prsta šake,distalni članak kažiprsta,derived
+Distal phalanx of third finger of hand,Phalanx distalis tertium digitorum manus,distalni članak trećeg prsta šake,distalni članak srednjeg prsta,derived
+Distal phalanx of fourth finger of hand,Phalanx distalis quartum digitorum manus,distalni članak četvrtog prsta šake,distalni članak domalog prsta,derived
+Distal phalanx of fifth finger of hand,Phalanx distalis quintum digitorum manus,distalni članak petog prsta šake,distalni članak malog prsta,derived
+Middle phalanx of second finger of hand,Phalanx media scundum digitorum manus,srednji članak drugog prsta šake,srednji članak kažiprsta,derived
+Middle phalanx of third finger of hand,Phalanx media tertium digitorum manus,srednji članak trećeg prsta šake,srednji članak srednjeg prsta,derived
+Middle phalanx of fourth finger of hand,Phalanx media quartum digitorum manus,srednji članak četvrtog prsta šake,srednji članak domalog prsta,derived
+Middle phalanx of fifth finger of hand,Phalanx media quintum digitorum manus,srednji članak petog prsta šake,srednji članak malog prsta,derived
+Proximal phalanx of first finger of hand,Phalanx proximalis primum digitorum manus,proksimalni članak prvog prsta šake,proksimalni članak palca,derived
+Proximal phalanx of second finger of hand,Phalanx proximalis secundum digitorum manus,proksimalni članak drugog prsta šake,proksimalni članak kažiprsta,derived
+Proximal phalanx of third finger of hand,Phalanx proximalis tertium digitorum manus,proksimalni članak trećeg prsta šake,proksimalni članak srednjeg prsta,derived
+Proximal phalanx of fourth finger of hand,Phalanx proximalis quartum digitorum manus,proksimalni članak četvrtog prsta šake,proksimalni članak domalog prsta,derived
+Proximal phalanx of fifth finger of hand,Phalanx proximalis quintum digitorum manus,proksimalni članak petog prsta šake,proksimalni članak malog prsta,derived
+First metacarpal bone,Os primum metarcapi,prva kost doručja,I metakarpalna kost,unconfirmed
+Second metacarpal bone,Os secundum metacarpi,druga kost doručja,II metakarpalna kost,unconfirmed
+Third metacarpal bone,Os tertium metacarpi,treća kost doručja,III metakarpalna kost,unconfirmed
+Fourth metacarpal bone,Os quartum metacarpi,četvrta kost doručja,IV metakarpalna kost,unconfirmed
+Fifth metacarpal bone,Os quintum metacarpi,peta kost doručja,V metakarpalna kost,unconfirmed
+Capitate bone,Os capitatum,glavičasta kost,,confirmed
+Hamate bone,Os hamatum,kukasta kost,,confirmed
+Lunate bone,Os lunatum,polumesečasta kost,,confirmed
+Pisiform bone,Os pisiforme,graškasta kost,,confirmed
+Scaphoid bone,Os scaphoideum,čunasta kost,,confirmed
+Trapezium bone,Os trapezium,trapezna kost,,confirmed
+Trapezoid bone,Os trapezoideum,trapezoidna kost,,confirmed
+Triquetrum bone,Os triquetrum,troroglja kost,troroga kost; trostrana kost,confirmed
+Axis (C2),Axis (C2),aksis,drugi vratni pršljen,confirmed
+Scapula,Scapula,lopatica,,confirmed
+Radius,Radius,žbica,,confirmed
+Ulna,Ulna,lakatna kost,laktica,confirmed
+Femur,Os femoris,butna kost,,confirmed
+Hip bone,Os coxae,karlična kost,,confirmed
+Tibia,Tibia,golenjača,golenjačna kost,confirmed
+Fibula,Fibula,lišnjača,lisnjača,confirmed
+Sacrum,Os sacrum,krsna kost,sakralna kost; krstačna kost,confirmed
+Vomer,Vomer,ralasta kost,vomer,confirmed
+Posterior cells of ethmoid bone,Cellulae posteriores ossis ethmoidei,zadnje etmoidne ćelije,zadnje ćelije sitaste kosti,derived
+Middle cells of ethmoid bone,Cellulae mediae ossis ethmoidei,srednje etmoidne ćelije,srednje ćelije sitaste kosti,derived
+Anterior cells of ethmoid bone,Cellulae anteriores ossis ethmoidei,prednje etmoidne ćelije,prednje ćelije sitaste kosti,derived
+Foramen magnum,Foramen magnum,veliki potiljačni otvor,veliki otvor; foramen magnum,confirmed
+(Canal for vertebral artery),(Canalis arteriae vertebralis),kanal kičmene arterije,kanal pršljenske arterije,derived
+(External occipital crest),(Crista occipitalis externa),spoljašnji potiljačni greben,,derived
+(Internal occipital crest),(Crista occipitalis interna),unutrašnji potiljačni greben,,derived
+(Middle clinoid process),(Processus clinoideus medius),srednji klinoidni nastavak,,derived
+(Supra-orbital notch),(Incisura supraorbitalis),nadočni usek,supraorbitalni usek; nadočni otvor (kad je zatvoren u otvor),unconfirmed
+(Vermian fossa),(Fossa vermiana),vermisna jama,jama crva malog mozga,unconfirmed
+Acromial facet,Facies articularis acromialis,natplećna zglobna površina ključne kosti,akromijalna zglobna površina,derived
+Acromial end,Extremitas acromialis,spoljašnji okrajak ključne kosti,akromijalni okrajak; natplećni okrajak,confirmed
+Angle of rib,Angulus costae,rebarni ugao,ugao rebra,confirmed
+Annular epiphysis,Epiphysis anularis,prstenasta epifiza,,unconfirmed
+Anterior arch of atlas,Arcus anterior atlantis,prednji luk atlasa,,confirmed
+Anterior clinoid process,Processus clinoideus anterior,prednji klinoidni nastavak,,derived
+Anterior limb of stapes,Crus anterius stapedis,prednji krak uzengije,,confirmed
+Anterior process of calcaneus,Processus anterior calcanei,prednji nastavak petne kosti,,derived
+Anterior process of malleus,Processus anterior mallei,prednji nastavak čekića,,derived
+Anterior tubercle of atlas,Tuberculum anterius atlantis,prednja kvržica atlasa,,derived
+Anterior tubercle of transverse process,Tuberculum anterius processus transversi,prednja kvržica poprečnog nastavka,prednja kvrga poprečnog nastavka,confirmed
+Anterolateral surface of arytenoid cartilage,Facies anterolateralis cartilaginis arytenoideae,prednje-spoljašnja strana aritenoidne hrskavice,,unconfirmed
+Apex of arytenoid cartilage,Apex cartilaginis arytenoideae,vrh aritenoidne hrskavice,vrh piramidalne hrskavice,unconfirmed
+Apex of coccyx,Apex ossis coccygis,vrh trtične kosti,,derived
+Arch of cricoid cartilage,Arcus cartilaginis cricoideae,luk prstenaste hrskavice,luk krikoidne hrskavice,derived
+Arcuate crest,Crista arcuata,lučni greben,,unconfirmed
+Articular facet for malleus,Facies articularis mallearis,zglobna površina za čekić,,derived
+Articular facet for stapes,Facies articularis stapedialis,zglobna površina za uzengiju,,derived
+Articular facet of head of malleus,Facies articularis capitis mallei,zglobna površina glave čekića,,derived
+Articular facet of head of stapes,Facies articularis capitis stapedis,zglobna površina glave uzengije,,derived
+Articular facet of tubercle of rib,Facies articularis tuberculi costae,zglobna površina kvržice rebra,,derived
+Articular facets of head of rib,Facies articulares capitis costae,zglobne površine glave rebra,,derived
+Articular surface for cuboid,Facies articularis cuboidea,zglobna površina za kockastu kost,kockasta zglobna površina petne kosti,derived
+Articular surface of arytenoid cartilage,Facies articularis cartilaginis arytenoideae,zglobna površina aritenoidne hrskavice,,unconfirmed
+Arytenoid articular surface,Facies articularis arytenoidea,aritenoidna zglobna površina prstenaste hrskavice,,unconfirmed
+Base of arytenoid cartilage,Basis cartilaginis arytenoideae,baza aritenoidne hrskavice,baza piramidalne hrskavice,unconfirmed
+Base of coccyx,Basis ossis coccygis,baza trtične kosti,,derived
+Base of mandible,Basis mandibulae,baza donje vilice,donja ivica tela donje vilice,derived
+Base of metatarsal bone,Basis ossis metatarsi,baza kosti donožja,baza metatarzalne kosti,derived
+Base of phalanx of foot,Basis phalangis pedis,baza članka prsta stopala,,derived
+Base of stapes,Basis stapedis,baza uzengije,bazalna ploča uzengije,confirmed
+Basilar part of occipital bone,Pars basilaris ossis occipitalis,bazilarni deo potiljačne kosti,,confirmed
+Body of clavicle,Corpus claviculae,telo ključne kosti,,confirmed
+Body of hyoid bone,Corpus ossis hyoidei,telo podjezične kosti,,confirmed
+Body of incus,Corpus incudis,telo nakovnja,trup nakovnja,confirmed
+Body of mandible,Corpus mandibulae,telo donje vilice,,confirmed
+Body of metatarsal bone,Corpus ossis metatarsi,telo kosti donožja,,derived
+Body of phalanx of foot,Corpus phalangis pedis,telo članka prsta stopala,,derived
+Body of rib,Corpus costae,telo rebra,,derived
+Body of sphenoid bone,Corpus ossis sphenoidei,telo klinaste kosti,telo sfenoidalne kosti,confirmed
+Body of talus,Corpus ossis tali,telo skočne kosti,,derived
+Calcaneal sulcus,Sulcus calcanei,žleb petne kosti,,derived
+Calcaneal tubercle,Tuberculum calcanei,kvržica petne kosti,,derived
+Calcaneal tuberosity,Tuber calcanei,petna kvrga,kvrga petne kosti,confirmed
+Carotid sulcus,Sulcus carotidis,karotidni žleb,,confirmed
+Cerebellar fossa,Fossa cerebellaris,malomoždana jama,jama malog mozga,unconfirmed
+Cerebral fossa,Fossa cerebralis,velikomoždana jama,jama velikog mozga,unconfirmed
+Cerebral surface of greater wing,Facies cerebralis alae majoris,moždana strana velikog krila,,derived
+Cervical vertebra,Vertebra cervicalis,vratni pršljen,,confirmed
+Chiasmatic sulcus,Sulcus chiasmaticus,hijazmatični žleb,žleb optičke hijazme; prehijazmatični žleb,unconfirmed
+Clavicular notch,Incisura clavicularis,ključni usek grudne kosti,klavikularni usek,derived
+Coccygeal horn,Cornu coccygeum,trtični rog,,derived
+Colliculus of arytenoid cartilage,Colliculus cartilaginis arytenoideae,brežuljak aritenoidne hrskavice,,unconfirmed
+Condylar canal,Canalis condylaris,kondilarni kanal,,derived
+Condylar fossa,Fossa condylaris,kondilarna jama,,derived
+Conoid tubercle,Tuberculum conoideum,konoidna kvržica,kupasta kvržica,confirmed
+Costal groove,Sulcus costae,rebarni žleb,žleb rebra,derived
+Costal notches,Incisurae costales,rebarni useci grudne kosti,,derived
+Costal part of transverse process,Pars costalis processus transversi,rebarni deo poprečnog nastavka,,derived
+Crest of head of rib,Crista capitis costae,greben glave rebra,greben na glavi rebra,confirmed
+Crest of neck of rib,Crista colli costae,greben vrata rebra,,derived
+Crown of tooth,Corona dentis,kruna zuba,krunica zuba,confirmed
+Cruciform eminence,Eminentia cruciformis,krstasto ispupčenje,krstasto uzvišenje,confirmed
+Cusp of tooth,Cuspis dentis,kvržica zuba,zubna kvržica,unconfirmed
+Digastric fossa,Fossa digastrica,digastrična jama,dvotrbušna jama,confirmed
+Distal surface of tooth,Facies distalis dentis,distalna strana zuba,,derived
+Dorsum sellae,Dorsum sellae,naslon turskog sedla,dorsum sellae; sedlasti naslon,unconfirmed
+Ethmoidal notch,Incisura ethmoidea,sitasti usek,etmoidni usek,derived
+External occipital protuberance,Protuberantia occipitalis externa,spoljašnja potiljačna kvrga,,confirmed
+Facet for calcaneonavicular part of bifurcate ligament,Facies art.. partis calcaneonavicularis ligamenti bifurcati,zglobna površina za petno-čunasti deo račvaste veze,,unconfirmed
+Facet for dens,Fovea dentis,jamica za zub aksisa,zubna jamica atlasa,derived
+Facet for plantar calcaneonavicular ligament,Facies articularis ligamenti calcaneonavicularis plantaris,zglobna površina za tabansku petno-čunastu vezu,,unconfirmed
+Foramen caecum of frontal bone,Foramen caecum ossis frontalis,slepi otvor čeone kosti,,derived
+Foramen ovale,Foramen ovale,ovalni otvor,,confirmed
+Foramen rotundum,Foramen rotundum,okrugli otvor,,confirmed
+Foramen spinosum,Foramen spinosum,trnasti otvor,spinozni otvor,unconfirmed
+Foramen transversarium,Foramen transversarium,poprečni otvor,otvor poprečnog nastavka,derived
+Fossa for lacrimal gland,Fossa glandulae lacrimalis,jama suzne žlezde,jama za suznu žlezdu,confirmed
+Frontal crest,Crista frontalis,čeoni greben,,derived
+Frontal eminence,Eminentia frontalis,čeono uzvišenje,čeona kvrga (tuber frontale),derived
+Frontal margin of greater wing,Margo frontalis alae majoris,čeona ivica velikog krila,,derived
+Frontal part of orbital margin,Pars frontalis marginis orbitalis,čeoni deo orbitalne ivice,,derived
+Genion,Genion,genion,,unconfirmed
+Glabella,Glabella,glabela,međuobrvlje,confirmed
+Gnathion,Gnathion,gnation,,confirmed
+Greater horn of hyoid bone,Cornu majus ossis hyoidei,veliki rog podjezične kosti,,confirmed
+Greater wing,Ala major,veliko krilo klinaste kosti,veliko krilo sfenoidalne kosti,confirmed
+Groove for tendon of flexor hallucis longus of talus,Sulcus tendinis flexoris longi hallucis ossis tali,žleb tetive dugog pregibača palca na skočnoj kosti,,derived
+Groove for marginal sinus,Sulcus sinus marginalis,žleb ivičnog sinusa,žleb marginalnog sinusa,unconfirmed
+Groove for occipital sinus,Sulcus sinus occipitalis,žleb potiljačnog sinusa,,derived
+Groove for spinal nerve,Sulcus nervi spinalis,žleb kičmenog živca,,derived
+Groove for subclavius muscle,Sulcus musculi subclavii,žleb potključnog mišića,,derived
+Groove for tendon of fibularis longus muscle of cuboid bone,Sulcus tendinis musculi fibularis longi ossis cuboidei,žleb tetive dugog lišnjačnog mišića na kockastoj kosti,,unconfirmed
+Groove for tendon of flexor hallucis longus of calcaneus,Sulcus tendinis flexoris longi hallucis calcanei,žleb tetive dugog pregibača palca na petnoj kosti,,derived
+Groove for transverse sinus,Sulcus sinus transversi,žleb poprečnog sinusa,,confirmed
+Groove of pterygoid hamulus,Sulcus hamuli pterygoidei,žleb pterigoidne kukice,,unconfirmed
+Handle of malleus,Manubrium mallei,držak čekića,drška čekića,confirmed
+Head of malleus,Caput mallei,glava čekića,,confirmed
+Head of metatarsal bone,Caput ossis metatarsi,glava kosti donožja,glava metatarzalne kosti,derived
+Head of phalanx of foot,Caput phalangis pedis,glava članka prsta stopala,,derived
+Head of rib,Caput costae,glava rebra,rebarna glava,confirmed
+Head of talus,Caput ossis tali,glava skočne kosti,,derived
+Hypoglossal canal,Canalis hypoglossus,kanal podjezičnog živca,hipoglosni kanal,derived
+Hypophysial fossa,Fossa hypophysialis,hipofizna jama,jama hipofize,unconfirmed
+Impression for costoclavicular ligament,Impressio ligamenti costoclavicularis,otisak rebarno-ključne veze,,unconfirmed
+Inferior articular facet of vertebra,Facies articularis inferior vertebrae,donja zglobna površina pršljena,,derived
+Inferior articular surface of atlas,Facies articularis inferior atlantis,donja zglobna površina atlasa,,derived
+Inferior horn of thyroid cartilage,Cornu inferius cartilaginis thyreoideae,donji rog štitaste hrskavice,,confirmed
+Inferior mental spine,Spina mentalis inferior,donja bradna bodlja,,derived
+Inferior nuchal line,Linea nuchalis inferior,donja potiljačna linija,donja vratna linija,derived
+Inferior thyroid notch,Incisura thyreoidea inferior,donji štitasti usek,,confirmed
+Inferior thyroid tubercle,Tuberculum thyreoideum inferius,donja štitasta kvržica,,derived
+Inferior vertebral notch,Incisura inferior vertebrae,donji pršljenski usek,,derived
+Infratemporal surface of greater wing,Facies infratemporalis alae majoris,podslepoočna strana velikog krila,infratemporalna strana velikog krila,derived
+Internal occipital protuberance,Protuberantia occipitalis interna,unutrašnja potiljačna kvrga,,confirmed
+Internal surface of squamous part of frontal bone,Facies interna squamae frontalis,unutrašnja strana čeone ljuske,,derived
+Intervertebral foramen,Foramen intervertebrale,međupršljenski otvor,,confirmed
+Intervertebral surface,Facies intervertebralis,međupršljenska strana tela pršljena,,derived
+Intrajugular process of occipital bone,Processus intrajugularis ossis occipitalis,intrajugularni nastavak potiljačne kosti,,unconfirmed
+Jugular notch of occipital bone,Incisura jugularis ossis occipitalis,jugularni usek potiljačne kosti,,derived
+Jugular process,Processus jugularis,jugularni nastavak,,confirmed
+Lamina of cricoid cartilage,Lamina cartilaginis cricoideae,ploča prstenaste hrskavice,ploča krikoidne hrskavice,derived
+Lamina of thyroid cartilage,Lamina cartilaginis thryeoideae,ploča štitaste hrskavice,,derived
+Lamina of vertebral arch,Lamina arcus vertebrae,ploča pršljenskog luka,pločica luka pršljena,confirmed
+Laryngeal prominence,Prominentia laryngea,grkljansko ispupčenje,Adamova jabučica,confirmed
+Lateral malleolar facet,Facies malleolaris lateralis,spoljašnja gležanjska površina skočne kosti,zglobna površina za spoljašnji gležanj,derived
+Lateral mass,Massa lateralis atlantis,bočna masa atlasa,pobočna masa atlasa,derived
+Lateral part of occipital bone,Pars lateralis ossis occipitalis,bočni deo potiljačne kosti,,confirmed
+Lateral part of transverse process,Pars lateralis processus transversi,bočni deo poprečnog nastavka,spoljašnji deo poprečnog nastavka,derived
+Lateral process of calcaneal tuberosity,Processus lateralis tuberis calcanei,spoljašnji nastavak petne kvrge,,derived
+Lateral process of malleus,Processus lateralis mallei,spoljašnji nastavak čekića,lateralni nastavak čekića,derived
+Lateral process of talus,Processus lateralis ossis tali,spoljašnji nastavak skočne kosti,,derived
+Lateral pterygoid plate,Lamina lateralis processus pterygoidei,spoljašnji list pterigoidnog nastavka,spoljašnji list krilastog nastavka,derived
+Lateral tubercle,Tuberculum laterale,spoljašnja kvržica zadnjeg nastavka skočne kosti,,derived
+Lenticular process of incus,Processus lenticularis incudis,lentikularni nastavak nakovnja,sočivasti nastavak nakovnja,confirmed
+Lesser horn of hyoid bone,Cornu minus ossis hyoidei,mali rog podjezične kosti,,confirmed
+Lesser wing,Ala minor,malo krilo klinaste kosti,malo krilo sfenoidalne kosti,confirmed
+Limbus of sphenoid,Limbus sphenoideus,klinasti rub,limbus sphenoidalis,unconfirmed
+Lingual surface of tooth,Facies lingualis dentis,jezična strana zuba,lingvalna strana zuba,unconfirmed
+Long limb of incus,Crus longum incudis,dugi krak nakovnja,,confirmed
+Mandibular dental arch,Arcus dentalis mandibularis,donji zubni luk,zubni luk donje vilice,unconfirmed
+(Mandibular symphysis),(Symphysis mandibulae),simfiza donje vilice,bradna simfiza,derived
+Mastoid border of occipital bone,Margo mastoideus ossis occipitalis,mastoidna ivica potiljačne kosti,,derived
+Maxillary dental arch,Arcus dentalis maxillaris,gornji zubni luk,zubni luk gornje vilice,unconfirmed
+Maxillary surface of greater wing,Facies maxillaris alae majoris,vilična strana velikog krila,maksilarna strana velikog krila,derived
+Medial malleolar facet,Facies malleolaris medialis,unutrašnja gležanjska površina skočne kosti,zglobna površina za unutrašnji gležanj,derived
+Medial process of calcaneal tuberosity,Processus medialis tuberis calcanei,unutrašnji nastavak petne kvrge,,derived
+Medial pterygoid plate,Lamina medialis processus pterygoidei,unutrašnji list pterigoidnog nastavka,unutrašnji list krilastog nastavka,confirmed
+Medial surface of arytenoid cartilage,Facies medialis cartilaginis arytenoideae,unutrašnja strana aritenoidne hrskavice,,unconfirmed
+Medial tubercle,Tuberculum mediale,unutrašnja kvržica zadnjeg nastavka skočne kosti,,derived
+Mental foramen,Foramen mentale,bradni otvor,,confirmed
+Mental protuberance,Protuberantia mentalis,bradno ispupčenje,bradna kvrga,derived
+Mental tubercle,Tuberculum mentale,bradna kvržica,,derived
+Mesial surface of tooth,Facies mesialis dentis,mezijalna strana zuba,,unconfirmed
+Middle facet for calcaneus,Facies articularis calcanea media,srednja petna zglobna površina skočne kosti,srednja zglobna površina za petnu kost,derived
+Muscular process,Processus muscularis,mišićni nastavak aritenoidne hrskavice,,unconfirmed
+Mylohyoid line,Linea mylohyoidea,milohioidna linija,,confirmed
+Nasal margin of frontal bone,Margo nasalis ossis frontalis,nosna ivica čeone kosti,,derived
+Nasal part of frontal bone,Pars nasalis ossis frontalis,nosni deo čeone kosti,,derived
+Nasal spine of frontal bone,Spina nasalis ossis frontalis,nosna bodlja čeone kosti,,derived
+Navicular articular surface,Facies articularis navicularis,zglobna površina za čunastu kost,čunasta zglobna površina skočne kosti,derived
+Neck of malleus,Collum mallei,vrat čekića,,confirmed
+Neck of rib,Collum costae,vrat rebra,,derived
+Neck of talus,Collum ossis tali,vrat skočne kosti,,derived
+Neck of tooth,Cervix dentis,vrat zuba,,confirmed
+Oblique line of mandible,Linea obliqua mandibulae,kosa linija donje vilice,,derived
+Oblique line of thyroid cartilage,Linea obliqua cartilaginis thyreoideae,kosa linija štitaste hrskavice,,confirmed
+Oblong fovea,Fovea oblonga,duguljasta jamica,,unconfirmed
+Occipital condyle,Condylus occipitalis,potiljačni kondil,,confirmed
+Occipital plane,Planum occipitale,potiljačna ravan,potiljačno polje,unconfirmed
+Occlusal surface of tooth,Facies occlusalis dentis,okluzalna strana zuba,grizna površina zuba,unconfirmed
+Opening of frontal sinus,Apertura sinus frontalis,otvor čeonog sinusa,,derived
+Optic canal,Canalis opticus,optički kanal,vidni kanal,confirmed
+Orbital part of frontal bone,Pars orbitalis ossis frontalis,orbitalni deo čeone kosti,,confirmed
+Orbital plate of frontal bone,Lamina orbitalis ossis frontalis,orbitalni list čeone kosti,orbitalna ploča čeone kosti,derived
+Orbital surface of frontal bone,Facies orbitalis ossis frontalis,orbitalna strana čeone kosti,,derived
+Orbital surface of greater wing,Facies orbitalis alae majoris,orbitalna strana velikog krila,očnična strana velikog krila,derived
+Parietal margin of frontal bone,Margo parietalis ossis frontalis,temena ivica čeone kosti,,derived
+Parietal margin of greater wing,Margo parietalis alae majoris,temena ivica velikog krila,,derived
+Pars interarticularis of vertebral arch,Pars interarticularis arcus vertebrae,međuzglobni deo luka pršljena,interartikularni deo luka pršljena; istmus,unconfirmed
+Pedicle of vertebral arch,Pediculus arcus vertebrae,koren luka pršljena,nožica luka pršljena; peteljka pršljena,confirmed
+Pharyngeal tubercle,Tuberculum pharyngeum,ždrelna kvržica,,confirmed
+Posterior arch of atlas,Arcus posterior atlantis,zadnji luk atlasa,,confirmed
+Posterior calcaneal articular facet,Facies articularis calcanea posterior,zadnja petna zglobna površina skočne kosti,zadnja zglobna površina za petnu kost,derived
+Posterior clinoid process,Processus clinoideus posterior,zadnji klinoidni nastavak,,derived
+Posterior limb of stapes,Crus posterius stapedis,zadnji krak uzengije,,confirmed
+Posterior process of talus,Processus posterior ossis tali,zadnji nastavak skočne kosti,,derived
+Posterior surface of arytenoid cartilage,Facies posterior cartilaginis arytenoideae,zadnja strana aritenoidne hrskavice,,unconfirmed
+Posterior tubercle of atlas,Tuberculum posterius atlantis,zadnja kvržica atlasa,zadnja kvrga atlasa,derived
+Posterior tubercle of transverse process,Tuberculum posterius processus transversi,zadnja kvržica poprečnog nastavka,,confirmed
+Pterygoid canal,Canalis pterygoideus,pterigoidni kanal,krilasti kanal; Vidijev kanal,derived
+Pterygoid fossa,Fossa pterygoidea,pterigoidna jama,krilasta jama,derived
+Pterygoid hamulus,Hamulus pterygoideus,pterigoidna kukica,krilasta kukica,unconfirmed
+Pterygoid notch,Incisura pterygoidea,pterigoidni usek,,derived
+Pterygoid process,Processus pterygoideus,pterigoidni nastavak,krilasti nastavak,confirmed
+Pterygospinous process,Processus pterygospinosus,pterigospinozni nastavak,,unconfirmed
+Rib,Costa,rebro,,confirmed
+Root apex,Apex radicis dentis,vrh korena zuba,,derived
+Root of tooth,Radix dentis,koren zuba,,confirmed
+Scaphoid fossa,Fossa scaphoidea,čunasta jama,,confirmed
+Sella turcica,Sella turcica,tursko sedlo,,confirmed
+Septum of frontal sinuses,Septum sinuum frontalium,pregrada čeonih sinusa,međusinusna pregrada,derived
+Septum of sphenoidal sinuses,Septum sinuum sphenoideorum,pregrada klinastih sinusa,koštana pregrada klinastih sinusa,derived
+Sphenoidal crest,Crista sphenoidea,klinasti greben,sfenoidalni greben,derived
+Sphenoidal lingula,Lingula sphenoidea,jezičak klinaste kosti,klinasti jezičak,derived
+Sphenoidal margin of frontal bone,Margo sphenoideus ossis frontalis,klinasta ivica čeone kosti,sfenoidalna ivica čeone kosti,derived
+Sphenoidal yoke,Jugum sphenoideum,klinasti jaram,jugum sphenoidale,unconfirmed
+Spine of sphenoid bone,Spina ossis sphenoidei,bodlja klinaste kosti,,derived
+Spinous process,Processus spinosus,rtni nastavak,trnasti nastavak; šiljasti nastavak,confirmed
+Squamosal margin of greater wing,Margo squamosus alae majoris,ljuskasta ivica velikog krila,,derived
+Squamous part of frontal bone,Squama frontalis,čeona ljuska,ljuska čeone kosti,derived
+Squamous part of occipital bone,Squama occipitalis,ljuska potiljačne kosti,potiljačna ljuska,confirmed
+Sternal angle,Angulus sterni,sternalni ugao,ugao grudne kosti; Lujev ugao,confirmed
+Sternal articular surface,Facies articularis sternalis,grudna zglobna površina ključne kosti,sternalna zglobna površina,derived
+Sternal end,Extremitas sternalis,unutrašnji okrajak ključne kosti,sternalni okrajak; grudni okrajak,confirmed
+Sublingual fossa,Fovea sublingualis,podjezična jama,podjezična jamica,confirmed
+Sulcus of auditory tube,Sulcus tubae auditivae,žleb slušne tube,žleb Eustahijeve tube,unconfirmed
+Superior articular facet of vertebra,Facies articularis superior vertebrae,gornja zglobna površina pršljena,,derived
+Superior articular process of vertebra,Processus articularis superior vertebrae,gornji zglobni nastavak pršljena,,confirmed
+Superior articular surface of atlas,Facies articularis superior atlantis,gornja zglobna površina atlasa,,derived
+Superior facet of talus,Facies superior ossis tali,gornja strana kolotura skočne kosti,gornja strana skočne kosti,derived
+Superior horn of thyroid cartilage,Cornu superius cartilaginis thyreoideae,gornji rog štitaste hrskavice,,confirmed
+Superior mental spine,Spina mentalis superior,gornja bradna bodlja,,derived
+Superior nuchal line,Linea nuchalis superior,gornja potiljačna linija,gornja vratna linija,confirmed
+Superior thyroid notch,Incisura thyreoidea superior,gornji štitasti usek,,confirmed
+Superior thyroid tubercle,Tuberculum thyreoideum superius,gornja štitasta kvržica,,derived
+Superior vertebral notch,Incisura superior vertebrae,gornji pršljenski usek,,derived
+Supreme nuchal line,Linea nuchalis suprema,najviša potiljačna linija,,derived
+Talar sulcus,Sulcus ossis tali,žleb skočne kosti,,derived
+Tarsal sinus,Sinus tarsi,tarzalni sinus,sinus nožja,confirmed
+Temporal line,Linea temporalis,slepoočna linija,,derived
+Temporal surface of frontal bone,Facies temporalis ossis frontalis,slepoočna strana čeone kosti,,derived
+Temporal surface of greater wing,Facies temporalis alae majoris,slepoočna strana velikog krila,,derived
+Thyroid articular surface,Facies articularis thyreoidea,štitasta zglobna površina prstenaste hrskavice,tiroidna zglobna površina,derived
+Transverse ligament tubercle,Tuberculum ligamenti transversi,kvržica poprečne veze atlasa,,derived
+Transverse process,Processus transversus,poprečni nastavak,,confirmed
+Triangular fovea,Fovea triangularis,trouglasta jamica,,unconfirmed
+Trochlea of phalanx of foot,Trochlea phalangis pedis,kolotur članka prsta stopala,,derived
+Trochlea of talus,Trochlea ossis tali,kolotur skočne kosti,valjak skočne kosti,confirmed
+Trochlear fovea,Fovea trochlearis,koloturna jamica,trohlearna jamica,unconfirmed
+Tubercle of rib,Tuberculum costae,kvržica rebra,rebarna kvržica,confirmed
+Tuberculum sellae,Tuberculum sellae,kvržica turskog sedla,,derived
+Tuberosity for coracoclavicular ligament,Tuberositas ligamenti coracoclavicularis,hrapavost kljunasto-ključne veze,,unconfirmed
+Tuberosity of cuboid bone,Tuberositas ossis cuboidei,hrapavost kockaste kosti,,unconfirmed
+Tuberosity of distal phalanx of foot,Tuberositas phalangis distalis pedis,hrapavost distalnog članka prsta stopala,ispupčenje distalnog članka,unconfirmed
+Tuberosity of navicular bone,Tuberositas ossis navicularis,hrapavost čunaste kosti,,unconfirmed
+Uncinate process of vertebra,Processus uncinatus vertebrae,kukasti nastavak pršljena,uncinatni nastavak,unconfirmed
+Uncinate process of first thoracic vertebra,(Processus uncinatus vertebrae thoracicae primae),kukasti nastavak prvog grudnog pršljena,uncinatni nastavak prvog grudnog pršljena,unconfirmed
+Vaginal process of sphenoid bone,Processus vaginalis ossis sphenoidei,vaginalni nastavak klinaste kosti,omotački nastavak,unconfirmed
+Vertebra,Vertebra,pršljen,kičmeni pršljen,confirmed
+Vertebral arch,Arcus vertebrae,luk pršljena,pršljenski luk,confirmed
+Vertebral body,Corpus vertebrae,telo pršljena,pršljensko telo,confirmed
+Vertebral foramen,Foramen vertebrale,pršljenski otvor,,derived
+Vestibular surface of tooth,Facies vestibularis dentis,vestibularna strana zuba,,unconfirmed
+Vocal process,Processus vocalis,glasni nastavak aritenoidne hrskavice,vokalni nastavak,unconfirmed
+Zygomatic margin of greater wing,Margo zygomaticus alae majoris,jabučna ivica velikog krila,,derived
+Zygomatic process of frontal bone,Processus zygomaticus ossis frontalis,jabučni nastavak čeone kosti,,derived
+Tubercle of scaphoid bone,Tuberculum ossis scaphoidei,kvržica čunaste kosti,,derived
+Tubercle of trapezium bone,Tuberculum ossis trapezii,kvržica trapezne kosti,,derived
+Hook of hamate bone,Hamulus ossis hamati,kukica kukaste kosti,,unconfirmed
+Metacarpal base,Basis ossis metacarpi,baza kosti doručja,baza metakarpalne kosti,derived
+Body of metacarpal bone,Corpus ossis metacarpi,telo kosti doručja,,derived
+Head of metacarpal bone,Caput ossis metacarpi,glava kosti doručja,glava metakarpalne kosti,derived
+Styloid process of third metacarpal bone,Processus styloideus ossis tertii metacarpi,stiloidni nastavak treće kosti doručja,,derived
+Base of phalanx of hand,Basis phalangis manus,baza članka prsta šake,,derived
+Body of phalanx of hand,Corpus phalangis manus,telo članka prsta šake,,derived
+Head of phalanx of hand,Caput phalangis manus,glava članka prsta šake,,derived
+Trochlea of phalanx of hand,Trochlea phalangis manus,kolotur članka prsta šake,,derived
+Tuberosity of distal phalanx of hand,Tuberositas phalangis distalis manus,hrapavost distalnog članka prsta šake,ispupčenje distalnog članka,unconfirmed
+Anterior articular facet of dens axis,Facies articularis anterior dentis axis,prednja zglobna površina zuba aksisa,,derived
+Apex of dens axis,Apex dentis axis,vrh zuba aksisa,vrh zuba drugog vratnog pršljena,derived
+Dens axis,Dens axis,zub aksisa,zub drugog vratnog pršljena; dens,confirmed
+Posterior articular facet of dens axis,Facies articularis posterior dentis axis,zadnja zglobna površina zuba aksisa,,derived
+Internal surface of parietal bone,Facies interna ossis parietalis,unutrašnja strana temene kosti,,derived
+External surface of parietal bone,Facies externa ossis parietalis,spoljašnja strana temene kosti,,derived
+Groove for middle meningeal artery,Sulcus arteriae meningeae mediae,žleb srednje moždanične arterije,,unconfirmed
+Superior temporal line,Linea temporalis superior,gornja slepoočna linija,,derived
+Inferior temporal line,Linea temporalis inferior,donja slepoočna linija,,derived
+Parietal eminence,Eminentia parietalis,temeno uzvišenje,temena kvrga (tuber parietale),derived
+Occipital border of parietal bone,Margo occipitalis ossis parietalis,potiljačna ivica temene kosti,zadnja ivica temene kosti,derived
+Squamosal border of parietal bone,Margo squamosus ossis parietalis,ljuskasta ivica temene kosti,donja ivica temene kosti,derived
+Sagittal border of parietal bone,Margo sagittalis ossis parietalis,sagitalna ivica temene kosti,gornja ivica temene kosti,derived
+Frontal border of parietal bone,Margo frontalis ossis parietalis,čeona ivica temene kosti,prednja ivica temene kosti,derived
+Frontal angle of parietal bone,Angulus frontalis ossis parietalis,čeoni ugao temene kosti,,derived
+Occipital angle of parietal bone,Angulus occipitalis ossis parietalis,potiljačni ugao temene kosti,,derived
+Sphenoidal angle of parietal bone,Angulus sphenoideus ossis parietalis,klinasti ugao temene kosti,sfenoidalni ugao temene kosti,derived
+Mastoid angle of parietal bone,Angulus mastoideus ossis parietalis,mastoidni ugao temene kosti,,derived
+Parietal foramen,Foramen parietale,temeni otvor,,derived
+Petrous part of temporal bone,Pars petrosa ossis temporalis,petrozni deo slepoočne kosti,piramida slepoočne kosti; stenoviti deo,confirmed
+Tympanic part of temporal bone,Pars tympanica ossis temporalis,bubni deo slepoočne kosti,timpanični deo slepoočne kosti,derived
+Squamous part of temporal bone,Pars squamosa ossis temporalis,ljuskasti deo slepoočne kosti,ljuska slepoočne kosti,derived
+Occipital margin of temporal bone,Margo occipitalis ossis temporalis,potiljačna ivica slepoočne kosti,,derived
+Mastoid process,Processus mastoideus,mastoidni nastavak,sisasti nastavak,confirmed
+Mastoid notch,Incisura mastoidea,mastoidni usek,,derived
+Apex of petrous part,Apex partis petrosae,vrh petroznog dela slepoočne kosti,vrh piramide,derived
+Anterior surface of petrous part,Facies anterior partis petrosae,prednja strana petroznog dela slepoočne kosti,prednja strana piramide,confirmed
+Arcuate eminence,Eminentia arcuata,lučno uzvišenje,,unconfirmed
+Tegmen tympani,Tegmen tympani,krov bubne duplje,gornji zid bubne duplje,unconfirmed
+Posterior surface of petrous part,Facies posterior partis petrosae,zadnja strana petroznog dela slepoočne kosti,zadnja strana piramide,confirmed
+Styloid process of temporal bone,Processus styloideus ossis temporalis,stiloidni nastavak slepoočne kosti,šiljasti nastavak,confirmed
+Trapezoid line,Linea trapezoidea,trapezoidna linija,,derived
+Sustentaculum tali,Sustentaculum tali,podupirač skočne kosti,sustentakulum tali,unconfirmed
+Groove for vertebral artery,Sulcus arteriae vertebralis,žleb kičmene arterije,,derived
+Anatomical neck of humerus,Collum anatomicum humeri,anatomski vrat ramene kosti,anatomski vrat ramenice,derived
+Anterior border of humerus,Margo anterior humeri,prednja ivica ramene kosti,,derived
+Anterolateral surface of humerus,Facies anterolateralis humeri,prednje-spoljašnja strana ramene kosti,,derived
+Anteromedial surface of humerus,Facies anteromedialis humeri,prednje-unutrašnja strana ramene kosti,,derived
+Body of humerus,Corpus humeri,telo ramene kosti,,confirmed
+Capitulum of humerus,Capitulum humeri,glavica ramene kosti,glavica ramenice,unconfirmed
+Condyle of humerus,Condylus humeri,kondil ramene kosti,zglobni deo donjeg okrajka ramenice,derived
+Coronoid fossa,Fossa coronoidea,koronoidna jama,,derived
+Crest of greater tubercle,Crista tuberculi majoris,greben velike kvržice,greben velike kvrge,derived
+Crest of lesser tubercle,Crista tuberculi minoris,greben male kvržice,greben male kvrge,derived
+Deltoid tuberosity,Tuberositas deltoidea,deltoidna hrapavost,deltoidna kvrga,unconfirmed
+Greater tubercle,Tuberculum majus,velika kvržica ramene kosti,velika kvrga ramene kosti,derived
+Groove for ulnar nerve,Sulcus nervi ulnaris,žleb lakatnog živca,žleb ulnarnog živca,unconfirmed
+Head of humerus,Caput humeri,glava ramene kosti,glava ramenice,derived
+Intertubercular sulcus,Sulcus intertubercularis,međukvržni žleb,,confirmed
+Lateral border of humerus,Margo lateralis humeri,spoljašnja ivica ramene kosti,,derived
+Lateral epicondyle of humerus,Epicondylus lateralis humeri,spoljašnji čvor ramene kosti,spoljašnji čvor ramenice; lateralni epikondil ramene kosti,confirmed
+Lateral supracondylar ridge,Crista supracondylaris lateralis crista,spoljašnji natkondilarni greben,lateralni suprakondilarni greben,unconfirmed
+Lesser tubercle,Tuberculum minus,mala kvržica ramene kosti,mala kvrga ramene kosti,derived
+Medial border of humerus,Margo medialis humeri,unutrašnja ivica ramene kosti,,derived
+Medial epicondyle of humerus,Epicondylus medialis humeri,unutrašnji čvor ramene kosti,unutrašnji čvor ramenice; medijalni epikondil ramene kosti,confirmed
+Medial supracondylar ridge,Crista supracondylaris medialis crista,unutrašnji natkondilarni greben,medijalni suprakondilarni greben,unconfirmed
+Olecranon fossa,Fossa olecrani,jama lakatnog nastavka,olekranonska jama,derived
+Posterior surface of humerus,Facies posterior humeri,zadnja strana ramene kosti,,derived
+Radial fossa,Fossa radialis,radijalna jama,žbična jama,derived
+Radial groove,Sulcus nervi radialis,žleb žbičnog živca,žleb radijalnog živca,unconfirmed
+Surgical neck of humerus,Collum chirurgicum humeri,hirurški vrat ramene kosti,hirurški vrat ramenice,confirmed
+Trochlea of humerus,Trochlea humeri,kolotur ramene kosti,trohlea ramenice,derived
+Acromial angle,Angulus acromii,ugao natplećka,akromijalni ugao,derived
+Acromion,Acromion,natplećak,akromion,confirmed
+Clavicular facet,Facies articularis clavicularis,ključna zglobna površina natplećka,klavikularna zglobna površina,derived
+Coracoid process,Processus coracoideus,kljunasti nastavak lopatice,korakoidni nastavak,confirmed
+Costal surface of scapula,Facies costalis scapulae,rebarna strana lopatice,prednja strana lopatice,derived
+Deltoid tubercle,Tuberculum deltoideum,deltoidna kvržica,,derived
+Glenoid fossa,Fossa glenoidea,čašična jama lopatice,zglobna čašica lopatice; glenoidna jama,derived
+Glenoid process of scapula,Processus glenoideus scapulae,glenoidni nastavak lopatice,,unconfirmed
+Inferior angle of scapula,Angulus inferior scapulae,donji ugao lopatice,,derived
+Infraglenoid tubercle,Tuberculum infraglenoideum,infraglenoidna kvržica,kvržica ispod zglobne čašice,unconfirmed
+Infraspinous fossa,Fossa infraspinata,podgrebena jama,potgrebena jama; infraspinatna jama,unconfirmed
+Lateral angle of scapula,Angulus lateralis scapulae,spoljašnji ugao lopatice,lateralni ugao lopatice,derived
+Lateral border of scapula,Margo lateralis scapulae,spoljašnja ivica lopatice,,derived
+Medial border of scapula,Margo medialis scapulae,unutrašnja ivica lopatice,,derived
+Neck of scapula,Collum scapulae,vrat lopatice,,derived
+Posterior surface of scapula,Facies posterior scapulae,zadnja strana lopatice,,derived
+Scapular notch,Incisura scapulae,usek lopatice,lopatični usek,derived
+Spine of scapula,Spina scapulae,greben lopatice,lopatični greben,confirmed
+Spinoglenoid notch,Incisura spinoglenoidea,spinoglenoidni usek,,unconfirmed
+Subscapular fossa,Fossa subscapularis,podlopatična jama,,unconfirmed
+Superior angle of scapula,Angulus superior scapulae,gornji ugao lopatice,,derived
+Superior border of scapula,Margo superior scapulae,gornja ivica lopatice,,derived
+Supraglenoid tubercle,Tuberculum supraglenoideum,supraglenoidna kvržica,kvržica iznad zglobne čašice,unconfirmed
+Supraspinous fossa,Fossa supraspinata,natgrebena jama,nadgrebena jama; supraspinatna jama,unconfirmed
+Anterior border of radius,Margo anterior radii,prednja ivica žbice,,confirmed
+Anterior surface of radius,Facies anterior radii,prednja strana žbice,,derived
+Articular circumference of head of radius,Circumferentia articularis capitis radii,zglobni obod glave žbice,zglobna okolina glave žbice,unconfirmed
+Articular facet of head of radius,Fovea articularis capitis radii,zglobna jamica glave žbice,,derived
+Body of radius,Corpus radii,telo žbice,,confirmed
+Carpal articular surface,Facies articularis carpea,karpalna zglobna površina žbice,zglobna površina za kosti ručja,derived
+Dorsal radial tubercle,Tuberculum dorsale radii,zadnja kvržica žbice,dorzalna kvržica žbice; Listerova kvržica,derived
+Grooves for extensor tendons,Sulci tendinum extensorum,žlebovi tetiva opružača,,derived
+Head of radius,Caput radii,glava žbice,,derived
+Interosseous border of radius,Margo interosseus radii,međukoštana ivica žbice,unutrašnja ivica žbice,derived
+Lateral surface of radius,Facies lateralis radii,spoljašnja strana žbice,,derived
+Neck of radius,Collum radii,vrat žbice,,derived
+Posterior border of radius,Margo posterior radii,zadnja ivica žbice,,confirmed
+Posterior surface of radius,Facies posterior radii,zadnja strana žbice,,derived
+Pronator tuberosity,Tuberositas pronatoria,hrapavost uvrtača,pronatorna hrapavost,unconfirmed
+Radial styloid process,Processus styloideus radii,stiloidni nastavak žbice,,derived
+Radial tuberosity,Tuberositas radii,kvrga žbice,hrapavost žbice,confirmed
+Suprastyloid crest,Crista suprastyloidea,nadstiloidni greben,suprastiloidni greben,unconfirmed
+Ulnar notch,Incisura ulnaris,ulnarni usek žbice,lakatni usek žbice,derived
+Anterior border of ulna,Margo anterior ulnae,prednja ivica lakatne kosti,,derived
+Articular circumference of head of ulna,Circumferentia articularis capitis ulnae,zglobni obod glave lakatne kosti,zglobna okolina glave laktice,unconfirmed
+Body of ulna,Corpus ulnae,telo lakatne kosti,telo laktice,derived
+Coronoid process of ulna,Processus coronoideus ulnae,koronoidni nastavak lakatne kosti,krunasti nastavak lakatne kosti,derived
+Head of ulna,Caput ulnae,glava lakatne kosti,glava laktice,derived
+Interosseous border of ulna,Margo interosseus ulnae,međukoštana ivica lakatne kosti,spoljašnja ivica lakatne kosti,derived
+Medial surface of ulna,Facies medialis ulnae,unutrašnja strana lakatne kosti,,derived
+Olecranon,Olecranon,lakatni nastavak,olekranon,confirmed
+Posterior border of ulna,Margo posterior ulnae,zadnja ivica lakatne kosti,,derived
+Posterior surface of ulna,Facies posterior ulnae,zadnja strana lakatne kosti,,derived
+Radial notch,Incisura radialis,radijalni usek lakatne kosti,žbični usek,derived
+Sublime tubercle,Tuberculum sublime,uzvišena kvržica lakatne kosti,tuberculum sublime,unconfirmed
+Supinator crest,Crista supinatoria,greben izvrtača,greben mišića izvrtača,confirmed
+Trochlear notch,Incisura trochlearis,koloturni usek lakatne kosti,trohlearni usek,unconfirmed
+Tuberosity of ulna,Tuberositas ulnae,hrapavost lakatne kosti,kvrga lakatne kosti,unconfirmed
+Ulnar styloid process,Processus styloideus ulnae,stiloidni nastavak lakatne kosti,,derived
+Body of femur,Corpus ossis femoris,telo butne kosti,,confirmed
+(Third trochanter),(Trochanter tertius),treći trohanter,,derived
+Adductor tubercle,Tuberculum adductorium,aduktorska kvržica,kvržica privodioca,derived
+Fovea for ligament of head of femur,Fovea capitis ossis femoris,jamica glave butne kosti,,confirmed
+Gluteal tuberosity,Tuberositas glutea,glutealna hrapavost,sedalna hrapavost; glutealna kvrga,unconfirmed
+Greater trochanter,Trochanter major,veliki trohanter,velika kvrga butne kosti; veliki obrtač,confirmed
+Groove for popliteus muscle,Sulcus popliteus,žleb zatkolenog mišića,žleb za popliteus,derived
+Head of femur,Caput ossis femoris,glava butne kosti,glavica butne kosti,confirmed
+Intercondylar fossa,Fossa intercondylaris,međukondilarna jama,interkondilarna jama,derived
+Intercondylar line,Linea intercondylaris,međukondilarna linija,interkondilarna linija,derived
+Intertrochanteric crest,Crista intertrochanterica,intertrohanterni greben,međutrohanterni greben; međukvržni greben,confirmed
+Intertrochanteric line,Linea intertrochanterica,intertrohanterna linija,međutrohanterna linija,confirmed
+Lateral condyle of femur,Condylus lateralis femoris,spoljašnji kondil butne kosti,lateralni kondil butne kosti,confirmed
+Lateral epicondyle of femur,Epicondylus lateralis ossis femoris,spoljašnji epikondil butne kosti,spoljašnji čvor butne kosti; lateralni epikondil,derived
+Lateral supracondylar line,Linea supracondylaris lateralis,spoljašnja natkondilarna linija,lateralna suprakondilarna linija,unconfirmed
+Lesser trochanter,Trochanter minor,mali trohanter,mala kvrga butne kosti; mali obrtač,confirmed
+Linea aspera,Linea aspera,hrapava linija,,confirmed
+Medial condyle of femur,Condylus medialis ossis femoris,unutrašnji kondil butne kosti,medijalni kondil butne kosti,confirmed
+Medial epicondyle of femur,Epicondylus medialis ossis femoris,unutrašnji epikondil butne kosti,unutrašnji čvor butne kosti; medijalni epikondil,derived
+Medial supracondylar line,Linea supracondylaris medialis,unutrašnja natkondilarna linija,medijalna suprakondilarna linija,unconfirmed
+Neck of femur,Collum ossis femoris,vrat butne kosti,,confirmed
+Patellar surface of femur,Facies patellaris ossis femoris,čašična površina butne kosti,čašično polje; patelarna površina,derived
+Pectineal line of femur,Linea pectinea,češljasta linija,pektinealna linija,unconfirmed
+Quadrate tubercle,Tuberculum quadratum,četvrtasta kvržica,,unconfirmed
+Trochanteric fossa,Fossa trochanterica,trohanterna jama,,derived
+Popliteal surface of femur,Facies poplitea ossis femoris,zatkolena strana butne kosti,zatkolena površina butne kosti,derived
+Acetabular fossa,Fossa acetabuli,jama acetabuluma,acetabularna jama; dno acetabuluma,derived
+Acetabular margin,Margo acetabuli,ivica acetabuluma,acetabularna ivica,derived
+Acetabular notch,Incisura acetabuli,usek acetabuluma,acetabularni usek; čašični usek,confirmed
+Acetabulum,Acetabulum,zglobna čašica,acetabulum; čašica karlične kosti,confirmed
+Ala of ilium,Ala ossis ilium,krilo bedrene kosti,bedreno krilo; ilijačno krilo,derived
+Anterior gluteal line,Linea glutea anterior,prednja glutealna linija,prednja sedalna linija,unconfirmed
+Anterior inferior iliac spine,Spina iliaca anterior inferior,prednja donja bedrena bodlja,,derived
+Anterior obturator tubercle,Tuberculum obturatorium anterius,prednja zaporna kvržica,prednja obturatorna kvržica,derived
+Anterior superior iliac spine,Spina iliaca anterior superior,prednja gornja bedrena bodlja,prednjogornja bedrena bodlja,confirmed
+Arcuate line of ilium,Linea arcuata ossis ilium,lučna linija bedrene kosti,,unconfirmed
+Auricular surface of ilium,Facies auricularis ossis ilium,ušna zglobna površina bedrene kosti,aurikularna površina bedrene kosti,unconfirmed
+Body of ilium,Corpus ossis ilium,telo bedrene kosti,,derived
+Body of ischium,Corpus ossis ischii,telo sedalne kosti,,derived
+Body of pubis,Corpus ossis pubis,telo preponske kosti,,derived
+Greater sciatic foramen,Foramen ischiadicum majus,veliki sedalni otvor,,confirmed
+Greater sciatic notch,Incisura ischiadica major,veliki sedalni usek,,derived
+Iliac fossa,Fossa iliaca,bedrena jama,,derived
+Iliac tubercle,Tuberculum iliacum,bedrena kvržica,,derived
+Iliac tuberosity,Tuberositas iliaca,bedrena hrapavost,,unconfirmed
+Iliopubic eminence,Eminentia iliopubica,bedreno-preponsko uzvišenje,iliopubično uzvišenje,derived
+Ilium,Os ilium,bedrena kost,bedrenjača,confirmed
+Inferior gluteal line,Linea glutea inferior,donja glutealna linija,donja sedalna linija,unconfirmed
+Inferior pubic ramus,Ramus inferior ossis pubis,donja grana preponske kosti,,derived
+Inner lip of iliac crest,Labium internum cristae iliacae,unutrašnja usna bedrenog grebena,,derived
+Intermediate zone,Linea intermedia,srednja linija bedrenog grebena,intermedijarna linija,derived
+Ischial spine,Spina ischiadica,sedalna bodlja,,confirmed
+Ischial tuberosity,Tuber ischiadicum,sedalna kvrga,,derived
+Ischiopubic ramus,Ramus ischiopubicus,sedalno-preponska grana,ishiopubična grana,derived
+Ischium,Os ischii,sedalna kost,sedališna kost,confirmed
+Lesser sciatic foramen,Foramen ischiadicum minus,mali sedalni otvor,,confirmed
+Lesser sciatic notch,Incisura ischiadica minor,mali sedalni usek,,derived
+Lunate surface,Facies lunata,polumesečasta zglobna površina,polumesečasta površina zglobne čašice,confirmed
+Obturator crest,Crista obturatoria,zaporni greben,obturatorni greben,derived
+Obturator foramen,Foramen obturatum,zaporni otvor,veliki zaporni otvor; obturatorni otvor,confirmed
+Obturator groove,Sulcus obturatorius,zaporni žleb,,derived
+Outer lip of iliac crest,Labium externum cristae iliacae,spoljašnja usna bedrenog grebena,,confirmed
+Pecten pubis,Pecten ossis pubis,češalj preponske kosti,preponski češalj,unconfirmed
+Posterior gluteal line,Linea glutea posterior,zadnja glutealna linija,zadnja sedalna linija,unconfirmed
+Posterior inferior iliac spine,Spina iliaca posterior inferior,zadnja donja bedrena bodlja,,derived
+(Posterior obturator tubercle),(Tuberculum obturatorium posterius),zadnja zaporna kvržica,zadnja obturatorna kvržica,derived
+Posterior superior iliac spine,Spina iliaca posterior superior,zadnja gornja bedrena bodlja,,derived
+Pubic crest,Crista pubica,preponski greben,,derived
+Pubic tubercle,Tuberculum pubicum,preponska kvržica,,derived
+Pubis,Os pubis,preponska kost,stidna kost,confirmed
+Ramus of ischium,Ramus ossis ischii,grana sedalne kosti,,derived
+Sacropelvic surface of ilium,Facies sacropelvica ossis ilium,krsno-karlična strana bedrene kosti,sakropelvična strana,derived
+Superior pubic ramus,Ramus superior ossis pubis,gornja grana preponske kosti,gornja pubična grana,derived
+Supra-acetabular groove,Sulcus supraacetabularis,natčašični žleb,supraacetabularni žleb,unconfirmed
+Symphysial surface of pubis,Facies symphysialis ossis pubis,simfizna strana preponske kosti,simfizna površina,derived
+Gluteal surface of ilium,Facies glutea ossis ilium,glutealna strana bedrene kosti,sedalna strana; spoljašnja strana krila bedrene kosti,unconfirmed
+Iliac crest,Crista iliaca,bedreni greben,greben bedrene kosti; karlični greben; ilijačni greben,confirmed
+Anterior border of tibia,Margo anterior tibiae,prednja ivica golenjače,prednji greben golenjače,derived
+Anterior intercondylar area,Area intercondylaris anterior,prednje međukondilarno polje,prednje interkondilarno polje,derived
+Articular facet of medial malleolus,Facies articularis malleoli,zglobna površina unutrašnjeg gležnja,,derived
+Articular surface of medial condyle,Facies articularis condyli medialis,zglobna površina unutrašnjeg kondila golenjače,,derived
+Body of tibia,Corpus tibiae,telo golenjače,,derived
+Fibular articular facet,Facies articularis fibularis,zglobna površina za lišnjaču,fibularna zglobna površina golenjače,derived
+Fibular notch,Incisura fibularis,lišnjačni usek golenjače,fibularni usek,unconfirmed
+Inferior articular surface of tibia,Facies articularis inferior tibiae,donja zglobna površina golenjače,,derived
+Intercondylar area,Area intercondylaris,međukondilarno polje,interkondilarno polje,derived
+Intercondylar eminence,Eminentia intercondylaris,međukondilarno uzvišenje,interkondilarno uzvišenje; interkondilarna eminencija,derived
+Interosseous border of tibia,Margo interosseus tibiae,međukoštana ivica golenjače,spoljašnja ivica golenjače,derived
+Lateral condyle of tibia,Condylus lateralis tibiae,spoljašnji kondil golenjače,lateralni kondil golenjače,derived
+Lateral intercondylar tubercle,Tuberculum intercondylare laterale,spoljašnja međukondilarna kvržica,,derived
+Lateral surface of tibia,Facies lateralis tibiae,spoljašnja strana golenjače,,derived
+Malleolar groove of tibia,Sulcus malleolaris tibiae,gležanjski žleb golenjače,,derived
+Medial border of tibia,Margo medialis tibiae,unutrašnja ivica golenjače,,derived
+Medial condyle of tibia,Condylus medialis tibiae,unutrašnji kondil golenjače,medijalni kondil golenjače,derived
+Medial intercondylar tubercle,Tuberculum intercondylare mediale,unutrašnja međukondilarna kvržica,,derived
+Medial malleolus,Malleolus medialis,unutrašnji gležanj,medijalni maleolus,confirmed
+Medial surface of tibia,Facies medialis tibiae,unutrašnja strana golenjače,,derived
+Posterior intercondylar area,Area intercondylaris posterior,zadnje međukondilarno polje,zadnje interkondilarno polje,derived
+Posterior malleolus,Malleolus posterior,zadnji gležanj,zadnji maleolus,derived
+Posterior surface of tibia,Facies posterior tibiae,zadnja strana golenjače,,derived
+Soleal line,Linea musculi solei,linija listolikog mišića,soleusna linija; linija mišića soleusa,unconfirmed
+Superior articular surface of lateral condyle,Facies articularis superior condyli lateralis,gornja zglobna površina spoljašnjeg kondila golenjače,,derived
+Superior articular surfaces of tibia,Facies articulares superiores tibiae,gornje zglobne površine golenjače,,derived
+Tibial plateau,Planum tibiae,plato golenjače,tibijalni plato,unconfirmed
+Tibial tuberosity,Tuberositas tibiae,hrapavost golenjače,golenjačna kvrga,unconfirmed
+Tubercle of iliotibial tract,Tuberculum tractus iliotibialis,kvržica bedreno-golenjačne trake,Gerdijeva kvrga,unconfirmed
+Anterior border of fibula,Margo anterior fibulae,prednja ivica lišnjače,,derived
+Anteromedial surface of fibula,Facies anteromedialis fibulae,prednje-unutrašnja strana lišnjače,,derived
+Apex of head of fibula,Apex capitis fibulae,vrh glave lišnjače,,derived
+Articular facet of head of fibula,Facies articularis capitis fibulae,zglobna površina glave lišnjače,,derived
+Articular facet of lateral malleolus,Facies articularis malleoli lateralis,zglobna površina spoljašnjeg gležnja,,derived
+Body of fibula,Corpus fibulae,telo lišnjače,,derived
+Head of fibula,Caput fibulae,glava lišnjače,,derived
+Interosseous crest of fibula,Crista interossea fibulae,međukoštani greben lišnjače,međukoštana ivica lišnjače,derived
+Lateral malleolus,Malleolus lateralis,spoljašnji gležanj,lateralni maleolus,confirmed
+Lateral surface of fibula,Facies lateralis fibulae,spoljašnja strana lišnjače,,derived
+Malleolar fossa,Fossa malleoli lateralis,jama spoljašnjeg gležnja,,derived
+Malleolar groove of fibula,Sulcus malleolaris fibulae,gležanjski žleb lišnjače,,derived
+Medial border of fibula,Margo medialis fibulae,unutrašnja ivica lišnjače,,derived
+Medial surface of fibula,Facies medialis fibulae,unutrašnja strana lišnjače,,derived
+Neck of fibula,Collum fibulae,vrat lišnjače,,confirmed
+Posterior border of fibula,Margo posterior fibulae,zadnja ivica lišnjače,,derived
+Posterior surface of fibula,Facies posterior fibulae,zadnja strana lišnjače,,derived
+Posteromedial surface of fibula,Facies posteromedialis fibulae,zadnje-unutrašnja strana lišnjače,,derived
+Ala of sacrum,Ala ossis sacri,krilo krsne kosti,,derived
+Anterior sacral foramina,Foramina sacralia anteriora,prednji krsni otvori,,confirmed
+Apex of sacrum,Apex ossis sacri,vrh krsne kosti,,derived
+Auricular surface of sacrum,Facies auricularis ossis sacri,ušna zglobna površina krsne kosti,aurikularna površina krsne kosti,unconfirmed
+Base of sacrum,Basis ossis sacri,baza krsne kosti,,confirmed
+Dorsal surface of sacrum,Facies dorsalis ossis sacri,zadnja strana krsne kosti,dorzalna strana krsne kosti,confirmed
+Intermediate sacral crest,Crista sacralis medialis,unutrašnji krsni greben,medijalni krsni greben; srednji (intermedijalni) krsni greben,derived
+Intervertebral foramina,Foramina intervertebralia,međupršljenski otvori,,confirmed
+Lateral part of sacrum,Pars lateralis ossis sacri,bočni deo krsne kosti,,derived
+Lateral sacral crest,Crista sacralis lateralis,spoljašnji krsni greben,lateralni krsni greben; bočni krsni greben,derived
+Median sacral crest,Crista sacralis mediana,središnji krsni greben,srednji krsni greben,confirmed
+Pelvic surface of sacrum,Facies pelvica ossis sacri,karlična strana krsne kosti,prednja strana krsne kosti,derived
+Posterior sacral foramina,Foramina sacralia posteriora,zadnji krsni otvori,,confirmed
+Promontory,Promontorium,promontorijum,rt krsne kosti,confirmed
+Sacral canal,Canalis sacralis,krsni kanal,sakralni kanal,confirmed
+Sacral hiatus,Hiatus sacralis,krsni zjap,zjap krsnog kanala,derived
+Sacral horn,Cornu sacrale,krsni rog,,derived
+Sacral tuberosity,Tuberositas ossis sacri,hrapavost krsne kosti,,unconfirmed
+Superior articular process of sacrum,Processus articularis superior ossis sacri,gornji zglobni nastavak krsne kosti,,derived
+Transverse ridges,Lineae transversae,poprečne linije krsne kosti,,confirmed
+Superior costal facet,Fovea costalis superior,gornja rebarna jamica,gornja rebarna zglobna jamica; gornja rebarna poluglačica,derived
+Inferior costal facet,Fovea costalis inferior,donja rebarna jamica,donja rebarna zglobna jamica; donja rebarna poluglačica,derived
+Transverse costal facet,Fovea costalis processus transversi,rebarna jamica poprečnog nastavka,,derived
+Thoracic vertebra,Vertebra thoracica,grudni pršljen,,confirmed
