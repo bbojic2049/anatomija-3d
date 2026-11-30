@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1c2027">
+<title>Anatomija 3D</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body>
+<header>
+  <button id="btn-layers" class="ghost" aria-label="Sistemi">&#9776; Sistemi</button>
+  <div class="brand">Anatomija <b>3D</b></div>
+  <nav class="tabs">
+    <button id="tab-explore" class="tab active">Pregled</button>
+    <button id="tab-quiz" class="tab">Kviz</button>
+  </nav>
+  <div class="search">
+    <input id="search" type="search" placeholder="Pretraga: kost, obeležje, mišić…" autocomplete="off" spellcheck="false">
+    <kbd>Ctrl K</kbd>
+    <ul id="results" hidden></ul>
+  </div>
+  <button id="btn-about" class="ghost">O programu</button>
+</header>
+
+<aside id="layers">
+  <h3>Sistemi</h3>
+  <ul id="layer-list"></ul>
+  <h3>Prikaz</h3>
+  <label class="opt"><input type="checkbox" id="opt-multi" checked> Više sistema odjednom</label>
+  <label class="opt"><input type="checkbox" id="opt-pins" checked> Obeležja na kosti</label>
+  <label class="opt"><input type="checkbox" id="opt-fascia"> Fascije (prekrivaju mišiće)</label>
+  <p class="note">Srpski nazivi nisu zvanično provereni. Merodavan je udžbenik fakulteta. Naziv sa znakom <span class="q">?</span> nije potvrđen.</p>
+  <button id="btn-about2" class="ghost">O programu</button>
+</aside>
+<div id="scrim"></div>
+
+<main>
+  <canvas id="view"></canvas>
+  <div id="labels"></div>
+  <div id="tooltip" hidden></div>
+  <div id="hint">Klik: izaberi · dvoklik: približi · prevlačenje: rotacija · točkić: zum · desni taster: pomeranje</div>
+  <div id="fatal" hidden></div>
+</main>
+
+<aside id="info"></aside>
+
+<footer>
+  <button data-act="reset">Reset</button>
+  <span class="sep"></span>
+  <button data-view="front">Spreda</button>
+  <button data-view="back">Pozadi</button>
+  <button data-view="right">Desno</button>
+  <button data-view="left">Levo</button>
+  <button data-view="top">Odozgo</button>
+  <span class="sep"></span>
+  <button data-act="labels" class="toggle on">Oznake</button>
+  <button data-act="showall">Prikaži sve</button>
+</footer>
+
+<dialog id="about">
+  <h2>Anatomija 3D</h2>
+  <p>Alat za učenje anatomije. Samo za ličnu upotrebu u učenju, nije za komercijalnu upotrebu i nije medicinski savet.</p>
+  <p>Srpski nazivi su prikupljeni iz dostupnih izvora i mogu se razlikovati od naziva u udžbeniku. Naziv označen znakom <span class="q">?</span> nije potvrđen; „izveden” znači da je sastavljen od potvrđenih delova. Merodavan je udžbenik fakulteta.</p>
+  <h3>3D modeli i nazivi</h3>
+  <p>Z-Anatomy - The libre 3D atlas of anatomy - CC BY-SA 4.0<br>
+     BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International<br>
+     Latinski nazivi: Terminologia Anatomica (tabela Z-Anatomy TA2).</p>
+  <p>Prilagođeni modeli u ovom alatu dele se pod istom licencom, CC BY-SA 4.0.</p>
+  <h3>Softver</h3>
+  <p>three.js (MIT licenca).</p>
+  <form method="dialog"><button>Zatvori</button></form>
+</dialog>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

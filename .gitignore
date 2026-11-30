@@ -1,0 +1,9 @@
+# Private working notes (not for the public repository)
+HANDOFF.md
+HANDOFF-auto.md
+docs/superpowers/
+# Original Z-Anatomy download (87 MB); get it from https://github.com/Z-Anatomy/Models-of-human-anatomy
+source/
+__pycache__/
+*.pyc
+node_modules/

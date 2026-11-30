@@ -1,0 +1,546 @@
+﻿latin,english,bones_latin,serbian_primary,serbian_alternative,status,source_url,note
+(Canalis arteriae vertebralis),(Canal for vertebral artery),Atlas (C1),kanal kičmene arterije,kanal pršljenske arterije,derived,,Nestalna varijacija na atlasu (premošćen žleb kičmene arterije).
+(Crista occipitalis externa),(External occipital crest),Os occipitale,spoljašnji potiljačni greben,,derived,,
+(Crista occipitalis interna),(Internal occipital crest),Os occipitale,unutrašnji potiljačni greben,,derived,,
+(Fossa vermiana),(Vermian fossa),Os occipitale,vermisna jama,jama crva malog mozga,unconfirmed,,"Nestalna jamica na unutrašnjem potiljačnom grebenu; pridev ""vermisna"" nije potvrđen."
+(Incisura supraorbitalis),(Supra-orbital notch),Os frontale,nadočni usek,supraorbitalni usek; nadočni otvor (kad je zatvoren u otvor),unconfirmed,,"Pridev ""nadočni"" potvrđen samo za nadočne lukove (PMF Novi Sad), ne za ovaj usek."
+(Processus clinoideus medius),(Middle clinoid process),Os sphenoideum,srednji klinoidni nastavak,,derived,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,"""Klinoidni nastavci"" potvrđeni u testu MF Kragujevac (bez lat. naziva)."
+(Processus uncinatus vertebrae thoracicae primae),Uncinate process of first thoracic vertebra,Vertebra thoracis I,kukasti nastavak prvog grudnog pršljena,uncinatni nastavak prvog grudnog pršljena,unconfirmed,,"Prevod za ""uncinatus"" (kukasti) nije potvrđen."
+(Symphysis mandibulae),(Mandibular symphysis),Mandibula,simfiza donje vilice,bradna simfiza,derived,,
+(Trochanter tertius),(Third trochanter),Os femoris,treći trohanter,,derived,,Nestalna varijacija na butnoj kosti.
+(Tuberculum obturatorium posterius),(Posterior obturator tubercle),Os coxae,zadnja zaporna kvržica,zadnja obturatorna kvržica,derived,,"""Zaporni"" = obturatorius potvrđeno (zaporni živac, zaporni otvor)."
+Acetabulum,Acetabulum,Os coxae,zglobna čašica,acetabulum; čašica karlične kosti,confirmed,https://iceps.edu.rs/wp-content/uploads/2018/02/Osteologija-kosti-i-zglobovi-dr-Krstic-Vladimir.pdf | https://sr.wikipedia.org/sr-el/Карлична_кост | https://phaidrabg.bg.ac.rs/open/o:20429,"Ne mešati sa čašicom (patella). U kliničkim tekstovima najčešće samo ""acetabulum""."
+Acromion,Acromion,Scapula,natplećak,akromion,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf | https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://www.pmf.uns.ac.rs/studije/epublikacije/biologija/pavlica_rakic_humana_biologija.pdf,
+Ala major,Greater wing,Os sphenoideum,veliko krilo klinaste kosti,veliko krilo sfenoidalne kosti,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf | https://iceps.edu.rs/wp-content/uploads/2018/02/Osteologija-kosti-i-zglobovi-dr-Krstic-Vladimir.pdf | https://sr.wikipedia.org/sr-el/Клинаста_кост,
+Ala minor,Lesser wing,Os sphenoideum,malo krilo klinaste kosti,malo krilo sfenoidalne kosti,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf | https://iceps.edu.rs/wp-content/uploads/2018/02/Osteologija-kosti-i-zglobovi-dr-Krstic-Vladimir.pdf | https://sr.wikipedia.org/sr-el/Клинаста_кост,
+Ala ossis ilium,Ala of ilium,Os coxae,krilo bedrene kosti,bedreno krilo; ilijačno krilo,derived,https://phaidrani.ni.ac.rs/open/o:1039,"""Ilijačno krilo"" potvrđeno u disertaciji MF Niš (bez lat. naziva)."
+Ala ossis sacri,Ala of sacrum,Os sacrum,krilo krsne kosti,,derived,,
+Angulus acromii,Acromial angle,Scapula,ugao natplećka,akromijalni ugao,derived,,
+Angulus costae,Angle of rib,Sexta costa,rebarni ugao,ugao rebra,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,
+Angulus frontalis ossis parietalis,Frontal angle of parietal bone,Os parietale,čeoni ugao temene kosti,,derived,,
+Angulus inferior scapulae,Inferior angle of scapula,Scapula,donji ugao lopatice,,derived,,
+Angulus lateralis scapulae,Lateral angle of scapula,Scapula,spoljašnji ugao lopatice,lateralni ugao lopatice,derived,https://iceps.edu.rs/wp-content/uploads/2018/02/Osteologija-kosti-i-zglobovi-dr-Krstic-Vladimir.pdf,"ICEPS: ""na spoljnom uglu lopatice"" (bez lat. naziva)."
+Angulus mastoideus ossis parietalis,Mastoid angle of parietal bone,Os parietale,mastoidni ugao temene kosti,,derived,,
+Angulus occipitalis ossis parietalis,Occipital angle of parietal bone,Os parietale,potiljačni ugao temene kosti,,derived,,
+Angulus sphenoideus ossis parietalis,Sphenoidal angle of parietal bone,Os parietale,klinasti ugao temene kosti,sfenoidalni ugao temene kosti,derived,,
+Angulus sterni,Sternal angle,Corpus sterni,sternalni ugao,ugao grudne kosti; Lujev ugao,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,
+Angulus superior scapulae,Superior angle of scapula,Scapula,gornji ugao lopatice,,derived,,
+Apertura sinus frontalis,Opening of frontal sinus,Os frontale,otvor čeonog sinusa,,derived,,
+Apex capitis fibulae,Apex of head of fibula,Fibula,vrh glave lišnjače,,derived,,
+Apex cartilaginis arytenoideae,Apex of arytenoid cartilage,Cartilago arytenoidea,vrh aritenoidne hrskavice,vrh piramidalne hrskavice,unconfirmed,,Srpski naziv za cartilago arytenoidea nije potvrđen.
+Apex dentis axis,Apex of dens axis,Axis (C2),vrh zuba aksisa,vrh zuba drugog vratnog pršljena,derived,,
+Apex ossis coccygis,Apex of coccyx,Os coccygis,vrh trtične kosti,,derived,,
+Apex ossis sacri,Apex of sacrum,Os sacrum,vrh krsne kosti,,derived,,
+Apex partis petrosae,Apex of petrous part,Os temporale,vrh petroznog dela slepoočne kosti,vrh piramide,derived,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,"MF Kragujevac: ""na vrhu piramide (apex partis petrosae)"" - potvrđena alternativa."
+Apex radicis dentis,Root apex,Dens molaris primus inferioris,vrh korena zuba,,derived,,
+Arcus anterior atlantis,Anterior arch of atlas,Atlas (C1),prednji luk atlasa,,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,
+Arcus cartilaginis cricoideae,Arch of cricoid cartilage,Cartilago cricoidea,luk prstenaste hrskavice,luk krikoidne hrskavice,derived,,
+Arcus dentalis mandibularis,Mandibular dental arch,Mandibula,donji zubni luk,zubni luk donje vilice,unconfirmed,,"Pridev ""zubni"" za dentalis nije potvrđen uz lat. naziv."
+Arcus dentalis maxillaris,Maxillary dental arch,Maxilla,gornji zubni luk,zubni luk gornje vilice,unconfirmed,,"Pridev ""zubni"" za dentalis nije potvrđen uz lat. naziv."
+Arcus posterior atlantis,Posterior arch of atlas,Atlas (C1),zadnji luk atlasa,,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,
+Arcus vertebrae,Vertebral arch,Vertebra lumborum III,luk pršljena,pršljenski luk,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get | https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Area intercondylaris,Intercondylar area,Tibia,međukondilarno polje,interkondilarno polje,derived,,"""Međukondilarno polje"" nađeno u master radu FSFV Beograd (2014), URL nije utvrđen."
+Area intercondylaris anterior,Anterior intercondylar area,Tibia,prednje međukondilarno polje,prednje interkondilarno polje,derived,,"""Prednje međukondilarno polje (area intercondylaris anterior)"" nađeno u master radu FSFV Beograd (2014), URL nije utvrđen."
+Area intercondylaris posterior,Posterior intercondylar area,Tibia,zadnje međukondilarno polje,zadnje interkondilarno polje,derived,,Isto kao prethodno; URL izvora nije utvrđen.
+Basis cartilaginis arytenoideae,Base of arytenoid cartilage,Cartilago arytenoidea,baza aritenoidne hrskavice,baza piramidalne hrskavice,unconfirmed,,Srpski naziv za cartilago arytenoidea nije potvrđen.
+Basis mandibulae,Base of mandible,Mandibula,baza donje vilice,donja ivica tela donje vilice,derived,,
+Basis ossis coccygis,Base of coccyx,Os coccygis,baza trtične kosti,,derived,,
+Basis ossis metacarpi,Metacarpal base,Os tertium metacarpi,baza kosti doručja,baza metakarpalne kosti,derived,,
+Basis ossis metatarsi,Base of metatarsal bone,Os tertium metatarsi,baza kosti donožja,baza metatarzalne kosti,derived,,
+Basis ossis sacri,Base of sacrum,Os sacrum,baza krsne kosti,,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,
+Basis phalangis manus,Base of phalanx of hand,Phalanx proximalis tertium digitorum manus,baza članka prsta šake,,derived,,
+Basis phalangis pedis,Base of phalanx of foot,Phalanx proximalis tertium digitorum pedis,baza članka prsta stopala,,derived,,
+Basis stapedis,Base of stapes,Stapes,baza uzengije,bazalna ploča uzengije,confirmed,https://sr.wikipedia.org/sr-el/Узенгија_(кост),
+Canalis condylaris,Condylar canal,Os occipitale,kondilarni kanal,,derived,,
+Canalis hypoglossus,Hypoglossal canal,Os occipitale,kanal podjezičnog živca,hipoglosni kanal,derived,https://sr.wikipedia.org/sr-el/Потиљачна_кост,"sr.wikipedia: ""otvor podjezičnog živca""."
+Canalis opticus,Optic canal,Os sphenoideum,optički kanal,vidni kanal,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,
+Canalis pterygoideus,Pterygoid canal,Os sphenoideum,pterigoidni kanal,krilasti kanal; Vidijev kanal,derived,https://sr.wikipedia.org/sr-el/Криластонепчана_јама,"sr.wikipedia koristi ""krilasti kanal (Vidijev kanal)""."
+Canalis sacralis,Sacral canal,Os sacrum,krsni kanal,sakralni kanal,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,
+Capitulum humeri,Capitulum of humerus,Humerus,glavica ramene kosti,glavica ramenice,unconfirmed,,"""Glavica"" za capitulum nije nađena uz lat. naziv (u izvorima se ""glavica"" koristi i za caput)."
+Caput costae,Head of rib,Sexta costa,glava rebra,rebarna glava,confirmed,https://iceps.edu.rs/wp-content/uploads/2018/02/Osteologija-kosti-i-zglobovi-dr-Krstic-Vladimir.pdf | https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,
+Caput fibulae,Head of fibula,Fibula,glava lišnjače,,derived,,
+Caput humeri,Head of humerus,Humerus,glava ramene kosti,glava ramenice,derived,,
+Caput mallei,Head of malleus,Malleus,glava čekića,,confirmed,https://sr.wikipedia.org/sr-el/Čekić_(kost),
+Caput ossis femoris,Head of femur,Os femoris,glava butne kosti,glavica butne kosti,confirmed,https://iceps.edu.rs/wp-content/uploads/2018/02/Osteologija-kosti-i-zglobovi-dr-Krstic-Vladimir.pdf | https://sr.wikipedia.org/sr-el/Бутна_кост | https://fedorani.ni.ac.rs/fedora/get/o:870/bdef:Content/download | https://phaidrabg.bg.ac.rs/open/o:20429,
+Caput ossis metacarpi,Head of metacarpal bone,Os tertium metacarpi,glava kosti doručja,glava metakarpalne kosti,derived,,
+Caput ossis metatarsi,Head of metatarsal bone,Os tertium metatarsi,glava kosti donožja,glava metatarzalne kosti,derived,,
+Caput ossis tali,Head of talus,Os tali,glava skočne kosti,,derived,,
+Caput phalangis manus,Head of phalanx of hand,Phalanx proximalis tertium digitorum manus,glava članka prsta šake,,derived,,
+Caput phalangis pedis,Head of phalanx of foot,Phalanx proximalis tertium digitorum pedis,glava članka prsta stopala,,derived,https://phaidrabg.bg.ac.rs/open/o:22592,"FSFV Beograd: ""prednji okrajak ili glavu (caput phalangis)""."
+Caput radii,Head of radius,Radius,glava žbice,,derived,,
+Caput ulnae,Head of ulna,Ulna,glava lakatne kosti,glava laktice,derived,,
+Cervix dentis,Neck of tooth,Dens molaris primus inferioris,vrat zuba,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,
+Circumferentia articularis capitis radii,Articular circumference of head of radius,Radius,zglobni obod glave žbice,zglobna okolina glave žbice,unconfirmed,,Prevod za circumferentia nije potvrđen; fakultetski testovi koriste samo lat. naziv.
+Circumferentia articularis capitis ulnae,Articular circumference of head of ulna,Ulna,zglobni obod glave lakatne kosti,zglobna okolina glave laktice,unconfirmed,,Prevod za circumferentia nije potvrđen.
+Colliculus cartilaginis arytenoideae,Colliculus of arytenoid cartilage,Cartilago arytenoidea,brežuljak aritenoidne hrskavice,,unconfirmed,,colliculus = brežuljak potvrđeno; naziv hrskavice nije.
+Collum anatomicum humeri,Anatomical neck of humerus,Humerus,anatomski vrat ramene kosti,anatomski vrat ramenice,derived,,
+Collum chirurgicum humeri,Surgical neck of humerus,Humerus,hirurški vrat ramene kosti,hirurški vrat ramenice,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,"U izvoru: ""hirurški vrat ramenice (collum chirurgicum humeri)""."
+Collum costae,Neck of rib,Sexta costa,vrat rebra,,derived,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,"MF Priština (K. Mitrovica): ""vratom rebra"" (bez lat. naziva)."
+Collum fibulae,Neck of fibula,Fibula,vrat lišnjače,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Collum mallei,Neck of malleus,Malleus,vrat čekića,,confirmed,https://sr.wikipedia.org/sr-el/Čekić_(kost),
+Collum ossis femoris,Neck of femur,Os femoris,vrat butne kosti,,confirmed,https://sr.wikipedia.org/sr-el/Бутна_кост | https://fedorani.ni.ac.rs/fedora/get/o:870/bdef:Content/download | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Collum ossis tali,Neck of talus,Os tali,vrat skočne kosti,,derived,,
+Collum radii,Neck of radius,Radius,vrat žbice,,derived,,
+Collum scapulae,Neck of scapula,Scapula,vrat lopatice,,derived,,
+Condylus humeri,Condyle of humerus,Humerus,kondil ramene kosti,zglobni deo donjeg okrajka ramenice,derived,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,"MF Priština (K. Mitrovica) opisuje condylus humeri kao ""zglobni deo""."
+Condylus lateralis femoris,Lateral condyle of femur,Os femoris,spoljašnji kondil butne kosti,lateralni kondil butne kosti,confirmed,https://sr.wikipedia.org/sr-el/Бутна_кост | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Condylus lateralis tibiae,Lateral condyle of tibia,Tibia,spoljašnji kondil golenjače,lateralni kondil golenjače,derived,,
+Condylus medialis ossis femoris,Medial condyle of femur,Os femoris,unutrašnji kondil butne kosti,medijalni kondil butne kosti,confirmed,https://sr.wikipedia.org/sr-el/Бутна_кост | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Condylus medialis tibiae,Medial condyle of tibia,Tibia,unutrašnji kondil golenjače,medijalni kondil golenjače,derived,,
+Condylus occipitalis,Occipital condyle,Os occipitale,potiljačni kondil,,confirmed,https://sr.wikipedia.org/sr-el/Потиљачна_кост,
+Cornu coccygeum,Coccygeal horn,Os coccygis,trtični rog,,derived,,
+Cornu inferius cartilaginis thyreoideae,Inferior horn of thyroid cartilage,Cartilago thyreoidea,donji rog štitaste hrskavice,,confirmed,https://sr.wikipedia.org/sr-el/Штитаста_хрскавица,
+Cornu majus ossis hyoidei,Greater horn of hyoid bone,Os hyoideum,veliki rog podjezične kosti,,confirmed,https://sr.wikipedia.org/sr-el/Подјезична_кост | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,
+Cornu minus ossis hyoidei,Lesser horn of hyoid bone,Os hyoideum,mali rog podjezične kosti,,confirmed,https://sr.wikipedia.org/sr-el/Подјезична_кост | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,
+Cornu sacrale,Sacral horn,Os sacrum,krsni rog,,derived,,
+Cornu superius cartilaginis thyreoideae,Superior horn of thyroid cartilage,Cartilago thyreoidea,gornji rog štitaste hrskavice,,confirmed,https://sr.wikipedia.org/sr-el/Штитаста_хрскавица,
+Corona dentis,Crown of tooth,Dens molaris primus inferioris,kruna zuba,krunica zuba,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,
+Corpus claviculae,Body of clavicle,Clavicula,telo ključne kosti,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Corpus costae,Body of rib,Sexta costa,telo rebra,,derived,,
+Corpus fibulae,Body of fibula,Fibula,telo lišnjače,,derived,,
+Corpus humeri,Body of humerus,Humerus,telo ramene kosti,,confirmed,https://sr.wikipedia.org/sr-el/Рамена_кост,
+Corpus incudis,Body of incus,Incus,telo nakovnja,trup nakovnja,confirmed,https://sr.wikipedia.org/sr-el/Наковањ_(кост),
+Corpus mandibulae,Body of mandible,Mandibula,telo donje vilice,,confirmed,https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf | https://www.pmf.uns.ac.rs/studije/epublikacije/biologija/pavlica_rakic_humana_biologija.pdf,
+Corpus ossis femoris,Body of femur,Os femoris,telo butne kosti,,confirmed,https://sr.wikipedia.org/sr-el/Бутна_кост,
+Corpus ossis hyoidei,Body of hyoid bone,Os hyoideum,telo podjezične kosti,,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,
+Corpus ossis ilium,Body of ilium,Os coxae,telo bedrene kosti,,derived,,
+Corpus ossis ischii,Body of ischium,Os coxae,telo sedalne kosti,,derived,,
+Corpus ossis metacarpi,Body of metacarpal bone,Os tertium metacarpi,telo kosti doručja,,derived,,
+Corpus ossis metatarsi,Body of metatarsal bone,Os tertium metatarsi,telo kosti donožja,,derived,,
+Corpus ossis pubis,Body of pubis,Os coxae,telo preponske kosti,,derived,,
+Corpus ossis sphenoidei,Body of sphenoid bone,Os sphenoideum,telo klinaste kosti,telo sfenoidalne kosti,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf | https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf,"MF Kragujevac: ""telo sfenoidalne kosti (corpus ossis sphenoidalis)""; Stomatološki BG: ""telo klinaste kosti""."
+Corpus ossis tali,Body of talus,Os tali,telo skočne kosti,,derived,,
+Corpus phalangis manus,Body of phalanx of hand,Phalanx proximalis tertium digitorum manus,telo članka prsta šake,,derived,,
+Corpus phalangis pedis,Body of phalanx of foot,Phalanx proximalis tertium digitorum pedis,telo članka prsta stopala,,derived,,
+Corpus radii,Body of radius,Radius,telo žbice,,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,
+Corpus tibiae,Body of tibia,Tibia,telo golenjače,,derived,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,"MF Kragujevac: ""strane tela golenjače"" (bez lat. naziva)."
+Corpus ulnae,Body of ulna,Ulna,telo lakatne kosti,telo laktice,derived,,
+Corpus vertebrae,Vertebral body,Vertebra lumborum III,telo pršljena,pršljensko telo,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get | https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Costa,Rib,Sexta costa,rebro,,confirmed,https://sr.wikipedia.org/sr-el/Ребро | https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,
+Crista arcuata,Arcuate crest,Cartilago arytenoidea,lučni greben,,unconfirmed,,"Pridev ""lučni"" za arcuatus nije potvrđen."
+Crista capitis costae,Crest of head of rib,Sexta costa,greben glave rebra,greben na glavi rebra,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,
+Crista colli costae,Crest of neck of rib,Sexta costa,greben vrata rebra,,derived,,
+Crista frontalis,Frontal crest,Os frontale,čeoni greben,,derived,,
+Crista iliaca,Iliac crest,Os coxae,bedreni greben,greben bedrene kosti; karlični greben; ilijačni greben,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://www.pmf.uns.ac.rs/studije/epublikacije/biologija/pavlica_rakic_humana_biologija.pdf | https://sr.wikipedia.org/sr-el/Карлична_кост,
+Crista interossea fibulae,Interosseous crest of fibula,Fibula,međukoštani greben lišnjače,međukoštana ivica lišnjače,derived,,
+Crista intertrochanterica,Intertrochanteric crest,Os femoris,intertrohanterni greben,međutrohanterni greben; međukvržni greben,confirmed,https://sr.wikipedia.org/sr-el/Бутна_кост | https://phaidrani.ni.ac.rs/open/o:1039,"Izvori se razlikuju: MF Niš (dis. Todorović) ima i ""međukvržni greben (crista intertrochanterica)""."
+Crista obturatoria,Obturator crest,Os coxae,zaporni greben,obturatorni greben,derived,https://phaidrani.ni.ac.rs/open/o:1039,"""Obturatorni greben"" u disertaciji MF Niš (bez lat. naziva)."
+Crista pubica,Pubic crest,Os coxae,preponski greben,,derived,,
+Crista sacralis lateralis,Lateral sacral crest,Os sacrum,spoljašnji krsni greben,lateralni krsni greben; bočni krsni greben,derived,,
+Crista sacralis medialis,Intermediate sacral crest,Os sacrum,unutrašnji krsni greben,medijalni krsni greben; srednji (intermedijalni) krsni greben,derived,,TA: crista sacralis medialis (engl. intermediate sacral crest).
+Crista sacralis mediana,Median sacral crest,Os sacrum,središnji krsni greben,srednji krsni greben,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,"FSFV Beograd: ""središnji neparni greben (crista sacralis mediana)""."
+Crista sphenoidea,Sphenoidal crest,Os sphenoideum,klinasti greben,sfenoidalni greben,derived,,
+Crista supinatoria,Supinator crest,Ulna,greben izvrtača,greben mišića izvrtača,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Crista supracondylaris lateralis crista,Lateral supracondylar ridge,Humerus,spoljašnji natkondilarni greben,lateralni suprakondilarni greben,unconfirmed,,"Lat. niz je neispravan (ponovljeno ""crista""); misli se na crista supracondylaris lateralis. Prefiks ""nat-"" za supra- nije potvrđen."
+Crista supracondylaris medialis crista,Medial supracondylar ridge,Humerus,unutrašnji natkondilarni greben,medijalni suprakondilarni greben,unconfirmed,,"Lat. niz je neispravan (ponovljeno ""crista""); misli se na crista supracondylaris medialis."
+Crista suprastyloidea,Suprastyloid crest,Radius,nadstiloidni greben,suprastiloidni greben,unconfirmed,,
+Crista tuberculi majoris,Crest of greater tubercle,Humerus,greben velike kvržice,greben velike kvrge,derived,,Vidi tuberculum majus (kvržica/kvrga).
+Crista tuberculi minoris,Crest of lesser tubercle,Humerus,greben male kvržice,greben male kvrge,derived,,Vidi tuberculum minus (kvržica/kvrga).
+Crus anterius stapedis,Anterior limb of stapes,Stapes,prednji krak uzengije,,confirmed,https://sr.wikipedia.org/sr-el/Узенгија_(кост),
+Crus longum incudis,Long limb of incus,Incus,dugi krak nakovnja,,confirmed,https://sr.wikipedia.org/sr-el/Наковањ_(кост),
+Crus posterius stapedis,Posterior limb of stapes,Stapes,zadnji krak uzengije,,confirmed,https://sr.wikipedia.org/sr-el/Узенгија_(кост),
+Cuspis dentis,Cusp of tooth,Dens molaris primus inferioris,kvržica zuba,zubna kvržica,unconfirmed,,Nije potvrđeno u pregledanim izvorima.
+Dens axis,Dens axis,Axis (C2),zub aksisa,zub drugog vratnog pršljena; dens,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get | https://www.pmf.uns.ac.rs/studije/epublikacije/biologija/pavlica_rakic_humana_biologija.pdf,
+Dorsum sellae,Dorsum sellae,Os sphenoideum,naslon turskog sedla,dorsum sellae; sedlasti naslon,unconfirmed,,"Fakultetski testovi koriste samo lat. naziv ""dorsum sellae""."
+Eminentia arcuata,Arcuate eminence,Os temporale,lučno uzvišenje,,unconfirmed,,"Pridev ""lučni"" za arcuatus nije potvrđen."
+Eminentia cruciformis,Cruciform eminence,Os occipitale,krstasto ispupčenje,krstasto uzvišenje,confirmed,https://sr.wikipedia.org/sr-el/Потиљачна_кост,
+Eminentia frontalis,Frontal eminence,Os frontale,čeono uzvišenje,čeona kvrga (tuber frontale),derived,,
+Eminentia iliopubica,Iliopubic eminence,Os coxae,bedreno-preponsko uzvišenje,iliopubično uzvišenje,derived,,
+Eminentia intercondylaris,Intercondylar eminence,Tibia,međukondilarno uzvišenje,interkondilarno uzvišenje; interkondilarna eminencija,derived,https://sr.wikipedia.org/sr-el/Голењача,"sr.wikipedia ima ""interkondilarna eminencija""."
+Eminentia parietalis,Parietal eminence,Os parietale,temeno uzvišenje,temena kvrga (tuber parietale),derived,,
+Epicondylus lateralis humeri,Lateral epicondyle of humerus,Humerus,spoljašnji čvor ramene kosti,spoljašnji čvor ramenice; lateralni epikondil ramene kosti,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,"U izvorima: ""spoljašnji čvor ramenice (epicondylus lateralis humeri)""."
+Epicondylus lateralis ossis femoris,Lateral epicondyle of femur,Os femoris,spoljašnji epikondil butne kosti,spoljašnji čvor butne kosti; lateralni epikondil,derived,https://sr.wikipedia.org/sr-el/Чашица_(анатомија) | https://sr.wikipedia.org/sr-el/Бутна_кост,"sr.wikipedia: ""spoljašnji epikondil butne kosti"" (bez lat. naziva). Izvori se razlikuju: za ramenu kost fakultetski testovi imaju ""čvor"", za butnu kost nađen je samo ""epikondil""."
+Epicondylus medialis humeri,Medial epicondyle of humerus,Humerus,unutrašnji čvor ramene kosti,unutrašnji čvor ramenice; medijalni epikondil ramene kosti,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,"U izvorima: ""unutrašnji čvor ramenice (epicondylus medialis humeri)""."
+Epicondylus medialis ossis femoris,Medial epicondyle of femur,Os femoris,unutrašnji epikondil butne kosti,unutrašnji čvor butne kosti; medijalni epikondil,derived,https://sr.wikipedia.org/sr-el/Чашица_(анатомија) | https://sr.wikipedia.org/sr-el/Бутна_кост,"sr.wikipedia: ""unutrašnji epikondil butne kosti"" (bez lat. naziva). Vidi epicondylus lateralis ossis femoris."
+Epiphysis anularis,Annular epiphysis,Vertebra lumborum III,prstenasta epifiza,,unconfirmed,,
+Extremitas acromialis,Acromial end,Clavicula,spoljašnji okrajak ključne kosti,akromijalni okrajak; natplećni okrajak,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Extremitas sternalis,Sternal end,Clavicula,unutrašnji okrajak ključne kosti,sternalni okrajak; grudni okrajak,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf | https://iceps.edu.rs/wp-content/uploads/2018/02/Osteologija-kosti-i-zglobovi-dr-Krstic-Vladimir.pdf | https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf,
+Facies anterior partis petrosae,Anterior surface of petrous part,Os temporale,prednja strana petroznog dela slepoočne kosti,prednja strana piramide,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,
+Facies anterior radii,Anterior surface of radius,Radius,prednja strana žbice,,derived,,
+Facies anterolateralis cartilaginis arytenoideae,Anterolateral surface of arytenoid cartilage,Cartilago arytenoidea,prednje-spoljašnja strana aritenoidne hrskavice,,unconfirmed,,Srpski naziv za cartilago arytenoidea nije potvrđen.
+Facies anterolateralis humeri,Anterolateral surface of humerus,Humerus,prednje-spoljašnja strana ramene kosti,,derived,,
+Facies anteromedialis fibulae,Anteromedial surface of fibula,Fibula,prednje-unutrašnja strana lišnjače,,derived,,
+Facies anteromedialis humeri,Anteromedial surface of humerus,Humerus,prednje-unutrašnja strana ramene kosti,,derived,,
+Facies art.. partis calcaneonavicularis ligamenti bifurcati,Facet for calcaneonavicular part of bifurcate ligament,Os tali,zglobna površina za petno-čunasti deo račvaste veze,,unconfirmed,,"Lat. niz je skraćen/neispravan (""art.."" = articularis). Nazivi veza nisu potvrđeni."
+Facies articulares capitis costae,Articular facets of head of rib,Sexta costa,zglobne površine glave rebra,,derived,,
+Facies articulares superiores tibiae,Superior articular surfaces of tibia,Tibia,gornje zglobne površine golenjače,,derived,,
+Facies articularis acromialis,Acromial facet,Clavicula,natplećna zglobna površina ključne kosti,akromijalna zglobna površina,derived,,
+Facies articularis anterior dentis axis,Anterior articular facet of dens axis,Axis (C2),prednja zglobna površina zuba aksisa,,derived,,
+Facies articularis arytenoidea,Arytenoid articular surface,Cartilago cricoidea,aritenoidna zglobna površina prstenaste hrskavice,,unconfirmed,,Srpski naziv za cartilago arytenoidea nije potvrđen.
+Facies articularis calcanea media,Middle facet for calcaneus,Os tali,srednja petna zglobna površina skočne kosti,srednja zglobna površina za petnu kost,derived,,
+Facies articularis calcanea posterior,Posterior calcaneal articular facet,Os tali,zadnja petna zglobna površina skočne kosti,zadnja zglobna površina za petnu kost,derived,,
+Facies articularis capitis fibulae,Articular facet of head of fibula,Fibula,zglobna površina glave lišnjače,,derived,,
+Facies articularis capitis mallei,Articular facet of head of malleus,Malleus,zglobna površina glave čekića,,derived,,
+Facies articularis capitis stapedis,Articular facet of head of stapes,Stapes,zglobna površina glave uzengije,,derived,,
+Facies articularis carpea,Carpal articular surface,Radius,karpalna zglobna površina žbice,zglobna površina za kosti ručja,derived,,
+Facies articularis cartilaginis arytenoideae,Articular surface of arytenoid cartilage,Cartilago arytenoidea,zglobna površina aritenoidne hrskavice,,unconfirmed,,Srpski naziv za cartilago arytenoidea nije potvrđen.
+Facies articularis clavicularis,Clavicular facet,Scapula,ključna zglobna površina natplećka,klavikularna zglobna površina,derived,,
+Facies articularis condyli medialis,Articular surface of medial condyle,Tibia,zglobna površina unutrašnjeg kondila golenjače,,derived,,
+Facies articularis cuboidea,Articular surface for cuboid,Calcaneus,zglobna površina za kockastu kost,kockasta zglobna površina petne kosti,derived,,
+Facies articularis fibularis,Fibular articular facet,Tibia,zglobna površina za lišnjaču,fibularna zglobna površina golenjače,derived,,
+Facies articularis inferior atlantis,Inferior articular surface of atlas,Atlas (C1),donja zglobna površina atlasa,,derived,,
+Facies articularis inferior tibiae,Inferior articular surface of tibia,Tibia,donja zglobna površina golenjače,,derived,,
+Facies articularis inferior vertebrae,Inferior articular facet of vertebra,Vertebra lumborum III,donja zglobna površina pršljena,,derived,,
+Facies articularis ligamenti calcaneonavicularis plantaris,Facet for plantar calcaneonavicular ligament,Os tali,zglobna površina za tabansku petno-čunastu vezu,,unconfirmed,,Naziv veze nije potvrđen.
+Facies articularis mallearis,Articular facet for malleus,Incus,zglobna površina za čekić,,derived,,
+Facies articularis malleoli,Articular facet of medial malleolus,Tibia,zglobna površina unutrašnjeg gležnja,,derived,,"Lat. niz ne navodi ""medialis""; prema engleskom nazivu radi se o unutrašnjem gležnju."
+Facies articularis malleoli lateralis,Articular facet of lateral malleolus,Fibula,zglobna površina spoljašnjeg gležnja,,derived,,
+Facies articularis navicularis,Navicular articular surface,Os tali,zglobna površina za čunastu kost,čunasta zglobna površina skočne kosti,derived,,
+Facies articularis posterior dentis axis,Posterior articular facet of dens axis,Axis (C2),zadnja zglobna površina zuba aksisa,,derived,,
+Facies articularis stapedialis,Articular facet for stapes,Incus,zglobna površina za uzengiju,,derived,,
+Facies articularis sternalis,Sternal articular surface,Clavicula,grudna zglobna površina ključne kosti,sternalna zglobna površina,derived,,
+Facies articularis superior atlantis,Superior articular surface of atlas,Atlas (C1),gornja zglobna površina atlasa,,derived,,
+Facies articularis superior condyli lateralis,Superior articular surface of lateral condyle,Tibia,gornja zglobna površina spoljašnjeg kondila golenjače,,derived,,
+Facies articularis superior vertebrae,Superior articular facet of vertebra,Vertebra lumborum III,gornja zglobna površina pršljena,,derived,,
+Facies articularis thyreoidea,Thyroid articular surface,Cartilago cricoidea,štitasta zglobna površina prstenaste hrskavice,tiroidna zglobna površina,derived,,
+Facies articularis tuberculi costae,Articular facet of tubercle of rib,Sexta costa,zglobna površina kvržice rebra,,derived,,
+Facies auricularis ossis ilium,Auricular surface of ilium,Os coxae,ušna zglobna površina bedrene kosti,aurikularna površina bedrene kosti,unconfirmed,,Prevod za auricularis nije potvrđen; testovi koriste lat. naziv.
+Facies auricularis ossis sacri,Auricular surface of sacrum,Os sacrum,ušna zglobna površina krsne kosti,aurikularna površina krsne kosti,unconfirmed,,Prevod za auricularis nije potvrđen.
+Facies cerebralis alae majoris,Cerebral surface of greater wing,Os sphenoideum,moždana strana velikog krila,,derived,,
+Facies costalis scapulae,Costal surface of scapula,Scapula,rebarna strana lopatice,prednja strana lopatice,derived,,
+Facies distalis dentis,Distal surface of tooth,Dens molaris primus inferioris,distalna strana zuba,,derived,,
+Facies dorsalis ossis sacri,Dorsal surface of sacrum,Os sacrum,zadnja strana krsne kosti,dorzalna strana krsne kosti,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,
+Facies externa ossis parietalis,External surface of parietal bone,Os parietale,spoljašnja strana temene kosti,,derived,https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf,"Stomatološki BG: ""spoljašnje strane temene kosti"" (bez lat. naziva)."
+Facies glutea ossis ilium,Gluteal surface of ilium,Os coxae,glutealna strana bedrene kosti,sedalna strana; spoljašnja strana krila bedrene kosti,unconfirmed,,"Pridev za gluteus nije potvrđen (""sedalni"" se koristi za ischiadicus)."
+Facies infratemporalis alae majoris,Infratemporal surface of greater wing,Os sphenoideum,podslepoočna strana velikog krila,infratemporalna strana velikog krila,derived,,
+Facies interna ossis parietalis,Internal surface of parietal bone,Os parietale,unutrašnja strana temene kosti,,derived,,
+Facies interna squamae frontalis,Internal surface of squamous part of frontal bone,Os frontale,unutrašnja strana čeone ljuske,,derived,,
+Facies intervertebralis,Intervertebral surface,Vertebra lumborum III,međupršljenska strana tela pršljena,,derived,,
+Facies lateralis fibulae,Lateral surface of fibula,Fibula,spoljašnja strana lišnjače,,derived,,
+Facies lateralis radii,Lateral surface of radius,Radius,spoljašnja strana žbice,,derived,,
+Facies lateralis tibiae,Lateral surface of tibia,Tibia,spoljašnja strana golenjače,,derived,,
+Facies lingualis dentis,Lingual surface of tooth,Dens molaris primus inferioris,jezična strana zuba,lingvalna strana zuba,unconfirmed,,Stomatološka terminologija nije potvrđena u pregledanim izvorima.
+Facies lunata,Lunate surface,Os coxae,polumesečasta zglobna površina,polumesečasta površina zglobne čašice,confirmed,https://phaidrabg.bg.ac.rs/open/o:20429 | https://phaidrani.ni.ac.rs/open/o:1039,
+Facies malleolaris lateralis,Lateral malleolar facet,Os tali,spoljašnja gležanjska površina skočne kosti,zglobna površina za spoljašnji gležanj,derived,,
+Facies malleolaris medialis,Medial malleolar facet,Os tali,unutrašnja gležanjska površina skočne kosti,zglobna površina za unutrašnji gležanj,derived,,
+Facies maxillaris alae majoris,Maxillary surface of greater wing,Os sphenoideum,vilična strana velikog krila,maksilarna strana velikog krila,derived,,
+Facies medialis cartilaginis arytenoideae,Medial surface of arytenoid cartilage,Cartilago arytenoidea,unutrašnja strana aritenoidne hrskavice,,unconfirmed,,Srpski naziv za cartilago arytenoidea nije potvrđen.
+Facies medialis fibulae,Medial surface of fibula,Fibula,unutrašnja strana lišnjače,,derived,,
+Facies medialis tibiae,Medial surface of tibia,Tibia,unutrašnja strana golenjače,,derived,,
+Facies medialis ulnae,Medial surface of ulna,Ulna,unutrašnja strana lakatne kosti,,derived,,
+Facies mesialis dentis,Mesial surface of tooth,Dens molaris primus inferioris,mezijalna strana zuba,,unconfirmed,,Stomatološka terminologija nije potvrđena u pregledanim izvorima.
+Facies occlusalis dentis,Occlusal surface of tooth,Dens molaris primus inferioris,okluzalna strana zuba,grizna površina zuba,unconfirmed,,Stomatološka terminologija nije potvrđena u pregledanim izvorima.
+Facies orbitalis alae majoris,Orbital surface of greater wing,Os sphenoideum,orbitalna strana velikog krila,očnična strana velikog krila,derived,,
+Facies orbitalis ossis frontalis,Orbital surface of frontal bone,Os frontale,orbitalna strana čeone kosti,,derived,,
+Facies patellaris ossis femoris,Patellar surface of femur,Os femoris,čašična površina butne kosti,čašično polje; patelarna površina,derived,https://sr.wikipedia.org/sr-el/Бутна_кост,"sr.wikipedia: ""čašična površina"" (bez lat. naziva); master rad FSFV: ""čašično polje (facies patellaris)""."
+Facies pelvica ossis sacri,Pelvic surface of sacrum,Os sacrum,karlična strana krsne kosti,prednja strana krsne kosti,derived,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,"FSFV Beograd: ""na prednjoj strani krsne kosti (facies pelvina)""."
+Facies poplitea ossis femoris,Popliteal surface of femur,Os femoris,zatkolena strana butne kosti,zatkolena površina butne kosti,derived,,"""Zatkoleni"" = popliteus potvrđeno (zatkolena jama)."
+Facies posterior cartilaginis arytenoideae,Posterior surface of arytenoid cartilage,Cartilago arytenoidea,zadnja strana aritenoidne hrskavice,,unconfirmed,,Srpski naziv za cartilago arytenoidea nije potvrđen.
+Facies posterior fibulae,Posterior surface of fibula,Fibula,zadnja strana lišnjače,,derived,,
+Facies posterior humeri,Posterior surface of humerus,Humerus,zadnja strana ramene kosti,,derived,,
+Facies posterior partis petrosae,Posterior surface of petrous part,Os temporale,zadnja strana petroznog dela slepoočne kosti,zadnja strana piramide,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,
+Facies posterior radii,Posterior surface of radius,Radius,zadnja strana žbice,,derived,,
+Facies posterior scapulae,Posterior surface of scapula,Scapula,zadnja strana lopatice,,derived,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,"MF Kragujevac: ""na zadnjoj strani se vidi greben lopatice""."
+Facies posterior tibiae,Posterior surface of tibia,Tibia,zadnja strana golenjače,,derived,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,"MF Priština (K. Mitrovica): ""na zadnjoj strani golenjače"" (bez lat. naziva)."
+Facies posterior ulnae,Posterior surface of ulna,Ulna,zadnja strana lakatne kosti,,derived,,
+Facies posteromedialis fibulae,Posteromedial surface of fibula,Fibula,zadnje-unutrašnja strana lišnjače,,derived,,
+Facies sacropelvica ossis ilium,Sacropelvic surface of ilium,Os coxae,krsno-karlična strana bedrene kosti,sakropelvična strana,derived,,
+Facies superior ossis tali,Superior facet of talus,Os tali,gornja strana kolotura skočne kosti,gornja strana skočne kosti,derived,,
+Facies symphysialis ossis pubis,Symphysial surface of pubis,Os coxae,simfizna strana preponske kosti,simfizna površina,derived,,
+Facies temporalis alae majoris,Temporal surface of greater wing,Os sphenoideum,slepoočna strana velikog krila,,derived,,
+Facies temporalis ossis frontalis,Temporal surface of frontal bone,Os frontale,slepoočna strana čeone kosti,,derived,,
+Facies vestibularis dentis,Vestibular surface of tooth,Dens molaris primus inferioris,vestibularna strana zuba,,unconfirmed,,Stomatološka terminologija nije potvrđena u pregledanim izvorima.
+Foramen caecum ossis frontalis,Foramen caecum of frontal bone,Os frontale,slepi otvor čeone kosti,,derived,,
+Foramen intervertebrale,Intervertebral foramen,Vertebra lumborum III,međupršljenski otvor,,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,
+Foramen ischiadicum majus,Greater sciatic foramen,Os coxae,veliki sedalni otvor,,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,
+Foramen ischiadicum minus,Lesser sciatic foramen,Os coxae,mali sedalni otvor,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf | https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,
+Foramen magnum,Foramen magnum,Os occipitale,veliki potiljačni otvor,veliki otvor; foramen magnum,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://sr.wikipedia.org/sr-el/Потиљачна_кост,
+Foramen mentale,Mental foramen,Mandibula,bradni otvor,,confirmed,https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf,
+Foramen obturatum,Obturator foramen,Os coxae,zaporni otvor,veliki zaporni otvor; obturatorni otvor,confirmed,https://sr.wikipedia.org/sr-el/Карлична_кост | https://phaidrani.ni.ac.rs/open/o:1039,"sr.wikipedia: ""veliki zaporni otvor (foramen obturatum)""; MF Niš: ""obturatorni otvor""."
+Foramen ovale,Foramen ovale,Os sphenoideum,ovalni otvor,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,
+Foramen parietale,Parietal foramen,Os parietale,temeni otvor,,derived,,
+Foramen rotundum,Foramen rotundum,Os sphenoideum,okrugli otvor,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf | https://sr.wikipedia.org/sr-el/Криластонепчана_јама,
+Foramen spinosum,Foramen spinosum,Os sphenoideum,trnasti otvor,spinozni otvor,unconfirmed,,"Testovi koriste samo ""foramen spinosum""."
+Foramen transversarium,Foramen transversarium,Vertebra cervicalis IV,poprečni otvor,otvor poprečnog nastavka,derived,https://sr.wikipedia.org/sr-el/Вратни_пршљенови,"sr.wikipedia (Vratni pršljenovi): ""poprečni otvor"" (bez lat. naziva)."
+Foramen vertebrale,Vertebral foramen,Vertebra lumborum III,pršljenski otvor,,derived,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,"FSFV Beograd: ""pršljenski otvor"" (bez lat. naziva)."
+Foramina intervertebralia,Intervertebral foramina,Os sacrum,međupršljenski otvori,,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,
+Foramina sacralia anteriora,Anterior sacral foramina,Os sacrum,prednji krsni otvori,,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,
+Foramina sacralia posteriora,Posterior sacral foramina,Os sacrum,zadnji krsni otvori,,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,
+Fossa acetabuli,Acetabular fossa,Os coxae,jama acetabuluma,acetabularna jama; dno acetabuluma,derived,https://phaidrani.ni.ac.rs/open/o:1039,"MF Niš: ""dno acetabuluma (fossa acetabuli)""."
+Fossa cerebellaris,Cerebellar fossa,Os occipitale,malomoždana jama,jama malog mozga,unconfirmed,,Pridev nije potvrđen.
+Fossa cerebralis,Cerebral fossa,Os occipitale,velikomoždana jama,jama velikog mozga,unconfirmed,,Pridev nije potvrđen.
+Fossa condylaris,Condylar fossa,Os occipitale,kondilarna jama,,derived,,
+Fossa coronoidea,Coronoid fossa,Humerus,koronoidna jama,,derived,,
+Fossa digastrica,Digastric fossa,Mandibula,digastrična jama,dvotrbušna jama,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf | https://sr.wikipedia.org/sr-el/Доња_вилица,
+Fossa glandulae lacrimalis,Fossa for lacrimal gland,Os frontale,jama suzne žlezde,jama za suznu žlezdu,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf | https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf,
+Fossa glenoidea,Glenoid fossa,Scapula,čašična jama lopatice,zglobna čašica lopatice; glenoidna jama,derived,https://iceps.edu.rs/wp-content/uploads/2018/02/Osteologija-kosti-i-zglobovi-dr-Krstic-Vladimir.pdf,"ICEPS: ""čašična jama na spoljnom uglu lopatice"" (bez lat. naziva)."
+Fossa hypophysialis,Hypophysial fossa,Os sphenoideum,hipofizna jama,jama hipofize,unconfirmed,,"Testovi koriste samo ""fossa hypophysialis""."
+Fossa iliaca,Iliac fossa,Os coxae,bedrena jama,,derived,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,"MF Kragujevac: ""u levoj/desnoj bedrenoj jami"" (bez lat. naziva)."
+Fossa infraspinata,Infraspinous fossa,Scapula,podgrebena jama,potgrebena jama; infraspinatna jama,unconfirmed,,"""Podgrebena jama"" nađena samo u master radu FSFV (URL nije utvrđen)."
+Fossa intercondylaris,Intercondylar fossa,Os femoris,međukondilarna jama,interkondilarna jama,derived,https://sr.wikipedia.org/sr-el/Бутна_кост,"sr.wikipedia: ""interkondilarna jama""; ""međukondilarni"" potvrđeno u testu MF Kragujevac."
+Fossa malleoli lateralis,Malleolar fossa,Fibula,jama spoljašnjeg gležnja,,derived,,
+Fossa olecrani,Olecranon fossa,Humerus,jama lakatnog nastavka,olekranonska jama,derived,,
+Fossa pterygoidea,Pterygoid fossa,Os sphenoideum,pterigoidna jama,krilasta jama,derived,,
+Fossa radialis,Radial fossa,Humerus,radijalna jama,žbična jama,derived,,
+Fossa scaphoidea,Scaphoid fossa,Os sphenoideum,čunasta jama,,confirmed,https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf,
+Fossa subscapularis,Subscapular fossa,Scapula,podlopatična jama,,unconfirmed,,"""Podlopatična jama (fossa subscapularis)"" nađena samo u master radu FSFV (URL nije utvrđen)."
+Fossa supraspinata,Supraspinous fossa,Scapula,natgrebena jama,nadgrebena jama; supraspinatna jama,unconfirmed,,"""Nadgrebena jama"" nađena samo u master radu FSFV (URL nije utvrđen)."
+Fossa trochanterica,Trochanteric fossa,Os femoris,trohanterna jama,,derived,https://sr.wikipedia.org/sr-el/Бутна_кост,"sr.wikipedia: ""trohanterna jama"" (bez lat. naziva)."
+Fovea articularis capitis radii,Articular facet of head of radius,Radius,zglobna jamica glave žbice,,derived,,
+Fovea capitis ossis femoris,Fovea for ligament of head of femur,Os femoris,jamica glave butne kosti,,confirmed,https://fedorani.ni.ac.rs/fedora/get/o:870/bdef:Content/download,
+Fovea costalis inferior,Inferior costal facet,Vertebra thoracis VIII,donja rebarna jamica,donja rebarna zglobna jamica; donja rebarna poluglačica,derived,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,"MF Priština (K. Mitrovica) koristi ""zglobna rebarna glačica / poluglačica""."
+Fovea costalis processus transversi,Transverse costal facet,Vertebra thoracis VIII,rebarna jamica poprečnog nastavka,,derived,,
+Fovea costalis superior,Superior costal facet,Vertebra thoracis VIII,gornja rebarna jamica,gornja rebarna zglobna jamica; gornja rebarna poluglačica,derived,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,"MF Priština (K. Mitrovica) koristi ""gornja zglobna rebarna glačica""."
+Fovea dentis,Facet for dens,Atlas (C1),jamica za zub aksisa,zubna jamica atlasa,derived,,
+Fovea oblonga,Oblong fovea,Cartilago arytenoidea,duguljasta jamica,,unconfirmed,,
+Fovea sublingualis,Sublingual fossa,Mandibula,podjezična jama,podjezična jamica,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf | https://sr.wikipedia.org/sr-el/Доња_вилица,"MF Kragujevac: ""podjezična jama (fovea sublingualis)""; sr.wikipedia: ""podjezična jamica""."
+Fovea triangularis,Triangular fovea,Cartilago arytenoidea,trouglasta jamica,,unconfirmed,,
+Fovea trochlearis,Trochlear fovea,Os frontale,koloturna jamica,trohlearna jamica,unconfirmed,,
+Genion,Genion,Mandibula,genion,,unconfirmed,,Antropometrijska tačka; nije nađena u srpskim izvorima.
+Glabella,Glabella,Os frontale,glabela,međuobrvlje,confirmed,https://www.pmf.uns.ac.rs/studije/epublikacije/biologija/pavlica_rakic_humana_biologija.pdf | https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf,
+Gnathion,Gnathion,Mandibula,gnation,,confirmed,https://sr.wikipedia.org/sr-el/Доња_вилица,
+Hamulus ossis hamati,Hook of hamate bone,Os hamatum,kukica kukaste kosti,,unconfirmed,,Prevod za hamulus nije potvrđen.
+Hamulus pterygoideus,Pterygoid hamulus,Os sphenoideum,pterigoidna kukica,krilasta kukica,unconfirmed,,Prevod za hamulus nije potvrđen.
+Hiatus sacralis,Sacral hiatus,Os sacrum,krsni zjap,zjap krsnog kanala,derived,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,"FSFV Beograd: ""zjap krsnog kanala"" (bez lat. naziva)."
+Impressio ligamenti costoclavicularis,Impression for costoclavicular ligament,Clavicula,otisak rebarno-ključne veze,,unconfirmed,,Prevod za impressio (otisak) i naziv veze nisu potvrđeni uz lat. naziv.
+Incisura acetabuli,Acetabular notch,Os coxae,usek acetabuluma,acetabularni usek; čašični usek,confirmed,https://phaidrani.ni.ac.rs/open/o:1039 | https://fedorani.ni.ac.rs/fedora/get/o:870/bdef:Content/download,
+Incisura clavicularis,Clavicular notch,Manubrium sterni,ključni usek grudne kosti,klavikularni usek,derived,https://sr.wikipedia.org/sr-el/Кључна_кост,"sr.wikipedia: ""klavikularni usek"" (bez lat. naziva)."
+Incisura ethmoidea,Ethmoidal notch,Os frontale,sitasti usek,etmoidni usek,derived,,
+Incisura fibularis,Fibular notch,Tibia,lišnjačni usek golenjače,fibularni usek,unconfirmed,,"Pridev ""lišnjačni"" nije potvrđen."
+Incisura inferior vertebrae,Inferior vertebral notch,Vertebra lumborum III,donji pršljenski usek,,derived,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,"FSFV Beograd: ""usek (incisura vertebralis superior et inferior)""."
+Incisura ischiadica major,Greater sciatic notch,Os coxae,veliki sedalni usek,,derived,,
+Incisura ischiadica minor,Lesser sciatic notch,Os coxae,mali sedalni usek,,derived,,
+Incisura jugularis ossis occipitalis,Jugular notch of occipital bone,Os occipitale,jugularni usek potiljačne kosti,,derived,https://sr.wikipedia.org/sr-el/Потиљачна_кост,"sr.wikipedia: ""jugularni usek"" (bez lat. naziva)."
+Incisura mastoidea,Mastoid notch,Os temporale,mastoidni usek,,derived,,
+Incisura pterygoidea,Pterygoid notch,Os sphenoideum,pterigoidni usek,,derived,,
+Incisura radialis,Radial notch,Ulna,radijalni usek lakatne kosti,žbični usek,derived,,
+Incisura scapulae,Scapular notch,Scapula,usek lopatice,lopatični usek,derived,,
+Incisura spinoglenoidea,Spinoglenoid notch,Scapula,spinoglenoidni usek,,unconfirmed,,
+Incisura superior vertebrae,Superior vertebral notch,Vertebra lumborum III,gornji pršljenski usek,,derived,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,"FSFV Beograd: ""usek (incisura vertebralis superior et inferior)""."
+Incisura thyreoidea inferior,Inferior thyroid notch,Cartilago thyreoidea,donji štitasti usek,,confirmed,https://sr.wikipedia.org/sr-el/Штитаста_хрскавица,
+Incisura thyreoidea superior,Superior thyroid notch,Cartilago thyreoidea,gornji štitasti usek,,confirmed,https://sr.wikipedia.org/sr-el/Штитаста_хрскавица,
+Incisura trochlearis,Trochlear notch,Ulna,koloturni usek lakatne kosti,trohlearni usek,unconfirmed,,"Testovi koriste samo ""incisura trochlearis""."
+Incisura ulnaris,Ulnar notch,Radius,ulnarni usek žbice,lakatni usek žbice,derived,,
+Incisurae costales,Costal notches,Corpus sterni,rebarni useci grudne kosti,,derived,,
+Jugum sphenoideum,Sphenoidal yoke,Os sphenoideum,klinasti jaram,jugum sphenoidale,unconfirmed,,
+Labium externum cristae iliacae,Outer lip of iliac crest,Os coxae,spoljašnja usna bedrenog grebena,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Labium internum cristae iliacae,Inner lip of iliac crest,Os coxae,unutrašnja usna bedrenog grebena,,derived,,
+Lamina arcus vertebrae,Lamina of vertebral arch,Vertebra lumborum III,ploča pršljenskog luka,pločica luka pršljena,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,
+Lamina cartilaginis cricoideae,Lamina of cricoid cartilage,Cartilago cricoidea,ploča prstenaste hrskavice,ploča krikoidne hrskavice,derived,,
+Lamina cartilaginis thryeoideae,Lamina of thyroid cartilage,Cartilago thyreoidea,ploča štitaste hrskavice,,derived,,"Lat. niz ima slovnu grešku (""thryeoideae"" umesto thyreoideae/thyroideae)."
+Lamina lateralis processus pterygoidei,Lateral pterygoid plate,Os sphenoideum,spoljašnji list pterigoidnog nastavka,spoljašnji list krilastog nastavka,derived,,
+Lamina medialis processus pterygoidei,Medial pterygoid plate,Os sphenoideum,unutrašnji list pterigoidnog nastavka,unutrašnji list krilastog nastavka,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,
+Lamina orbitalis ossis frontalis,Orbital plate of frontal bone,Os frontale,orbitalni list čeone kosti,orbitalna ploča čeone kosti,derived,,
+Limbus sphenoideus,Limbus of sphenoid,Os sphenoideum,klinasti rub,limbus sphenoidalis,unconfirmed,,
+Linea arcuata ossis ilium,Arcuate line of ilium,Os coxae,lučna linija bedrene kosti,,unconfirmed,,"Pridev ""lučni"" za arcuatus nije potvrđen; testovi koriste ""linea arcuata""."
+Linea aspera,Linea aspera,Os femoris,hrapava linija,,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,
+Linea glutea anterior,Anterior gluteal line,Os coxae,prednja glutealna linija,prednja sedalna linija,unconfirmed,,Pridev za gluteus nije potvrđen.
+Linea glutea inferior,Inferior gluteal line,Os coxae,donja glutealna linija,donja sedalna linija,unconfirmed,,Pridev za gluteus nije potvrđen.
+Linea glutea posterior,Posterior gluteal line,Os coxae,zadnja glutealna linija,zadnja sedalna linija,unconfirmed,,Pridev za gluteus nije potvrđen.
+Linea intercondylaris,Intercondylar line,Os femoris,međukondilarna linija,interkondilarna linija,derived,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf | https://sr.wikipedia.org/sr-el/Бутна_кост,"MF Kragujevac: ""međukondilarna linija""; sr.wikipedia: ""interkondilarna linija"" (oba bez lat. naziva)."
+Linea intermedia,Intermediate zone,Os coxae,srednja linija bedrenog grebena,intermedijarna linija,derived,,
+Linea intertrochanterica,Intertrochanteric line,Os femoris,intertrohanterna linija,međutrohanterna linija,confirmed,https://sr.wikipedia.org/sr-el/Бутна_кост | https://phaidrani.ni.ac.rs/open/o:1039,
+Linea musculi solei,Soleal line,Tibia,linija listolikog mišića,soleusna linija; linija mišića soleusa,unconfirmed,,"Testovi koriste samo ""linea musculi solei""."
+Linea mylohyoidea,Mylohyoid line,Mandibula,milohioidna linija,,confirmed,https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf,
+Linea nuchalis inferior,Inferior nuchal line,Os occipitale,donja potiljačna linija,donja vratna linija,derived,https://sr.wikipedia.org/sr-el/Потиљачна_кост,
+Linea nuchalis superior,Superior nuchal line,Os occipitale,gornja potiljačna linija,gornja vratna linija,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,
+Linea nuchalis suprema,Supreme nuchal line,Os occipitale,najviša potiljačna linija,,derived,https://sr.wikipedia.org/sr-el/Потиљачна_кост,
+Linea obliqua cartilaginis thyreoideae,Oblique line of thyroid cartilage,Cartilago thyreoidea,kosa linija štitaste hrskavice,,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://sr.wikipedia.org/sr-el/Штитаста_хрскавица,
+Linea obliqua mandibulae,Oblique line of mandible,Mandibula,kosa linija donje vilice,,derived,https://sr.wikipedia.org/sr-el/Доња_вилица,"sr.wikipedia: ""kosa linija"" (bez lat. naziva)."
+Linea pectinea,Pectineal line of femur,Os femoris,češljasta linija,pektinealna linija,unconfirmed,,
+Linea supracondylaris lateralis,Lateral supracondylar line,Os femoris,spoljašnja natkondilarna linija,lateralna suprakondilarna linija,unconfirmed,,
+Linea supracondylaris medialis,Medial supracondylar line,Os femoris,unutrašnja natkondilarna linija,medijalna suprakondilarna linija,unconfirmed,,
+Linea temporalis,Temporal line,Os frontale,slepoočna linija,,derived,,
+Linea temporalis inferior,Inferior temporal line,Os parietale,donja slepoočna linija,,derived,,
+Linea temporalis superior,Superior temporal line,Os parietale,gornja slepoočna linija,,derived,,
+Linea trapezoidea,Trapezoid line,Clavicula,trapezoidna linija,,derived,https://sr.wikipedia.org/sr-el/Кључна_кост,"sr.wikipedia: ""trapezoidna linija"" (bez lat. naziva)."
+Lineae transversae,Transverse ridges,Os sacrum,poprečne linije krsne kosti,,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,
+Lingula sphenoidea,Sphenoidal lingula,Os sphenoideum,jezičak klinaste kosti,klinasti jezičak,derived,,
+Malleolus lateralis,Lateral malleolus,Fibula,spoljašnji gležanj,lateralni maleolus,confirmed,https://www.pmf.uns.ac.rs/studije/epublikacije/biologija/pavlica_rakic_humana_biologija.pdf,
+Malleolus medialis,Medial malleolus,Tibia,unutrašnji gležanj,medijalni maleolus,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://www.pmf.uns.ac.rs/studije/epublikacije/biologija/pavlica_rakic_humana_biologija.pdf,
+Malleolus posterior,Posterior malleolus,Tibia,zadnji gležanj,zadnji maleolus,derived,,Klinički naziv za zadnju ivicu donjeg okrajka golenjače; nije TA termin.
+Manubrium mallei,Handle of malleus,Malleus,držak čekića,drška čekića,confirmed,https://sr.wikipedia.org/sr-el/Čekić_(kost),
+Margo acetabuli,Acetabular margin,Os coxae,ivica acetabuluma,acetabularna ivica,derived,https://phaidrani.ni.ac.rs/open/o:1039,"MF Niš: ""ivica acetabuluma"" (bez lat. naziva)."
+Margo anterior fibulae,Anterior border of fibula,Fibula,prednja ivica lišnjače,,derived,,
+Margo anterior humeri,Anterior border of humerus,Humerus,prednja ivica ramene kosti,,derived,,
+Margo anterior radii,Anterior border of radius,Radius,prednja ivica žbice,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Margo anterior tibiae,Anterior border of tibia,Tibia,prednja ivica golenjače,prednji greben golenjače,derived,https://sr.wikipedia.org/sr-el/Голењача,
+Margo anterior ulnae,Anterior border of ulna,Ulna,prednja ivica lakatne kosti,,derived,,
+Margo frontalis alae majoris,Frontal margin of greater wing,Os sphenoideum,čeona ivica velikog krila,,derived,,
+Margo frontalis ossis parietalis,Frontal border of parietal bone,Os parietale,čeona ivica temene kosti,prednja ivica temene kosti,derived,,
+Margo interosseus radii,Interosseous border of radius,Radius,međukoštana ivica žbice,unutrašnja ivica žbice,derived,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,"MF Kragujevac: ""unutrašnja (margo interosseus)"" za žbicu."
+Margo interosseus tibiae,Interosseous border of tibia,Tibia,međukoštana ivica golenjače,spoljašnja ivica golenjače,derived,,
+Margo interosseus ulnae,Interosseous border of ulna,Ulna,međukoštana ivica lakatne kosti,spoljašnja ivica lakatne kosti,derived,,
+Margo lateralis humeri,Lateral border of humerus,Humerus,spoljašnja ivica ramene kosti,,derived,,
+Margo lateralis scapulae,Lateral border of scapula,Scapula,spoljašnja ivica lopatice,,derived,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,"MF Kragujevac: ""na spoljašnjoj ivici lopatice"" (bez lat. naziva)."
+Margo mastoideus ossis occipitalis,Mastoid border of occipital bone,Os occipitale,mastoidna ivica potiljačne kosti,,derived,,
+Margo medialis fibulae,Medial border of fibula,Fibula,unutrašnja ivica lišnjače,,derived,,
+Margo medialis humeri,Medial border of humerus,Humerus,unutrašnja ivica ramene kosti,,derived,,
+Margo medialis scapulae,Medial border of scapula,Scapula,unutrašnja ivica lopatice,,derived,,
+Margo medialis tibiae,Medial border of tibia,Tibia,unutrašnja ivica golenjače,,derived,,
+Margo nasalis ossis frontalis,Nasal margin of frontal bone,Os frontale,nosna ivica čeone kosti,,derived,,
+Margo occipitalis ossis parietalis,Occipital border of parietal bone,Os parietale,potiljačna ivica temene kosti,zadnja ivica temene kosti,derived,,
+Margo occipitalis ossis temporalis,Occipital margin of temporal bone,Os temporale,potiljačna ivica slepoočne kosti,,derived,,
+Margo parietalis alae majoris,Parietal margin of greater wing,Os sphenoideum,temena ivica velikog krila,,derived,,
+Margo parietalis ossis frontalis,Parietal margin of frontal bone,Os frontale,temena ivica čeone kosti,,derived,,
+Margo posterior fibulae,Posterior border of fibula,Fibula,zadnja ivica lišnjače,,derived,,
+Margo posterior radii,Posterior border of radius,Radius,zadnja ivica žbice,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Margo posterior ulnae,Posterior border of ulna,Ulna,zadnja ivica lakatne kosti,,derived,,
+Margo sagittalis ossis parietalis,Sagittal border of parietal bone,Os parietale,sagitalna ivica temene kosti,gornja ivica temene kosti,derived,,
+Margo sphenoideus ossis frontalis,Sphenoidal margin of frontal bone,Os frontale,klinasta ivica čeone kosti,sfenoidalna ivica čeone kosti,derived,,
+Margo squamosus alae majoris,Squamosal margin of greater wing,Os sphenoideum,ljuskasta ivica velikog krila,,derived,,
+Margo squamosus ossis parietalis,Squamosal border of parietal bone,Os parietale,ljuskasta ivica temene kosti,donja ivica temene kosti,derived,,
+Margo superior scapulae,Superior border of scapula,Scapula,gornja ivica lopatice,,derived,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,"MF Kragujevac: ""na gornjoj ivici lopatice"" (bez lat. naziva)."
+Margo zygomaticus alae majoris,Zygomatic margin of greater wing,Os sphenoideum,jabučna ivica velikog krila,,derived,,
+Massa lateralis atlantis,Lateral mass,Atlas (C1),bočna masa atlasa,pobočna masa atlasa,derived,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,"FSFV Beograd: ""pobočne mase (massae laterales)""."
+Olecranon,Olecranon,Ulna,lakatni nastavak,olekranon,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Os ilium,Ilium,Os coxae,bedrena kost,bedrenjača,confirmed,https://www.np.ac.rs/assets/docs/ispitna-pitanja/zdrastvena-nega/anatomija.pdf | https://sr.wikipedia.org/sr-el/Карлична_кост | https://studenti.rs/skripte/anatomija-karlice/ | https://iceps.edu.rs/wp-content/uploads/2018/02/Osteologija-kosti-i-zglobovi-dr-Krstic-Vladimir.pdf | https://slideshare.net/mdraginaj/kosti-donjih-ekstremiteta,Preuzeto iz kosti-latin-srpski.csv.
+Os ischii,Ischium,Os coxae,sedalna kost,sedališna kost,confirmed,https://www.np.ac.rs/assets/docs/ispitna-pitanja/zdrastvena-nega/anatomija.pdf | https://sr.wikipedia.org/sr-el/Карлична_кост | https://studenti.rs/skripte/anatomija-karlice/ | https://slideshare.net/mdraginaj/kosti-donjih-ekstremiteta,Preuzeto iz kosti-latin-srpski.csv.
+Os pubis,Pubis,Os coxae,preponska kost,stidna kost,confirmed,https://www.np.ac.rs/assets/docs/ispitna-pitanja/zdrastvena-nega/anatomija.pdf | https://sr.wikipedia.org/sr-el/Карлична_кост | https://studenti.rs/skripte/anatomija-karlice/ | https://slideshare.net/mdraginaj/kosti-donjih-ekstremiteta,Preuzeto iz kosti-latin-srpski.csv.
+Pars basilaris ossis occipitalis,Basilar part of occipital bone,Os occipitale,bazilarni deo potiljačne kosti,,confirmed,https://sr.wikipedia.org/sr-el/Потиљачна_кост | https://iceps.edu.rs/wp-content/uploads/2018/02/Osteologija-kosti-i-zglobovi-dr-Krstic-Vladimir.pdf,
+Pars costalis processus transversi,Costal part of transverse process,Vertebra lumborum III,rebarni deo poprečnog nastavka,,derived,,
+Pars frontalis marginis orbitalis,Frontal part of orbital margin,Os frontale,čeoni deo orbitalne ivice,,derived,,
+Pars interarticularis arcus vertebrae,Pars interarticularis of vertebral arch,Vertebra lumborum III,međuzglobni deo luka pršljena,interartikularni deo luka pršljena; istmus,unconfirmed,,
+Pars lateralis ossis occipitalis,Lateral part of occipital bone,Os occipitale,bočni deo potiljačne kosti,,confirmed,https://sr.wikipedia.org/sr-el/Потиљачна_кост | https://iceps.edu.rs/wp-content/uploads/2018/02/Osteologija-kosti-i-zglobovi-dr-Krstic-Vladimir.pdf | https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf,
+Pars lateralis ossis sacri,Lateral part of sacrum,Os sacrum,bočni deo krsne kosti,,derived,,
+Pars lateralis processus transversi,Lateral part of transverse process,Vertebra lumborum III,bočni deo poprečnog nastavka,spoljašnji deo poprečnog nastavka,derived,,
+Pars nasalis ossis frontalis,Nasal part of frontal bone,Os frontale,nosni deo čeone kosti,,derived,,
+Pars orbitalis ossis frontalis,Orbital part of frontal bone,Os frontale,orbitalni deo čeone kosti,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf | https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf,
+Pars petrosa ossis temporalis,Petrous part of temporal bone,Os temporale,petrozni deo slepoočne kosti,piramida slepoočne kosti; stenoviti deo,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,"Izvori se razlikuju: MF Kragujevac koristi ""piramida slepoočne kosti (pars petrosa ossis temporalis)""."
+Pars squamosa ossis temporalis,Squamous part of temporal bone,Os temporale,ljuskasti deo slepoočne kosti,ljuska slepoočne kosti,derived,,
+Pars tympanica ossis temporalis,Tympanic part of temporal bone,Os temporale,bubni deo slepoočne kosti,timpanični deo slepoočne kosti,derived,,
+Pecten ossis pubis,Pecten pubis,Os coxae,češalj preponske kosti,preponski češalj,unconfirmed,,Prevod za pecten nije potvrđen; testovi koriste lat. naziv.
+Pediculus arcus vertebrae,Pedicle of vertebral arch,Vertebra lumborum III,koren luka pršljena,nožica luka pršljena; peteljka pršljena,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,"sr.wikipedia ima i ""peteljka pršljena""."
+Planum occipitale,Occipital plane,Os occipitale,potiljačna ravan,potiljačno polje,unconfirmed,,
+Planum tibiae,Tibial plateau,Tibia,plato golenjače,tibijalni plato,unconfirmed,https://sr.wikipedia.org/sr-el/Голењача,"Nije TA termin; sr.wikipedia: ""tibijalni plato""."
+Processus anterior calcanei,Anterior process of calcaneus,Calcaneus,prednji nastavak petne kosti,,derived,,
+Processus anterior mallei,Anterior process of malleus,Malleus,prednji nastavak čekića,,derived,,
+Processus articularis superior ossis sacri,Superior articular process of sacrum,Os sacrum,gornji zglobni nastavak krsne kosti,,derived,,
+Processus articularis superior vertebrae,Superior articular process of vertebra,Vertebra lumborum III,gornji zglobni nastavak pršljena,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf | https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,
+Processus clinoideus anterior,Anterior clinoid process,Os sphenoideum,prednji klinoidni nastavak,,derived,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,"MF Kragujevac: ""prednje klinoidne nastavke"" (bez lat. naziva)."
+Processus clinoideus posterior,Posterior clinoid process,Os sphenoideum,zadnji klinoidni nastavak,,derived,,
+Processus coracoideus,Coracoid process,Scapula,kljunasti nastavak lopatice,korakoidni nastavak,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf | https://iceps.edu.rs/wp-content/uploads/2018/02/Osteologija-kosti-i-zglobovi-dr-Krstic-Vladimir.pdf,
+Processus coronoideus ulnae,Coronoid process of ulna,Ulna,koronoidni nastavak lakatne kosti,krunasti nastavak lakatne kosti,derived,,"""Koronoidni nastavak"" potvrđen za donju vilicu (sr.wikipedia)."
+Processus glenoideus scapulae,Glenoid process of scapula,Scapula,glenoidni nastavak lopatice,,unconfirmed,,
+Processus intrajugularis ossis occipitalis,Intrajugular process of occipital bone,Os occipitale,intrajugularni nastavak potiljačne kosti,,unconfirmed,,
+Processus jugularis,Jugular process,Os occipitale,jugularni nastavak,,confirmed,https://sr.wikipedia.org/sr-el/Потиљачна_кост,
+Processus lateralis mallei,Lateral process of malleus,Malleus,spoljašnji nastavak čekića,lateralni nastavak čekića,derived,,
+Processus lateralis ossis tali,Lateral process of talus,Os tali,spoljašnji nastavak skočne kosti,,derived,,
+Processus lateralis tuberis calcanei,Lateral process of calcaneal tuberosity,Calcaneus,spoljašnji nastavak petne kvrge,,derived,,
+Processus lenticularis incudis,Lenticular process of incus,Incus,lentikularni nastavak nakovnja,sočivasti nastavak nakovnja,confirmed,https://sr.wikipedia.org/sr-el/Наковањ_(кост),
+Processus mastoideus,Mastoid process,Os temporale,mastoidni nastavak,sisasti nastavak,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf | https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf,
+Processus medialis tuberis calcanei,Medial process of calcaneal tuberosity,Calcaneus,unutrašnji nastavak petne kvrge,,derived,,
+Processus muscularis,Muscular process,Cartilago arytenoidea,mišićni nastavak aritenoidne hrskavice,,unconfirmed,,"Srpski naziv za cartilago arytenoidea nije potvrđen; ""mišićni nastavak"" je izveden."
+Processus posterior ossis tali,Posterior process of talus,Os tali,zadnji nastavak skočne kosti,,derived,,
+Processus pterygoideus,Pterygoid process,Os sphenoideum,pterigoidni nastavak,krilasti nastavak,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf | https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf,"Izvori se razlikuju: sr.wikipedia i ICEPS imaju ""krilasti nastavak (processus pterygoideus)""."
+Processus pterygospinosus,Pterygospinous process,Os sphenoideum,pterigospinozni nastavak,,unconfirmed,,
+Processus spinosus,Spinous process,Vertebra lumborum III,rtni nastavak,trnasti nastavak; šiljasti nastavak,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf | https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,"Izvori se razlikuju: fakulteti (Kragujevac, K. Mitrovica, FSFV Beograd) ""rtni nastavak""; sr.wikipedia i ICEPS ""trnasti nastavak""."
+Processus styloideus ossis temporalis,Styloid process of temporal bone,Os temporale,stiloidni nastavak slepoočne kosti,šiljasti nastavak,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf | https://sr.wikipedia.org/sr-el/Подјезична_кост,
+Processus styloideus ossis tertii metacarpi,Styloid process of third metacarpal bone,Os tertium metacarpi,stiloidni nastavak treće kosti doručja,,derived,,
+Processus styloideus radii,Radial styloid process,Radius,stiloidni nastavak žbice,,derived,,
+Processus styloideus ulnae,Ulnar styloid process,Ulna,stiloidni nastavak lakatne kosti,,derived,,
+Processus transversus,Transverse process,Vertebra lumborum III,poprečni nastavak,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf | https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,
+Processus uncinatus vertebrae,Uncinate process of vertebra,Vertebra cervicalis IV,kukasti nastavak pršljena,uncinatni nastavak,unconfirmed,,"Prevod za ""uncinatus"" nije potvrđen."
+Processus vaginalis ossis sphenoidei,Vaginal process of sphenoid bone,Os sphenoideum,vaginalni nastavak klinaste kosti,omotački nastavak,unconfirmed,,
+Processus vocalis,Vocal process,Cartilago arytenoidea,glasni nastavak aritenoidne hrskavice,vokalni nastavak,unconfirmed,,Srpski naziv za cartilago arytenoidea nije potvrđen.
+Processus zygomaticus ossis frontalis,Zygomatic process of frontal bone,Os frontale,jabučni nastavak čeone kosti,,derived,,
+Prominentia laryngea,Laryngeal prominence,Cartilago thyreoidea,grkljansko ispupčenje,Adamova jabučica,confirmed,https://sr.wikipedia.org/sr-el/Штитаста_хрскавица,
+Promontorium,Promontory,Os sacrum,promontorijum,rt krsne kosti,confirmed,https://phaidrabg.bg.ac.rs/open/o:20429,
+Protuberantia mentalis,Mental protuberance,Mandibula,bradno ispupčenje,bradna kvrga,derived,https://sr.wikipedia.org/sr-el/Доња_вилица,"sr.wikipedia: ""bradno ispupčenje"" (bez lat. naziva)."
+Protuberantia occipitalis externa,External occipital protuberance,Os occipitale,spoljašnja potiljačna kvrga,,confirmed,https://sr.wikipedia.org/sr-el/Потиљачна_кост,
+Protuberantia occipitalis interna,Internal occipital protuberance,Os occipitale,unutrašnja potiljačna kvrga,,confirmed,https://sr.wikipedia.org/sr-el/Потиљачна_кост,
+Radix dentis,Root of tooth,Dens molaris primus inferioris,koren zuba,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,
+Ramus inferior ossis pubis,Inferior pubic ramus,Os coxae,donja grana preponske kosti,,derived,,
+Ramus ischiopubicus,Ischiopubic ramus,Os coxae,sedalno-preponska grana,ishiopubična grana,derived,,
+Ramus ossis ischii,Ramus of ischium,Os coxae,grana sedalne kosti,,derived,,
+Ramus superior ossis pubis,Superior pubic ramus,Os coxae,gornja grana preponske kosti,gornja pubična grana,derived,https://phaidrani.ni.ac.rs/open/o:1039,"MF Niš: ""gornja pubična grana"" (bez lat. naziva)."
+Sella turcica,Sella turcica,Os sphenoideum,tursko sedlo,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf | https://sr.wikipedia.org/sr-el/Клинаста_кост,
+Septum sinuum frontalium,Septum of frontal sinuses,Sinus ossis frontalis,pregrada čeonih sinusa,međusinusna pregrada,derived,https://sr.wikipedia.org/sr-el/Чеони_синус,"sr.wikipedia: ""međusinusna pregrada (septum sinuum frontalium)""."
+Septum sinuum sphenoideorum,Septum of sphenoidal sinuses,Sinus ossis sphenoidei,pregrada klinastih sinusa,koštana pregrada klinastih sinusa,derived,https://sr.wikipedia.org/sr-el/Клинасти_синус,"sr.wikipedia: ""koštana pregrada (septum sinuum sphenoidalium)""."
+Sinus tarsi,Tarsal sinus,Calcaneus,tarzalni sinus,sinus nožja,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,"MF Priština (K. Mitrovica): ""u tarsalnom sinusu (sinus tarsi)""."
+Spina iliaca anterior inferior,Anterior inferior iliac spine,Os coxae,prednja donja bedrena bodlja,,derived,,
+Spina iliaca anterior superior,Anterior superior iliac spine,Os coxae,prednja gornja bedrena bodlja,prednjogornja bedrena bodlja,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Spina iliaca posterior inferior,Posterior inferior iliac spine,Os coxae,zadnja donja bedrena bodlja,,derived,,
+Spina iliaca posterior superior,Posterior superior iliac spine,Os coxae,zadnja gornja bedrena bodlja,,derived,,
+Spina ischiadica,Ischial spine,Os coxae,sedalna bodlja,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Spina mentalis inferior,Inferior mental spine,Mandibula,donja bradna bodlja,,derived,https://sr.wikipedia.org/sr-el/Доња_вилица,"sr.wikipedia: ""bradna bodlja""."
+Spina mentalis superior,Superior mental spine,Mandibula,gornja bradna bodlja,,derived,https://sr.wikipedia.org/sr-el/Доња_вилица,"sr.wikipedia: ""bradna bodlja""."
+Spina nasalis ossis frontalis,Nasal spine of frontal bone,Os frontale,nosna bodlja čeone kosti,,derived,,
+Spina ossis sphenoidei,Spine of sphenoid bone,Os sphenoideum,bodlja klinaste kosti,,derived,,
+Spina scapulae,Spine of scapula,Scapula,greben lopatice,lopatični greben,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Squama frontalis,Squamous part of frontal bone,Os frontale,čeona ljuska,ljuska čeone kosti,derived,,
+Squama occipitalis,Squamous part of occipital bone,Os occipitale,ljuska potiljačne kosti,potiljačna ljuska,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://sr.wikipedia.org/sr-el/Потиљачна_кост | https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf,
+Sulci tendinum extensorum,Grooves for extensor tendons,Radius,žlebovi tetiva opružača,,derived,,
+Sulcus arteriae meningeae mediae,Groove for middle meningeal artery,Os parietale,žleb srednje moždanične arterije,,unconfirmed,,Naziv arterije nije potvrđen.
+Sulcus arteriae vertebralis,Groove for vertebral artery,Atlas (C1),žleb kičmene arterije,,derived,,
+Sulcus calcanei,Calcaneal sulcus,Calcaneus,žleb petne kosti,,derived,,
+Sulcus carotidis,Carotid sulcus,Os sphenoideum,karotidni žleb,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,"Lat. oblik u ulazu je ""carotidis""; TA oblik je sulcus caroticus."
+Sulcus chiasmaticus,Chiasmatic sulcus,Os sphenoideum,hijazmatični žleb,žleb optičke hijazme; prehijazmatični žleb,unconfirmed,,
+Sulcus costae,Costal groove,Sexta costa,rebarni žleb,žleb rebra,derived,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,"MF Kragujevac: ""žleb označen kao sulcus costae""."
+Sulcus hamuli pterygoidei,Groove of pterygoid hamulus,Os sphenoideum,žleb pterigoidne kukice,,unconfirmed,,Prevod za hamulus nije potvrđen.
+Sulcus intertubercularis,Intertubercular sulcus,Humerus,međukvržni žleb,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Sulcus malleolaris fibulae,Malleolar groove of fibula,Fibula,gležanjski žleb lišnjače,,derived,,
+Sulcus malleolaris tibiae,Malleolar groove of tibia,Tibia,gležanjski žleb golenjače,,derived,,
+Sulcus musculi subclavii,Groove for subclavius muscle,Clavicula,žleb potključnog mišića,,derived,,
+Sulcus nervi radialis,Radial groove,Humerus,žleb žbičnog živca,žleb radijalnog živca,unconfirmed,,Srpski naziv živca nije potvrđen uz lat. naziv.
+Sulcus nervi spinalis,Groove for spinal nerve,Vertebra cervicalis IV,žleb kičmenog živca,,derived,,
+Sulcus nervi ulnaris,Groove for ulnar nerve,Humerus,žleb lakatnog živca,žleb ulnarnog živca,unconfirmed,,Srpski naziv živca nije potvrđen uz lat. naziv.
+Sulcus obturatorius,Obturator groove,Os coxae,zaporni žleb,,derived,,
+Sulcus ossis tali,Talar sulcus,Os tali,žleb skočne kosti,,derived,,
+Sulcus popliteus,Groove for popliteus muscle,Os femoris,žleb zatkolenog mišića,žleb za popliteus,derived,https://sr.wikipedia.org/sr-el/Бутна_кост,"sr.wikipedia: ""žleb za popliteus""."
+Sulcus sinus marginalis,Groove for marginal sinus,Os occipitale,žleb ivičnog sinusa,žleb marginalnog sinusa,unconfirmed,,
+Sulcus sinus occipitalis,Groove for occipital sinus,Os occipitale,žleb potiljačnog sinusa,,derived,,
+Sulcus sinus transversi,Groove for transverse sinus,Os occipitale,žleb poprečnog sinusa,,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B2.pdf,
+Sulcus supraacetabularis,Supra-acetabular groove,Os coxae,natčašični žleb,supraacetabularni žleb,unconfirmed,,
+Sulcus tendinis flexoris longi hallucis calcanei,Groove for tendon of flexor hallucis longus of calcaneus,Calcaneus,žleb tetive dugog pregibača palca na petnoj kosti,,derived,,
+Sulcus tendinis flexoris longi hallucis ossis tali,Groove for tendon of flexor hallucis longus of talus,Os tali,žleb tetive dugog pregibača palca na skočnoj kosti,,derived,,
+Sulcus tendinis musculi fibularis longi ossis cuboidei,Groove for tendon of fibularis longus muscle of cuboid bone,Os cuboideum,žleb tetive dugog lišnjačnog mišića na kockastoj kosti,,unconfirmed,,Naziv mišića nije potvrđen.
+Sulcus tubae auditivae,Sulcus of auditory tube,Os sphenoideum,žleb slušne tube,žleb Eustahijeve tube,unconfirmed,,
+Sustentaculum tali,Sustentaculum tali,Calcaneus,podupirač skočne kosti,sustentakulum tali,unconfirmed,,"Izvori koriste lat. naziv ""sustentaculum tali""."
+Tegmen tympani,Tegmen tympani,Os temporale,krov bubne duplje,gornji zid bubne duplje,unconfirmed,,"Prevod za tegmen nije potvrđen; MF Kragujevac navodi ""gornji zid bubne duplje""."
+Trochanter major,Greater trochanter,Os femoris,veliki trohanter,velika kvrga butne kosti; veliki obrtač,confirmed,https://sr.wikipedia.org/sr-el/Бутна_кост | https://phaidrabg.bg.ac.rs/open/o:18432 | https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf | https://www.pmf.uns.ac.rs/studije/epublikacije/biologija/pavlica_rakic_humana_biologija.pdf,"Izvori se razlikuju: MF Niš (dis. Todorović) ""velika kvrga butne kosti (trochanter major)""."
+Trochanter minor,Lesser trochanter,Os femoris,mali trohanter,mala kvrga butne kosti; mali obrtač,confirmed,https://sr.wikipedia.org/sr-el/Бутна_кост | https://www.pmf.uns.ac.rs/studije/epublikacije/biologija/pavlica_rakic_humana_biologija.pdf,"Izvori se razlikuju: MF Niš ""mala kvrga butne kosti (trochanter minor)""."
+Trochlea humeri,Trochlea of humerus,Humerus,kolotur ramene kosti,trohlea ramenice,derived,,"""Kolotur"" potvrđen za skočnu kost."
+Trochlea ossis tali,Trochlea of talus,Os tali,kolotur skočne kosti,valjak skočne kosti,confirmed,https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf | https://www.fsfv.ni.ac.rs/files/documents/oas/cetvrta_godina/korektivna/skolska_19_20/nastavna_jedinica_za_maj.pdf,"Izvori se razlikuju: FSFV Niš ""valjak skočne kosti (trochlea tali)""."
+Trochlea phalangis manus,Trochlea of phalanx of hand,Phalanx proximalis tertium digitorum manus,kolotur članka prsta šake,,derived,,
+Trochlea phalangis pedis,Trochlea of phalanx of foot,Phalanx proximalis tertium digitorum pedis,kolotur članka prsta stopala,,derived,,
+Tuber calcanei,Calcaneal tuberosity,Calcaneus,petna kvrga,kvrga petne kosti,confirmed,https://www.fsfv.ni.ac.rs/files/documents/oas/cetvrta_godina/korektivna/skolska_19_20/nastavna_jedinica_za_maj.pdf,
+Tuber ischiadicum,Ischial tuberosity,Os coxae,sedalna kvrga,,derived,,
+Tuberculum adductorium,Adductor tubercle,Os femoris,aduktorska kvržica,kvržica privodioca,derived,https://sr.wikipedia.org/sr-el/Бутна_кост,"sr.wikipedia: ""adduktorska kvržica"" (bez lat. naziva)."
+Tuberculum anterius atlantis,Anterior tubercle of atlas,Atlas (C1),prednja kvržica atlasa,,derived,https://sr.wikipedia.org/sr-el/Вратни_пршљенови,"sr.wikipedia: ""prednja kvržica atlasa"" (bez lat. naziva)."
+Tuberculum anterius processus transversi,Anterior tubercle of transverse process,Vertebra cervicalis IV,prednja kvržica poprečnog nastavka,prednja kvrga poprečnog nastavka,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get | https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf,"Stomatološki BG: ""prednja kvrga (tuberculum anterius) poprečnog nastavka""."
+Tuberculum calcanei,Calcaneal tubercle,Calcaneus,kvržica petne kosti,,derived,,
+Tuberculum conoideum,Conoid tubercle,Clavicula,konoidna kvržica,kupasta kvržica,confirmed,https://sr.wikipedia.org/sr-el/Кључна_кост,
+Tuberculum costae,Tubercle of rib,Sexta costa,kvržica rebra,rebarna kvržica,confirmed,https://iceps.edu.rs/wp-content/uploads/2018/02/Osteologija-kosti-i-zglobovi-dr-Krstic-Vladimir.pdf | https://med.pr.ac.rs/wp-content/uploads/2024/11/Medicina-test-pitanja.pdf,
+Tuberculum deltoideum,Deltoid tubercle,Scapula,deltoidna kvržica,,derived,,
+Tuberculum dorsale radii,Dorsal radial tubercle,Radius,zadnja kvržica žbice,dorzalna kvržica žbice; Listerova kvržica,derived,,
+Tuberculum iliacum,Iliac tubercle,Os coxae,bedrena kvržica,,derived,,
+Tuberculum infraglenoideum,Infraglenoid tubercle,Scapula,infraglenoidna kvržica,kvržica ispod zglobne čašice,unconfirmed,,
+Tuberculum intercondylare laterale,Lateral intercondylar tubercle,Tibia,spoljašnja međukondilarna kvržica,,derived,,
+Tuberculum intercondylare mediale,Medial intercondylar tubercle,Tibia,unutrašnja međukondilarna kvržica,,derived,,
+Tuberculum laterale,Lateral tubercle,Os tali,spoljašnja kvržica zadnjeg nastavka skočne kosti,,derived,,
+Tuberculum ligamenti transversi,Transverse ligament tubercle,Atlas (C1),kvržica poprečne veze atlasa,,derived,,
+Tuberculum majus,Greater tubercle,Humerus,velika kvržica ramene kosti,velika kvrga ramene kosti,derived,,"Nije nađeno uz lat. naziv; u srpskim udžbenicima se navodi i ""velika kvrga"" - proveriti u udžbeniku."
+Tuberculum mediale,Medial tubercle,Os tali,unutrašnja kvržica zadnjeg nastavka skočne kosti,,derived,,
+Tuberculum mentale,Mental tubercle,Mandibula,bradna kvržica,,derived,,
+Tuberculum minus,Lesser tubercle,Humerus,mala kvržica ramene kosti,mala kvrga ramene kosti,derived,,"Nije nađeno uz lat. naziv; u srpskim udžbenicima se navodi i ""mala kvrga"" - proveriti u udžbeniku."
+Tuberculum obturatorium anterius,Anterior obturator tubercle,Os coxae,prednja zaporna kvržica,prednja obturatorna kvržica,derived,,
+Tuberculum ossis scaphoidei,Tubercle of scaphoid bone,Os scaphoideum,kvržica čunaste kosti,,derived,,
+Tuberculum ossis trapezii,Tubercle of trapezium bone,Os trapezium,kvržica trapezne kosti,,derived,,
+Tuberculum pharyngeum,Pharyngeal tubercle,Os occipitale,ždrelna kvržica,,confirmed,https://sr.wikipedia.org/sr-el/Потиљачна_кост,
+Tuberculum posterius atlantis,Posterior tubercle of atlas,Atlas (C1),zadnja kvržica atlasa,zadnja kvrga atlasa,derived,https://sr.wikipedia.org/sr-el/Вратни_пршљенови,"sr.wikipedia: ""zadnja kvrga atlasa"" (bez lat. naziva)."
+Tuberculum posterius processus transversi,Posterior tubercle of transverse process,Vertebra cervicalis IV,zadnja kvržica poprečnog nastavka,,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get,
+Tuberculum pubicum,Pubic tubercle,Os coxae,preponska kvržica,,derived,,
+Tuberculum quadratum,Quadrate tubercle,Os femoris,četvrtasta kvržica,,unconfirmed,,
+Tuberculum sellae,Tuberculum sellae,Os sphenoideum,kvržica turskog sedla,,derived,,
+Tuberculum sublime,Sublime tubercle,Ulna,uzvišena kvržica lakatne kosti,tuberculum sublime,unconfirmed,,
+Tuberculum supraglenoideum,Supraglenoid tubercle,Scapula,supraglenoidna kvržica,kvržica iznad zglobne čašice,unconfirmed,,
+Tuberculum thyreoideum inferius,Inferior thyroid tubercle,Cartilago thyreoidea,donja štitasta kvržica,,derived,,
+Tuberculum thyreoideum superius,Superior thyroid tubercle,Cartilago thyreoidea,gornja štitasta kvržica,,derived,,
+Tuberculum tractus iliotibialis,Tubercle of iliotibial tract,Tibia,kvržica bedreno-golenjačne trake,Gerdijeva kvrga,unconfirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,"MF Kragujevac: ""Gerdyeva kvrga""."
+Tuberositas deltoidea,Deltoid tuberosity,Humerus,deltoidna hrapavost,deltoidna kvrga,unconfirmed,,"Prevod za tuberositas nije ujednačen: ""kvrga"" potvrđeno za žbicu (MF Kragujevac), ""hrapavost"" nije nađeno uz lat. naziv."
+Tuberositas glutea,Gluteal tuberosity,Os femoris,glutealna hrapavost,sedalna hrapavost; glutealna kvrga,unconfirmed,https://sr.wikipedia.org/sr-el/Бутна_кост,"sr.wikipedia: ""glutealna kvrga""."
+Tuberositas iliaca,Iliac tuberosity,Os coxae,bedrena hrapavost,,unconfirmed,,Vidi tuberositas deltoidea.
+Tuberositas ligamenti coracoclavicularis,Tuberosity for coracoclavicular ligament,Clavicula,hrapavost kljunasto-ključne veze,,unconfirmed,,Vidi tuberositas deltoidea.
+Tuberositas ossis cuboidei,Tuberosity of cuboid bone,Os cuboideum,hrapavost kockaste kosti,,unconfirmed,,Vidi tuberositas deltoidea.
+Tuberositas ossis navicularis,Tuberosity of navicular bone,Os naviculare,hrapavost čunaste kosti,,unconfirmed,,Vidi tuberositas deltoidea.
+Tuberositas ossis sacri,Sacral tuberosity,Os sacrum,hrapavost krsne kosti,,unconfirmed,,Vidi tuberositas deltoidea.
+Tuberositas phalangis distalis manus,Tuberosity of distal phalanx of hand,Phalanx distalis tertium digitorum manus,hrapavost distalnog članka prsta šake,ispupčenje distalnog članka,unconfirmed,,Vidi tuberositas deltoidea.
+Tuberositas phalangis distalis pedis,Tuberosity of distal phalanx of foot,Phalanx distalis tertium digitorum pedis,hrapavost distalnog članka prsta stopala,ispupčenje distalnog članka,unconfirmed,https://phaidrabg.bg.ac.rs/open/o:22592,"FSFV Beograd: ""ispupčenje distalnog članka (tuberositas phalangis distalis)""."
+Tuberositas pronatoria,Pronator tuberosity,Radius,hrapavost uvrtača,pronatorna hrapavost,unconfirmed,,Vidi tuberositas deltoidea.
+Tuberositas radii,Radial tuberosity,Radius,kvrga žbice,hrapavost žbice,confirmed,https://medf.kg.ac.rs/studije/integrisane_akademske/dm/test_pitanja/IASDM_B1.pdf,
+Tuberositas tibiae,Tibial tuberosity,Tibia,hrapavost golenjače,golenjačna kvrga,unconfirmed,,Vidi tuberositas deltoidea.
+Tuberositas ulnae,Tuberosity of ulna,Ulna,hrapavost lakatne kosti,kvrga lakatne kosti,unconfirmed,,Vidi tuberositas deltoidea.
+Vertebra,Vertebra,Vertebra lumborum III,pršljen,kičmeni pršljen,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get | https://www.stomf.bg.ac.rs/wp-content/uploads/test_pitanja/anatomija_osteologija.pdf | https://sr.wikipedia.org/sr-el/Pršljen,Preuzeto iz kosti-latin-srpski.csv.
+Vertebra cervicalis,Cervical vertebra,Vertebra cervicalis IV,vratni pršljen,,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get | https://www.np.ac.rs/assets/docs/ispitna-pitanja/zdrastvena-nega/anatomija.pdf | https://sr.wikipedia.org/sr-el/Вратни_пршљенови,Preuzeto iz kosti-latin-srpski.csv.
+Vertebra thoracica,Thoracic vertebra,Vertebra thoracis VIII,grudni pršljen,,confirmed,https://fedorabg.bg.ac.rs/fedora/get/o:9831/bdef:Content/get | https://www.np.ac.rs/assets/docs/ispitna-pitanja/zdrastvena-nega/anatomija.pdf,Preuzeto iz kosti-latin-srpski.csv.

@@ -1,0 +1,249 @@
+{
+ "layers": {
+  "skelet": {
+   "file": "skelet.glb",
+   "bytes": 2121384,
+   "triangles": 599959,
+   "objects": 277,
+   "decimate": 1.0
+  },
+  "zglobovi": {
+   "file": "zglobovi.glb",
+   "bytes": 993096,
+   "triangles": 197749,
+   "objects": 413,
+   "decimate": 1.0
+  },
+  "misici": {
+   "file": "misici.glb",
+   "bytes": 3489880,
+   "triangles": 881827,
+   "objects": 683,
+   "decimate": 0.4
+  },
+  "krvni": {
+   "file": "krvni.glb",
+   "bytes": 2429120,
+   "triangles": 670026,
+   "objects": 676,
+   "decimate": 1.0
+  },
+  "limfni": {
+   "file": "limfni.glb",
+   "bytes": 502060,
+   "triangles": 127682,
+   "objects": 163,
+   "decimate": 1.0
+  },
+  "nervi": {
+   "file": "nervi.glb",
+   "bytes": 2425084,
+   "triangles": 622074,
+   "objects": 581,
+   "decimate": 0.5
+  },
+  "organi": {
+   "file": "organi.glb",
+   "bytes": 474752,
+   "triangles": 115484,
+   "objects": 119,
+   "decimate": 1.0
+  }
+ },
+ "counts": {
+  "structures": 2918,
+  "per_layer": {
+   "skelet": 277,
+   "zglobovi": 413,
+   "misici": 683,
+   "krvni": 676,
+   "limfni": 163,
+   "nervi": 587,
+   "organi": 119
+  },
+  "landmarks": 893,
+  "landmark_names": 545
+ },
+ "no_latin": [
+  "????????",
+  "?x",
+  "Anterior occipital sulcus*",
+  "Anterior temporal branch",
+  "Artery of central sulcus",
+  "Artery of precentral sulcus",
+  "Branch to angular gyrus",
+  "Central canal'",
+  "Ciliary body-curve",
+  "Cingulate gyrus (Posteroventral part*)",
+  "Cingulate gyrus and sulcus (Middle anterior part)",
+  "Cingulate gyrus and sulcus (Middle posterior part)",
+  "Cingulate gyrus and sulcus (Posterior dorsal part)",
+  "Cingulate sulcus (Marginal part*)",
+  "Coracobrachial bursa",
+  "Cruciform part of fibrous sheath of digit of hand",
+  "Distal lateral striate branches",
+  "Frenula capsulae",
+  "Inferior occipital gyrus and sulcus*",
+  "Inferior vein of left ventricle (//Posterior '')",
+  "Insula (Subcentral gyrus and ant. and post. sulci*)",
+  "Insular branches of middle cerebral artery (M2-segment)",
+  "Lat_Fis-ant-Horizont",
+  "Lat_Fis-ant-Vertical",
+  "Lat_Fis-post",
+  "Lateral frontobasal artery",
+  "Lateral occipital gyrus (Middle occipital gyrus*)",
+  "Lunate sulcus",
+  "Medial occipitotemporal gyrus (Parahippocampal*)",
+  "Middle cerebral artery (M3 segment)",
+  "Middle genicular artery",
+  "Node of arch of azygos vein",
+  "Node of ligamentum arteriosum",
+  "Occipitotemporal sulcus (Lateral part*)",
+  "Orbital gyri (Frontomarginal gyrus and sulcus*)",
+  "Orbital sulci (H-shaped orbital sulci*)",
+  "Orbital sulci (Lateral Orbital sulcus*)",
+  "Paracentral gyrus and sulcus*",
+  "Posterior lateral nasal branches of sphenopalatine artery.",
+  "Posterior parietal artery",
+  "Posterior temporal branch",
+  "Posterior transverse collateral sulcus",
+  "Precentral sulcus (Superior part)*",
+  "Precentral sulcus (inferior part)*",
+  "Prefrontal artery",
+  "Proximal lateral striate branches",
+  "Straight gyrus (Gyrus rectus)",
+  "Subcutaneous acromial bursa",
+  "Subfacial prepatellar bursa",
+  "Sulcus interm_prim-Jensen",
+  "Superior temporal gyrus (Lateral part)",
+  "Temporo-occipital branch",
+  "Tendon sheath of extensor digiti minimi manus",
+  "Tendon sheath of extensors carpi radialis",
+  "Tendon sheath of tibialis anterior",
+  "Transverse frontopolar gyrus and sulcus*",
+  "Trochanteric bursa of gluteus medius muscle"
+ ],
+ "skipped_labels": [
+  [
+   "(Trochlear spine).t",
+   "no leader line"
+  ],
+  [
+   "Atlas (C1).t",
+   "no leader line"
+  ],
+  [
+   "External surface of squamous part of frontal bone.t",
+   "no leader line"
+  ],
+  [
+   "Sternum.t",
+   "no leader line"
+  ],
+  [
+   "Superciliary arch.t",
+   "no leader line"
+  ],
+  [
+   "Lateral lip of linea aspera.t",
+   "no leader line"
+  ],
+  [
+   "Medial lip of linea aspera.t",
+   "no leader line"
+  ]
+ ],
+ "duplicate_ids": [
+  "Central canal"
+ ],
+ "approx_landmarks": [
+  [
+   "occipital_bone__foramen_magnum",
+   0.0143
+  ],
+  [
+   "atlas_c1__canal_for_vertebral_artery",
+   0.0035
+  ],
+  [
+   "frontal_bone__ethmoidal_notch",
+   0.0043
+  ],
+  [
+   "sphenoid_bone__foramen_ovale",
+   0.0022
+  ],
+  [
+   "vertebra_c4__foramen_transversarium",
+   0.0026
+  ],
+  [
+   "vertebra_l3__intervertebral_foramen",
+   0.0036
+  ],
+  [
+   "occipital_bone__jugular_notch_of_occipital_bone",
+   0.0038
+  ],
+  [
+   "frontal_bone__nasal_margin_of_frontal_bone",
+   0.0023
+  ],
+  [
+   "sphenoid_bone__optic_canal",
+   0.0021
+  ],
+  [
+   "vertebra_t1__uncinate_process_of_first_thoracic_vertebra",
+   0.0118
+  ],
+  [
+   "vertebra_l3__vertebral_foramen",
+   0.0075
+  ],
+  [
+   "hip_bone_r__greater_sciatic_foramen",
+   0.0136
+  ],
+  [
+   "hip_bone_l__greater_sciatic_foramen",
+   0.0136
+  ],
+  [
+   "hip_bone_r__lesser_sciatic_foramen",
+   0.0155
+  ],
+  [
+   "hip_bone_l__lesser_sciatic_foramen",
+   0.0155
+  ],
+  [
+   "hip_bone_r__obturator_foramen",
+   0.0152
+  ],
+  [
+   "hip_bone_l__obturator_foramen",
+   0.0152
+  ],
+  [
+   "sacrum__anterior_sacral_foramina",
+   0.0056
+  ],
+  [
+   "sacrum__intervertebral_foramina",
+   0.0029
+  ],
+  [
+   "sacrum__posterior_sacral_foramina",
+   0.0056
+  ],
+  [
+   "sacrum__sacral_canal",
+   0.0024
+  ],
+  [
+   "sacrum__sacral_hiatus",
+   0.0072
+  ]
+ ]
+}

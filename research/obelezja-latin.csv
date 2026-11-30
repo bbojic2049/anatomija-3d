@@ -1,0 +1,546 @@
+﻿latin,english,bones_latin
+(Canalis arteriae vertebralis),(Canal for vertebral artery),Atlas (C1)
+(Crista occipitalis externa),(External occipital crest),Os occipitale
+(Crista occipitalis interna),(Internal occipital crest),Os occipitale
+(Fossa vermiana),(Vermian fossa),Os occipitale
+(Incisura supraorbitalis),(Supra-orbital notch),Os frontale
+(Processus clinoideus medius),(Middle clinoid process),Os sphenoideum
+(Processus uncinatus vertebrae thoracicae primae),Uncinate process of first thoracic vertebra,Vertebra thoracis I
+(Symphysis mandibulae),(Mandibular symphysis),Mandibula
+(Trochanter tertius),(Third trochanter),Os femoris
+(Tuberculum obturatorium posterius),(Posterior obturator tubercle),Os coxae
+Acetabulum,Acetabulum,Os coxae
+Acromion,Acromion,Scapula
+Ala major,Greater wing,Os sphenoideum
+Ala minor,Lesser wing,Os sphenoideum
+Ala ossis ilium,Ala of ilium,Os coxae
+Ala ossis sacri,Ala of sacrum,Os sacrum
+Angulus acromii,Acromial angle,Scapula
+Angulus costae,Angle of rib,Sexta costa
+Angulus frontalis ossis parietalis,Frontal angle of parietal bone,Os parietale
+Angulus inferior scapulae,Inferior angle of scapula,Scapula
+Angulus lateralis scapulae,Lateral angle of scapula,Scapula
+Angulus mastoideus ossis parietalis,Mastoid angle of parietal bone,Os parietale
+Angulus occipitalis ossis parietalis,Occipital angle of parietal bone,Os parietale
+Angulus sphenoideus ossis parietalis,Sphenoidal angle of parietal bone,Os parietale
+Angulus sterni,Sternal angle,Corpus sterni
+Angulus superior scapulae,Superior angle of scapula,Scapula
+Apertura sinus frontalis,Opening of frontal sinus,Os frontale
+Apex capitis fibulae,Apex of head of fibula,Fibula
+Apex cartilaginis arytenoideae,Apex of arytenoid cartilage,Cartilago arytenoidea
+Apex dentis axis,Apex of dens axis,Axis (C2)
+Apex ossis coccygis,Apex of coccyx,Os coccygis
+Apex ossis sacri,Apex of sacrum,Os sacrum
+Apex partis petrosae,Apex of petrous part,Os temporale
+Apex radicis dentis,Root apex,Dens molaris primus inferioris
+Arcus anterior atlantis,Anterior arch of atlas,Atlas (C1)
+Arcus cartilaginis cricoideae,Arch of cricoid cartilage,Cartilago cricoidea
+Arcus dentalis mandibularis,Mandibular dental arch,Mandibula
+Arcus dentalis maxillaris,Maxillary dental arch,Maxilla
+Arcus posterior atlantis,Posterior arch of atlas,Atlas (C1)
+Arcus vertebrae,Vertebral arch,Vertebra lumborum III
+Area intercondylaris,Intercondylar area,Tibia
+Area intercondylaris anterior,Anterior intercondylar area,Tibia
+Area intercondylaris posterior,Posterior intercondylar area,Tibia
+Basis cartilaginis arytenoideae,Base of arytenoid cartilage,Cartilago arytenoidea
+Basis mandibulae,Base of mandible,Mandibula
+Basis ossis coccygis,Base of coccyx,Os coccygis
+Basis ossis metacarpi,Metacarpal base,Os tertium metacarpi
+Basis ossis metatarsi,Base of metatarsal bone,Os tertium metatarsi
+Basis ossis sacri,Base of sacrum,Os sacrum
+Basis phalangis manus,Base of phalanx of hand,Phalanx proximalis tertium digitorum manus
+Basis phalangis pedis,Base of phalanx of foot,Phalanx proximalis tertium digitorum pedis
+Basis stapedis,Base of stapes,Stapes
+Canalis condylaris,Condylar canal,Os occipitale
+Canalis hypoglossus,Hypoglossal canal,Os occipitale
+Canalis opticus,Optic canal,Os sphenoideum
+Canalis pterygoideus,Pterygoid canal,Os sphenoideum
+Canalis sacralis,Sacral canal,Os sacrum
+Capitulum humeri,Capitulum of humerus,Humerus
+Caput costae,Head of rib,Sexta costa
+Caput fibulae,Head of fibula,Fibula
+Caput humeri,Head of humerus,Humerus
+Caput mallei,Head of malleus,Malleus
+Caput ossis femoris,Head of femur,Os femoris
+Caput ossis metacarpi,Head of metacarpal bone,Os tertium metacarpi
+Caput ossis metatarsi,Head of metatarsal bone,Os tertium metatarsi
+Caput ossis tali,Head of talus,Os tali
+Caput phalangis manus,Head of phalanx of hand,Phalanx proximalis tertium digitorum manus
+Caput phalangis pedis,Head of phalanx of foot,Phalanx proximalis tertium digitorum pedis
+Caput radii,Head of radius,Radius
+Caput ulnae,Head of ulna,Ulna
+Cervix dentis,Neck of tooth,Dens molaris primus inferioris
+Circumferentia articularis capitis radii,Articular circumference of head of radius,Radius
+Circumferentia articularis capitis ulnae,Articular circumference of head of ulna,Ulna
+Colliculus cartilaginis arytenoideae,Colliculus of arytenoid cartilage,Cartilago arytenoidea
+Collum anatomicum humeri,Anatomical neck of humerus,Humerus
+Collum chirurgicum humeri,Surgical neck of humerus,Humerus
+Collum costae,Neck of rib,Sexta costa
+Collum fibulae,Neck of fibula,Fibula
+Collum mallei,Neck of malleus,Malleus
+Collum ossis femoris,Neck of femur,Os femoris
+Collum ossis tali,Neck of talus,Os tali
+Collum radii,Neck of radius,Radius
+Collum scapulae,Neck of scapula,Scapula
+Condylus humeri,Condyle of humerus,Humerus
+Condylus lateralis femoris,Lateral condyle of femur,Os femoris
+Condylus lateralis tibiae,Lateral condyle of tibia,Tibia
+Condylus medialis ossis femoris,Medial condyle of femur,Os femoris
+Condylus medialis tibiae,Medial condyle of tibia,Tibia
+Condylus occipitalis,Occipital condyle,Os occipitale
+Cornu coccygeum,Coccygeal horn,Os coccygis
+Cornu inferius cartilaginis thyreoideae,Inferior horn of thyroid cartilage,Cartilago thyreoidea
+Cornu majus ossis hyoidei,Greater horn of hyoid bone,Os hyoideum
+Cornu minus ossis hyoidei,Lesser horn of hyoid bone,Os hyoideum
+Cornu sacrale,Sacral horn,Os sacrum
+Cornu superius cartilaginis thyreoideae,Superior horn of thyroid cartilage,Cartilago thyreoidea
+Corona dentis,Crown of tooth,Dens molaris primus inferioris
+Corpus claviculae,Body of clavicle,Clavicula
+Corpus costae,Body of rib,Sexta costa
+Corpus fibulae,Body of fibula,Fibula
+Corpus humeri,Body of humerus,Humerus
+Corpus incudis,Body of incus,Incus
+Corpus mandibulae,Body of mandible,Mandibula
+Corpus ossis femoris,Body of femur,Os femoris
+Corpus ossis hyoidei,Body of hyoid bone,Os hyoideum
+Corpus ossis ilium,Body of ilium,Os coxae
+Corpus ossis ischii,Body of ischium,Os coxae
+Corpus ossis metacarpi,Body of metacarpal bone,Os tertium metacarpi
+Corpus ossis metatarsi,Body of metatarsal bone,Os tertium metatarsi
+Corpus ossis pubis,Body of pubis,Os coxae
+Corpus ossis sphenoidei,Body of sphenoid bone,Os sphenoideum
+Corpus ossis tali,Body of talus,Os tali
+Corpus phalangis manus,Body of phalanx of hand,Phalanx proximalis tertium digitorum manus
+Corpus phalangis pedis,Body of phalanx of foot,Phalanx proximalis tertium digitorum pedis
+Corpus radii,Body of radius,Radius
+Corpus tibiae,Body of tibia,Tibia
+Corpus ulnae,Body of ulna,Ulna
+Corpus vertebrae,Vertebral body,Vertebra lumborum III
+Costa,Rib,Sexta costa
+Crista arcuata,Arcuate crest,Cartilago arytenoidea
+Crista capitis costae,Crest of head of rib,Sexta costa
+Crista colli costae,Crest of neck of rib,Sexta costa
+Crista frontalis,Frontal crest,Os frontale
+Crista iliaca,Iliac crest,Os coxae
+Crista interossea fibulae,Interosseous crest of fibula,Fibula
+Crista intertrochanterica,Intertrochanteric crest,Os femoris
+Crista obturatoria,Obturator crest,Os coxae
+Crista pubica,Pubic crest,Os coxae
+Crista sacralis lateralis,Lateral sacral crest,Os sacrum
+Crista sacralis medialis,Intermediate sacral crest,Os sacrum
+Crista sacralis mediana,Median sacral crest,Os sacrum
+Crista sphenoidea,Sphenoidal crest,Os sphenoideum
+Crista supinatoria,Supinator crest,Ulna
+Crista supracondylaris lateralis crista,Lateral supracondylar ridge,Humerus
+Crista supracondylaris medialis crista,Medial supracondylar ridge,Humerus
+Crista suprastyloidea,Suprastyloid crest,Radius
+Crista tuberculi majoris,Crest of greater tubercle,Humerus
+Crista tuberculi minoris,Crest of lesser tubercle,Humerus
+Crus anterius stapedis,Anterior limb of stapes,Stapes
+Crus longum incudis,Long limb of incus,Incus
+Crus posterius stapedis,Posterior limb of stapes,Stapes
+Cuspis dentis,Cusp of tooth,Dens molaris primus inferioris
+Dens axis,Dens axis,Axis (C2)
+Dorsum sellae,Dorsum sellae,Os sphenoideum
+Eminentia arcuata,Arcuate eminence,Os temporale
+Eminentia cruciformis,Cruciform eminence,Os occipitale
+Eminentia frontalis,Frontal eminence,Os frontale
+Eminentia iliopubica,Iliopubic eminence,Os coxae
+Eminentia intercondylaris,Intercondylar eminence,Tibia
+Eminentia parietalis,Parietal eminence,Os parietale
+Epicondylus lateralis humeri,Lateral epicondyle of humerus,Humerus
+Epicondylus lateralis ossis femoris,Lateral epicondyle of femur,Os femoris
+Epicondylus medialis humeri,Medial epicondyle of humerus,Humerus
+Epicondylus medialis ossis femoris,Medial epicondyle of femur,Os femoris
+Epiphysis anularis,Annular epiphysis,Vertebra lumborum III
+Extremitas acromialis,Acromial end,Clavicula
+Extremitas sternalis,Sternal end,Clavicula
+Facies anterior partis petrosae,Anterior surface of petrous part,Os temporale
+Facies anterior radii,Anterior surface of radius,Radius
+Facies anterolateralis cartilaginis arytenoideae,Anterolateral surface of arytenoid cartilage,Cartilago arytenoidea
+Facies anterolateralis humeri,Anterolateral surface of humerus,Humerus
+Facies anteromedialis fibulae,Anteromedial surface of fibula,Fibula
+Facies anteromedialis humeri,Anteromedial surface of humerus,Humerus
+Facies art.. partis calcaneonavicularis ligamenti bifurcati,Facet for calcaneonavicular part of bifurcate ligament,Os tali
+Facies articulares capitis costae,Articular facets of head of rib,Sexta costa
+Facies articulares superiores tibiae,Superior articular surfaces of tibia,Tibia
+Facies articularis acromialis,Acromial facet,Clavicula
+Facies articularis anterior dentis axis,Anterior articular facet of dens axis,Axis (C2)
+Facies articularis arytenoidea,Arytenoid articular surface,Cartilago cricoidea
+Facies articularis calcanea media,Middle facet for calcaneus,Os tali
+Facies articularis calcanea posterior,Posterior calcaneal articular facet,Os tali
+Facies articularis capitis fibulae,Articular facet of head of fibula,Fibula
+Facies articularis capitis mallei,Articular facet of head of malleus,Malleus
+Facies articularis capitis stapedis,Articular facet of head of stapes,Stapes
+Facies articularis carpea,Carpal articular surface,Radius
+Facies articularis cartilaginis arytenoideae,Articular surface of arytenoid cartilage,Cartilago arytenoidea
+Facies articularis clavicularis,Clavicular facet,Scapula
+Facies articularis condyli medialis,Articular surface of medial condyle,Tibia
+Facies articularis cuboidea,Articular surface for cuboid,Calcaneus
+Facies articularis fibularis,Fibular articular facet,Tibia
+Facies articularis inferior atlantis,Inferior articular surface of atlas,Atlas (C1)
+Facies articularis inferior tibiae,Inferior articular surface of tibia,Tibia
+Facies articularis inferior vertebrae,Inferior articular facet of vertebra,Vertebra lumborum III
+Facies articularis ligamenti calcaneonavicularis plantaris,Facet for plantar calcaneonavicular ligament,Os tali
+Facies articularis mallearis,Articular facet for malleus,Incus
+Facies articularis malleoli,Articular facet of medial malleolus,Tibia
+Facies articularis malleoli lateralis,Articular facet of lateral malleolus,Fibula
+Facies articularis navicularis,Navicular articular surface,Os tali
+Facies articularis posterior dentis axis,Posterior articular facet of dens axis,Axis (C2)
+Facies articularis stapedialis,Articular facet for stapes,Incus
+Facies articularis sternalis,Sternal articular surface,Clavicula
+Facies articularis superior atlantis,Superior articular surface of atlas,Atlas (C1)
+Facies articularis superior condyli lateralis,Superior articular surface of lateral condyle,Tibia
+Facies articularis superior vertebrae,Superior articular facet of vertebra,Vertebra lumborum III
+Facies articularis thyreoidea,Thyroid articular surface,Cartilago cricoidea
+Facies articularis tuberculi costae,Articular facet of tubercle of rib,Sexta costa
+Facies auricularis ossis ilium,Auricular surface of ilium,Os coxae
+Facies auricularis ossis sacri,Auricular surface of sacrum,Os sacrum
+Facies cerebralis alae majoris,Cerebral surface of greater wing,Os sphenoideum
+Facies costalis scapulae,Costal surface of scapula,Scapula
+Facies distalis dentis,Distal surface of tooth,Dens molaris primus inferioris
+Facies dorsalis ossis sacri,Dorsal surface of sacrum,Os sacrum
+Facies externa ossis parietalis,External surface of parietal bone,Os parietale
+Facies glutea ossis ilium,Gluteal surface of ilium,Os coxae
+Facies infratemporalis alae majoris,Infratemporal surface of greater wing,Os sphenoideum
+Facies interna ossis parietalis,Internal surface of parietal bone,Os parietale
+Facies interna squamae frontalis,Internal surface of squamous part of frontal bone,Os frontale
+Facies intervertebralis,Intervertebral surface,Vertebra lumborum III
+Facies lateralis fibulae,Lateral surface of fibula,Fibula
+Facies lateralis radii,Lateral surface of radius,Radius
+Facies lateralis tibiae,Lateral surface of tibia,Tibia
+Facies lingualis dentis,Lingual surface of tooth,Dens molaris primus inferioris
+Facies lunata,Lunate surface,Os coxae
+Facies malleolaris lateralis,Lateral malleolar facet,Os tali
+Facies malleolaris medialis,Medial malleolar facet,Os tali
+Facies maxillaris alae majoris,Maxillary surface of greater wing,Os sphenoideum
+Facies medialis cartilaginis arytenoideae,Medial surface of arytenoid cartilage,Cartilago arytenoidea
+Facies medialis fibulae,Medial surface of fibula,Fibula
+Facies medialis tibiae,Medial surface of tibia,Tibia
+Facies medialis ulnae,Medial surface of ulna,Ulna
+Facies mesialis dentis,Mesial surface of tooth,Dens molaris primus inferioris
+Facies occlusalis dentis,Occlusal surface of tooth,Dens molaris primus inferioris
+Facies orbitalis alae majoris,Orbital surface of greater wing,Os sphenoideum
+Facies orbitalis ossis frontalis,Orbital surface of frontal bone,Os frontale
+Facies patellaris ossis femoris,Patellar surface of femur,Os femoris
+Facies pelvica ossis sacri,Pelvic surface of sacrum,Os sacrum
+Facies poplitea ossis femoris,Popliteal surface of femur,Os femoris
+Facies posterior cartilaginis arytenoideae,Posterior surface of arytenoid cartilage,Cartilago arytenoidea
+Facies posterior fibulae,Posterior surface of fibula,Fibula
+Facies posterior humeri,Posterior surface of humerus,Humerus
+Facies posterior partis petrosae,Posterior surface of petrous part,Os temporale
+Facies posterior radii,Posterior surface of radius,Radius
+Facies posterior scapulae,Posterior surface of scapula,Scapula
+Facies posterior tibiae,Posterior surface of tibia,Tibia
+Facies posterior ulnae,Posterior surface of ulna,Ulna
+Facies posteromedialis fibulae,Posteromedial surface of fibula,Fibula
+Facies sacropelvica ossis ilium,Sacropelvic surface of ilium,Os coxae
+Facies superior ossis tali,Superior facet of talus,Os tali
+Facies symphysialis ossis pubis,Symphysial surface of pubis,Os coxae
+Facies temporalis alae majoris,Temporal surface of greater wing,Os sphenoideum
+Facies temporalis ossis frontalis,Temporal surface of frontal bone,Os frontale
+Facies vestibularis dentis,Vestibular surface of tooth,Dens molaris primus inferioris
+Foramen caecum ossis frontalis,Foramen caecum of frontal bone,Os frontale
+Foramen intervertebrale,Intervertebral foramen,Vertebra lumborum III
+Foramen ischiadicum majus,Greater sciatic foramen,Os coxae
+Foramen ischiadicum minus,Lesser sciatic foramen,Os coxae
+Foramen magnum,Foramen magnum,Os occipitale
+Foramen mentale,Mental foramen,Mandibula
+Foramen obturatum,Obturator foramen,Os coxae
+Foramen ovale,Foramen ovale,Os sphenoideum
+Foramen parietale,Parietal foramen,Os parietale
+Foramen rotundum,Foramen rotundum,Os sphenoideum
+Foramen spinosum,Foramen spinosum,Os sphenoideum
+Foramen transversarium,Foramen transversarium,Vertebra cervicalis IV
+Foramen vertebrale,Vertebral foramen,Vertebra lumborum III
+Foramina intervertebralia,Intervertebral foramina,Os sacrum
+Foramina sacralia anteriora,Anterior sacral foramina,Os sacrum
+Foramina sacralia posteriora,Posterior sacral foramina,Os sacrum
+Fossa acetabuli,Acetabular fossa,Os coxae
+Fossa cerebellaris,Cerebellar fossa,Os occipitale
+Fossa cerebralis,Cerebral fossa,Os occipitale
+Fossa condylaris,Condylar fossa,Os occipitale
+Fossa coronoidea,Coronoid fossa,Humerus
+Fossa digastrica,Digastric fossa,Mandibula
+Fossa glandulae lacrimalis,Fossa for lacrimal gland,Os frontale
+Fossa glenoidea,Glenoid fossa,Scapula
+Fossa hypophysialis,Hypophysial fossa,Os sphenoideum
+Fossa iliaca,Iliac fossa,Os coxae
+Fossa infraspinata,Infraspinous fossa,Scapula
+Fossa intercondylaris,Intercondylar fossa,Os femoris
+Fossa malleoli lateralis,Malleolar fossa,Fibula
+Fossa olecrani,Olecranon fossa,Humerus
+Fossa pterygoidea,Pterygoid fossa,Os sphenoideum
+Fossa radialis,Radial fossa,Humerus
+Fossa scaphoidea,Scaphoid fossa,Os sphenoideum
+Fossa subscapularis,Subscapular fossa,Scapula
+Fossa supraspinata,Supraspinous fossa,Scapula
+Fossa trochanterica,Trochanteric fossa,Os femoris
+Fovea articularis capitis radii,Articular facet of head of radius,Radius
+Fovea capitis ossis femoris,Fovea for ligament of head of femur,Os femoris
+Fovea costalis inferior,Inferior costal facet,Vertebra thoracis VIII
+Fovea costalis processus transversi,Transverse costal facet,Vertebra thoracis VIII
+Fovea costalis superior,Superior costal facet,Vertebra thoracis VIII
+Fovea dentis,Facet for dens,Atlas (C1)
+Fovea oblonga,Oblong fovea,Cartilago arytenoidea
+Fovea sublingualis,Sublingual fossa,Mandibula
+Fovea triangularis,Triangular fovea,Cartilago arytenoidea
+Fovea trochlearis,Trochlear fovea,Os frontale
+Genion,Genion,Mandibula
+Glabella,Glabella,Os frontale
+Gnathion,Gnathion,Mandibula
+Hamulus ossis hamati,Hook of hamate bone,Os hamatum
+Hamulus pterygoideus,Pterygoid hamulus,Os sphenoideum
+Hiatus sacralis,Sacral hiatus,Os sacrum
+Impressio ligamenti costoclavicularis,Impression for costoclavicular ligament,Clavicula
+Incisura acetabuli,Acetabular notch,Os coxae
+Incisura clavicularis,Clavicular notch,Manubrium sterni
+Incisura ethmoidea,Ethmoidal notch,Os frontale
+Incisura fibularis,Fibular notch,Tibia
+Incisura inferior vertebrae,Inferior vertebral notch,Vertebra lumborum III
+Incisura ischiadica major,Greater sciatic notch,Os coxae
+Incisura ischiadica minor,Lesser sciatic notch,Os coxae
+Incisura jugularis ossis occipitalis,Jugular notch of occipital bone,Os occipitale
+Incisura mastoidea,Mastoid notch,Os temporale
+Incisura pterygoidea,Pterygoid notch,Os sphenoideum
+Incisura radialis,Radial notch,Ulna
+Incisura scapulae,Scapular notch,Scapula
+Incisura spinoglenoidea,Spinoglenoid notch,Scapula
+Incisura superior vertebrae,Superior vertebral notch,Vertebra lumborum III
+Incisura thyreoidea inferior,Inferior thyroid notch,Cartilago thyreoidea
+Incisura thyreoidea superior,Superior thyroid notch,Cartilago thyreoidea
+Incisura trochlearis,Trochlear notch,Ulna
+Incisura ulnaris,Ulnar notch,Radius
+Incisurae costales,Costal notches,Corpus sterni
+Jugum sphenoideum,Sphenoidal yoke,Os sphenoideum
+Labium externum cristae iliacae,Outer lip of iliac crest,Os coxae
+Labium internum cristae iliacae,Inner lip of iliac crest,Os coxae
+Lamina arcus vertebrae,Lamina of vertebral arch,Vertebra lumborum III
+Lamina cartilaginis cricoideae,Lamina of cricoid cartilage,Cartilago cricoidea
+Lamina cartilaginis thryeoideae,Lamina of thyroid cartilage,Cartilago thyreoidea
+Lamina lateralis processus pterygoidei,Lateral pterygoid plate,Os sphenoideum
+Lamina medialis processus pterygoidei,Medial pterygoid plate,Os sphenoideum
+Lamina orbitalis ossis frontalis,Orbital plate of frontal bone,Os frontale
+Limbus sphenoideus,Limbus of sphenoid,Os sphenoideum
+Linea arcuata ossis ilium,Arcuate line of ilium,Os coxae
+Linea aspera,Linea aspera,Os femoris
+Linea glutea anterior,Anterior gluteal line,Os coxae
+Linea glutea inferior,Inferior gluteal line,Os coxae
+Linea glutea posterior,Posterior gluteal line,Os coxae
+Linea intercondylaris,Intercondylar line,Os femoris
+Linea intermedia,Intermediate zone,Os coxae
+Linea intertrochanterica,Intertrochanteric line,Os femoris
+Linea musculi solei,Soleal line,Tibia
+Linea mylohyoidea,Mylohyoid line,Mandibula
+Linea nuchalis inferior,Inferior nuchal line,Os occipitale
+Linea nuchalis superior,Superior nuchal line,Os occipitale
+Linea nuchalis suprema,Supreme nuchal line,Os occipitale
+Linea obliqua cartilaginis thyreoideae,Oblique line of thyroid cartilage,Cartilago thyreoidea
+Linea obliqua mandibulae,Oblique line of mandible,Mandibula
+Linea pectinea,Pectineal line of femur,Os femoris
+Linea supracondylaris lateralis,Lateral supracondylar line,Os femoris
+Linea supracondylaris medialis,Medial supracondylar line,Os femoris
+Linea temporalis,Temporal line,Os frontale
+Linea temporalis inferior,Inferior temporal line,Os parietale
+Linea temporalis superior,Superior temporal line,Os parietale
+Linea trapezoidea,Trapezoid line,Clavicula
+Lineae transversae,Transverse ridges,Os sacrum
+Lingula sphenoidea,Sphenoidal lingula,Os sphenoideum
+Malleolus lateralis,Lateral malleolus,Fibula
+Malleolus medialis,Medial malleolus,Tibia
+Malleolus posterior,Posterior malleolus,Tibia
+Manubrium mallei,Handle of malleus,Malleus
+Margo acetabuli,Acetabular margin,Os coxae
+Margo anterior fibulae,Anterior border of fibula,Fibula
+Margo anterior humeri,Anterior border of humerus,Humerus
+Margo anterior radii,Anterior border of radius,Radius
+Margo anterior tibiae,Anterior border of tibia,Tibia
+Margo anterior ulnae,Anterior border of ulna,Ulna
+Margo frontalis alae majoris,Frontal margin of greater wing,Os sphenoideum
+Margo frontalis ossis parietalis,Frontal border of parietal bone,Os parietale
+Margo interosseus radii,Interosseous border of radius,Radius
+Margo interosseus tibiae,Interosseous border of tibia,Tibia
+Margo interosseus ulnae,Interosseous border of ulna,Ulna
+Margo lateralis humeri,Lateral border of humerus,Humerus
+Margo lateralis scapulae,Lateral border of scapula,Scapula
+Margo mastoideus ossis occipitalis,Mastoid border of occipital bone,Os occipitale
+Margo medialis fibulae,Medial border of fibula,Fibula
+Margo medialis humeri,Medial border of humerus,Humerus
+Margo medialis scapulae,Medial border of scapula,Scapula
+Margo medialis tibiae,Medial border of tibia,Tibia
+Margo nasalis ossis frontalis,Nasal margin of frontal bone,Os frontale
+Margo occipitalis ossis parietalis,Occipital border of parietal bone,Os parietale
+Margo occipitalis ossis temporalis,Occipital margin of temporal bone,Os temporale
+Margo parietalis alae majoris,Parietal margin of greater wing,Os sphenoideum
+Margo parietalis ossis frontalis,Parietal margin of frontal bone,Os frontale
+Margo posterior fibulae,Posterior border of fibula,Fibula
+Margo posterior radii,Posterior border of radius,Radius
+Margo posterior ulnae,Posterior border of ulna,Ulna
+Margo sagittalis ossis parietalis,Sagittal border of parietal bone,Os parietale
+Margo sphenoideus ossis frontalis,Sphenoidal margin of frontal bone,Os frontale
+Margo squamosus alae majoris,Squamosal margin of greater wing,Os sphenoideum
+Margo squamosus ossis parietalis,Squamosal border of parietal bone,Os parietale
+Margo superior scapulae,Superior border of scapula,Scapula
+Margo zygomaticus alae majoris,Zygomatic margin of greater wing,Os sphenoideum
+Massa lateralis atlantis,Lateral mass,Atlas (C1)
+Olecranon,Olecranon,Ulna
+Os ilium,Ilium,Os coxae
+Os ischii,Ischium,Os coxae
+Os pubis,Pubis,Os coxae
+Pars basilaris ossis occipitalis,Basilar part of occipital bone,Os occipitale
+Pars costalis processus transversi,Costal part of transverse process,Vertebra lumborum III
+Pars frontalis marginis orbitalis,Frontal part of orbital margin,Os frontale
+Pars interarticularis arcus vertebrae,Pars interarticularis of vertebral arch,Vertebra lumborum III
+Pars lateralis ossis occipitalis,Lateral part of occipital bone,Os occipitale
+Pars lateralis ossis sacri,Lateral part of sacrum,Os sacrum
+Pars lateralis processus transversi,Lateral part of transverse process,Vertebra lumborum III
+Pars nasalis ossis frontalis,Nasal part of frontal bone,Os frontale
+Pars orbitalis ossis frontalis,Orbital part of frontal bone,Os frontale
+Pars petrosa ossis temporalis,Petrous part of temporal bone,Os temporale
+Pars squamosa ossis temporalis,Squamous part of temporal bone,Os temporale
+Pars tympanica ossis temporalis,Tympanic part of temporal bone,Os temporale
+Pecten ossis pubis,Pecten pubis,Os coxae
+Pediculus arcus vertebrae,Pedicle of vertebral arch,Vertebra lumborum III
+Planum occipitale,Occipital plane,Os occipitale
+Planum tibiae,Tibial plateau,Tibia
+Processus anterior calcanei,Anterior process of calcaneus,Calcaneus
+Processus anterior mallei,Anterior process of malleus,Malleus
+Processus articularis superior ossis sacri,Superior articular process of sacrum,Os sacrum
+Processus articularis superior vertebrae,Superior articular process of vertebra,Vertebra lumborum III
+Processus clinoideus anterior,Anterior clinoid process,Os sphenoideum
+Processus clinoideus posterior,Posterior clinoid process,Os sphenoideum
+Processus coracoideus,Coracoid process,Scapula
+Processus coronoideus ulnae,Coronoid process of ulna,Ulna
+Processus glenoideus scapulae,Glenoid process of scapula,Scapula
+Processus intrajugularis ossis occipitalis,Intrajugular process of occipital bone,Os occipitale
+Processus jugularis,Jugular process,Os occipitale
+Processus lateralis mallei,Lateral process of malleus,Malleus
+Processus lateralis ossis tali,Lateral process of talus,Os tali
+Processus lateralis tuberis calcanei,Lateral process of calcaneal tuberosity,Calcaneus
+Processus lenticularis incudis,Lenticular process of incus,Incus
+Processus mastoideus,Mastoid process,Os temporale
+Processus medialis tuberis calcanei,Medial process of calcaneal tuberosity,Calcaneus
+Processus muscularis,Muscular process,Cartilago arytenoidea
+Processus posterior ossis tali,Posterior process of talus,Os tali
+Processus pterygoideus,Pterygoid process,Os sphenoideum
+Processus pterygospinosus,Pterygospinous process,Os sphenoideum
+Processus spinosus,Spinous process,Vertebra lumborum III
+Processus styloideus ossis temporalis,Styloid process of temporal bone,Os temporale
+Processus styloideus ossis tertii metacarpi,Styloid process of third metacarpal bone,Os tertium metacarpi
+Processus styloideus radii,Radial styloid process,Radius
+Processus styloideus ulnae,Ulnar styloid process,Ulna
+Processus transversus,Transverse process,Vertebra lumborum III
+Processus uncinatus vertebrae,Uncinate process of vertebra,Vertebra cervicalis IV
+Processus vaginalis ossis sphenoidei,Vaginal process of sphenoid bone,Os sphenoideum
+Processus vocalis,Vocal process,Cartilago arytenoidea
+Processus zygomaticus ossis frontalis,Zygomatic process of frontal bone,Os frontale
+Prominentia laryngea,Laryngeal prominence,Cartilago thyreoidea
+Promontorium,Promontory,Os sacrum
+Protuberantia mentalis,Mental protuberance,Mandibula
+Protuberantia occipitalis externa,External occipital protuberance,Os occipitale
+Protuberantia occipitalis interna,Internal occipital protuberance,Os occipitale
+Radix dentis,Root of tooth,Dens molaris primus inferioris
+Ramus inferior ossis pubis,Inferior pubic ramus,Os coxae
+Ramus ischiopubicus,Ischiopubic ramus,Os coxae
+Ramus ossis ischii,Ramus of ischium,Os coxae
+Ramus superior ossis pubis,Superior pubic ramus,Os coxae
+Sella turcica,Sella turcica,Os sphenoideum
+Septum sinuum frontalium,Septum of frontal sinuses,Sinus ossis frontalis
+Septum sinuum sphenoideorum,Septum of sphenoidal sinuses,Sinus ossis sphenoidei
+Sinus tarsi,Tarsal sinus,Calcaneus
+Spina iliaca anterior inferior,Anterior inferior iliac spine,Os coxae
+Spina iliaca anterior superior,Anterior superior iliac spine,Os coxae
+Spina iliaca posterior inferior,Posterior inferior iliac spine,Os coxae
+Spina iliaca posterior superior,Posterior superior iliac spine,Os coxae
+Spina ischiadica,Ischial spine,Os coxae
+Spina mentalis inferior,Inferior mental spine,Mandibula
+Spina mentalis superior,Superior mental spine,Mandibula
+Spina nasalis ossis frontalis,Nasal spine of frontal bone,Os frontale
+Spina ossis sphenoidei,Spine of sphenoid bone,Os sphenoideum
+Spina scapulae,Spine of scapula,Scapula
+Squama frontalis,Squamous part of frontal bone,Os frontale
+Squama occipitalis,Squamous part of occipital bone,Os occipitale
+Sulci tendinum extensorum,Grooves for extensor tendons,Radius
+Sulcus arteriae meningeae mediae,Groove for middle meningeal artery,Os parietale
+Sulcus arteriae vertebralis,Groove for vertebral artery,Atlas (C1)
+Sulcus calcanei,Calcaneal sulcus,Calcaneus
+Sulcus carotidis,Carotid sulcus,Os sphenoideum
+Sulcus chiasmaticus,Chiasmatic sulcus,Os sphenoideum
+Sulcus costae,Costal groove,Sexta costa
+Sulcus hamuli pterygoidei,Groove of pterygoid hamulus,Os sphenoideum
+Sulcus intertubercularis,Intertubercular sulcus,Humerus
+Sulcus malleolaris fibulae,Malleolar groove of fibula,Fibula
+Sulcus malleolaris tibiae,Malleolar groove of tibia,Tibia
+Sulcus musculi subclavii,Groove for subclavius muscle,Clavicula
+Sulcus nervi radialis,Radial groove,Humerus
+Sulcus nervi spinalis,Groove for spinal nerve,Vertebra cervicalis IV
+Sulcus nervi ulnaris,Groove for ulnar nerve,Humerus
+Sulcus obturatorius,Obturator groove,Os coxae
+Sulcus ossis tali,Talar sulcus,Os tali
+Sulcus popliteus,Groove for popliteus muscle,Os femoris
+Sulcus sinus marginalis,Groove for marginal sinus,Os occipitale
+Sulcus sinus occipitalis,Groove for occipital sinus,Os occipitale
+Sulcus sinus transversi,Groove for transverse sinus,Os occipitale
+Sulcus supraacetabularis,Supra-acetabular groove,Os coxae
+Sulcus tendinis flexoris longi hallucis calcanei,Groove for tendon of flexor hallucis longus of calcaneus,Calcaneus
+Sulcus tendinis flexoris longi hallucis ossis tali,Groove for tendon of flexor hallucis longus of talus,Os tali
+Sulcus tendinis musculi fibularis longi ossis cuboidei,Groove for tendon of fibularis longus muscle of cuboid bone,Os cuboideum
+Sulcus tubae auditivae,Sulcus of auditory tube,Os sphenoideum
+Sustentaculum tali,Sustentaculum tali,Calcaneus
+Tegmen tympani,Tegmen tympani,Os temporale
+Trochanter major,Greater trochanter,Os femoris
+Trochanter minor,Lesser trochanter,Os femoris
+Trochlea humeri,Trochlea of humerus,Humerus
+Trochlea ossis tali,Trochlea of talus,Os tali
+Trochlea phalangis manus,Trochlea of phalanx of hand,Phalanx proximalis tertium digitorum manus
+Trochlea phalangis pedis,Trochlea of phalanx of foot,Phalanx proximalis tertium digitorum pedis
+Tuber calcanei,Calcaneal tuberosity,Calcaneus
+Tuber ischiadicum,Ischial tuberosity,Os coxae
+Tuberculum adductorium,Adductor tubercle,Os femoris
+Tuberculum anterius atlantis,Anterior tubercle of atlas,Atlas (C1)
+Tuberculum anterius processus transversi,Anterior tubercle of transverse process,Vertebra cervicalis IV
+Tuberculum calcanei,Calcaneal tubercle,Calcaneus
+Tuberculum conoideum,Conoid tubercle,Clavicula
+Tuberculum costae,Tubercle of rib,Sexta costa
+Tuberculum deltoideum,Deltoid tubercle,Scapula
+Tuberculum dorsale radii,Dorsal radial tubercle,Radius
+Tuberculum iliacum,Iliac tubercle,Os coxae
+Tuberculum infraglenoideum,Infraglenoid tubercle,Scapula
+Tuberculum intercondylare laterale,Lateral intercondylar tubercle,Tibia
+Tuberculum intercondylare mediale,Medial intercondylar tubercle,Tibia
+Tuberculum laterale,Lateral tubercle,Os tali
+Tuberculum ligamenti transversi,Transverse ligament tubercle,Atlas (C1)
+Tuberculum majus,Greater tubercle,Humerus
+Tuberculum mediale,Medial tubercle,Os tali
+Tuberculum mentale,Mental tubercle,Mandibula
+Tuberculum minus,Lesser tubercle,Humerus
+Tuberculum obturatorium anterius,Anterior obturator tubercle,Os coxae
+Tuberculum ossis scaphoidei,Tubercle of scaphoid bone,Os scaphoideum
+Tuberculum ossis trapezii,Tubercle of trapezium bone,Os trapezium
+Tuberculum pharyngeum,Pharyngeal tubercle,Os occipitale
+Tuberculum posterius atlantis,Posterior tubercle of atlas,Atlas (C1)
+Tuberculum posterius processus transversi,Posterior tubercle of transverse process,Vertebra cervicalis IV
+Tuberculum pubicum,Pubic tubercle,Os coxae
+Tuberculum quadratum,Quadrate tubercle,Os femoris
+Tuberculum sellae,Tuberculum sellae,Os sphenoideum
+Tuberculum sublime,Sublime tubercle,Ulna
+Tuberculum supraglenoideum,Supraglenoid tubercle,Scapula
+Tuberculum thyreoideum inferius,Inferior thyroid tubercle,Cartilago thyreoidea
+Tuberculum thyreoideum superius,Superior thyroid tubercle,Cartilago thyreoidea
+Tuberculum tractus iliotibialis,Tubercle of iliotibial tract,Tibia
+Tuberositas deltoidea,Deltoid tuberosity,Humerus
+Tuberositas glutea,Gluteal tuberosity,Os femoris
+Tuberositas iliaca,Iliac tuberosity,Os coxae
+Tuberositas ligamenti coracoclavicularis,Tuberosity for coracoclavicular ligament,Clavicula
+Tuberositas ossis cuboidei,Tuberosity of cuboid bone,Os cuboideum
+Tuberositas ossis navicularis,Tuberosity of navicular bone,Os naviculare
+Tuberositas ossis sacri,Sacral tuberosity,Os sacrum
+Tuberositas phalangis distalis manus,Tuberosity of distal phalanx of hand,Phalanx distalis tertium digitorum manus
+Tuberositas phalangis distalis pedis,Tuberosity of distal phalanx of foot,Phalanx distalis tertium digitorum pedis
+Tuberositas pronatoria,Pronator tuberosity,Radius
+Tuberositas radii,Radial tuberosity,Radius
+Tuberositas tibiae,Tibial tuberosity,Tibia
+Tuberositas ulnae,Tuberosity of ulna,Ulna
+Vertebra,Vertebra,Vertebra lumborum III
+Vertebra cervicalis,Cervical vertebra,Vertebra cervicalis IV
+Vertebra thoracica,Thoracic vertebra,Vertebra thoracis VIII
