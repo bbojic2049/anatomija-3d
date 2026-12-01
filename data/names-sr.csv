@@ -703,3 +703,1533 @@ Superior costal facet,Fovea costalis superior,gornja rebarna jamica,gornja rebar
 Inferior costal facet,Fovea costalis inferior,donja rebarna jamica,donja rebarna zglobna jamica; donja rebarna poluglačica,derived
 Transverse costal facet,Fovea costalis processus transversi,rebarna jamica poprečnog nastavka,,derived
 Thoracic vertebra,Vertebra thoracica,grudni pršljen,,confirmed
+Stylomandibular ligament,Ligamentum stylomandibulare,stilomandibularna veza,stilomandibularni ligament; stilo-vilična veza,derived
+Stylohyoid ligament,Ligamentum stylohyoideum,stilohioidna veza,stilohioidni ligament,derived
+Pterygospinous ligament,Ligamentum pterygospinale,pterigospinozna veza,pterigospinalni ligament; krilasto-trnasta veza,derived
+Sphenomandibular ligament,Ligamentum sphenomandibulare,sfenomandibularna veza,sfenomandibularni ligament; klinasto-vilična veza,derived
+Articular capsule of temporomandibular joint,Capsula articularis articuli temporomandibularis,zglobna čaura viličnog zgloba,zglobna čahura temporomandibularnog zgloba; zglobna čaura donjoviličnog zgloba,confirmed
+Lateral temporomandibular ligament,Ligamentum temporomandibulare laterale,spoljašnja veza viličnog zgloba,lateralni temporomandibularni ligament; bočna veza viličnog zgloba,derived
+Articular disc of temporomandibular joint,Discus articulationis temporomandibularis,zglobni kolut viličnog zgloba,meniskus viličnog zgloba; zglobni disk,confirmed
+Lateral thyrohyoid ligament,Ligamentum thyreohyoideum laterale,bočna tirohioidna veza,lateralni tirohioidni ligament; bočna štitasto-podjezična veza,derived
+Median thyrohyoid ligament,Ligamentum thyreohyoideum medianum,srednja tirohioidna veza,srednji tirohioidni ligament; srednja štitasto-podjezična veza,derived
+Quadrangular membrane,Membrana quadrangularis,četvorougaona opna grkljana,kvadrangularna membrana,unconfirmed
+Median cricothyroid ligament,Ligamentum cricothyreoideum medianum,srednja krikotiroidna veza,srednji krikotiroidni ligament; srednja prstenasto-štitasta veza,derived
+Cricopharyngeal ligament,Ligamentum cricopharyngeum,krikofaringealna veza,krikofaringealni ligament; prstenasto-ždrelna veza,derived
+Supraspinous ligament,Ligamentum supraspinale,nadtrnasta veza,supraspinalni ligament; lig. supraspinale,derived
+Interspinous ligaments,Ligamenta interspinalia,međutrnaste veze,interspinalni ligamenti; međurtne veze,derived
+Anterior longitudinal ligament,Ligamentum longitudinale anterius,prednja uzdužna veza,prednji uzdužni ligament; prednji longitudinalni ligament,confirmed
+Posterior longitudinal ligament,Ligamentum longitudinale posterius,zadnja uzdužna veza,zadnji uzdužni ligament; zadnji longitudinalni ligament,confirmed
+Nuchal ligament,Ligamentum nuchae,vratna veza,nuhalni ligament; lig. nuchae,unconfirmed
+Intertransverse ligaments,Ligamenta intertransversaria,međupoprečne veze,intertransverzalni ligamenti; bočne veze kičmenog stuba,derived
+Ligamenta flava,Ligamenta flava,žute veze,žuti ligamenti; ligamenta flava,confirmed
+Intercornual ligament,Ligamentum intercornuale,interkornualna veza,međurožna veza,derived
+Intervertebral disc C2-C3,Discus intervertebralis C2-C3,međupršljenski disk C2-C3,međupršljenski kolut C2-C3; intervertebralni disk C2-C3,confirmed
+Intervertebral disc C3-C4,Discus intervertebralis C3-C4,međupršljenski disk C3-C4,međupršljenski kolut C3-C4; intervertebralni disk C3-C4,confirmed
+Intervertebral disc C4-C5,Discus intervertebralis C4-C5,međupršljenski disk C4-C5,međupršljenski kolut C4-C5; intervertebralni disk C4-C5,confirmed
+Intervertebral disc C5-C6,Discus intervertebralis C5-C6,međupršljenski disk C5-C6,međupršljenski kolut C5-C6; intervertebralni disk C5-C6,confirmed
+Intervertebral disc C6-C7,Discus intervertebralis C6-C7,međupršljenski disk C6-C7,međupršljenski kolut C6-C7; intervertebralni disk C6-C7,confirmed
+Intervertebral disc C7-T1,Discus intervertebralis C7-T1,međupršljenski disk C7-T1,međupršljenski kolut C7-T1; intervertebralni disk C7-T1,confirmed
+Intervertebral disc L1-L2,Discus intervertebralis L1-L2,međupršljenski disk L1-L2,međupršljenski kolut L1-L2; intervertebralni disk L1-L2,confirmed
+Intervertebral disc L2-L3,Discus intervertebralis L2-L3,međupršljenski disk L2-L3,međupršljenski kolut L2-L3; intervertebralni disk L2-L3,confirmed
+Intervertebral disc L3-L4,Discus intervertebralis L3-L4,međupršljenski disk L3-L4,međupršljenski kolut L3-L4; intervertebralni disk L3-L4,confirmed
+Intervertebral disc L4-L5,Discus intervertebralis L4-L5,međupršljenski disk L4-L5,međupršljenski kolut L4-L5; intervertebralni disk L4-L5,confirmed
+Intervertebral disc L5-S1,Discus intervertebralis L5-S1,međupršljenski disk L5-S1,međupršljenski kolut L5-S1; intervertebralni disk L5-S1,confirmed
+Intervertebral disc T1-T2,Discus intervertebralis T1-T2,međupršljenski disk T1-T2,međupršljenski kolut T1-T2; intervertebralni disk T1-T2,confirmed
+Intervertebral disc T10-T11,Discus intervertebralis T10-T11,međupršljenski disk T10-T11,međupršljenski kolut T10-T11; intervertebralni disk T10-T11,confirmed
+Intervertebral disc T11-T12,Discus intervertebralis T11-T12,međupršljenski disk T11-T12,međupršljenski kolut T11-T12; intervertebralni disk T11-T12,confirmed
+Intervertebral disc T12-L1,Discus intervertebralis T12-L1,međupršljenski disk T12-L1,međupršljenski kolut T12-L1; intervertebralni disk T12-L1,confirmed
+Intervertebral disc T2-T3,Discus intervertebralis T2-T3,međupršljenski disk T2-T3,međupršljenski kolut T2-T3; intervertebralni disk T2-T3,confirmed
+Intervertebral disc T3-T4,Discus intervertebralis T3-T4,međupršljenski disk T3-T4,međupršljenski kolut T3-T4; intervertebralni disk T3-T4,confirmed
+Intervertebral disc T4-T5,Discus intervertebralis T4-T5,međupršljenski disk T4-T5,međupršljenski kolut T4-T5; intervertebralni disk T4-T5,confirmed
+Intervertebral disc T5-T6,Discus intervertebralis T5-T6,međupršljenski disk T5-T6,međupršljenski kolut T5-T6; intervertebralni disk T5-T6,confirmed
+Intervertebral disc T6-T7,Discus intervertebralis T6-T7,međupršljenski disk T6-T7,međupršljenski kolut T6-T7; intervertebralni disk T6-T7,confirmed
+Intervertebral disc T7-T8,Discus intervertebralis T7-T8,međupršljenski disk T7-T8,međupršljenski kolut T7-T8; intervertebralni disk T7-T8,confirmed
+Intervertebral disc T8-T9,Discus intervertebralis T8-T9,međupršljenski disk T8-T9,međupršljenski kolut T8-T9; intervertebralni disk T8-T9,confirmed
+Intervertebral disc T9-T10,Discus intervertebralis T9-T10,međupršljenski disk T9-T10,međupršljenski kolut T9-T10; intervertebralni disk T9-T10,confirmed
+Nucleus pulposus L5-S1,Nucleus pulposus L5-S1,meko jedro diska L5-S1,želatinozno jezgro diska L5-S1; nucleus pulposus,confirmed
+Nucleus pulposus L4-L5,Nucleus pulposus L4-L5,meko jedro diska L4-L5,želatinozno jezgro diska L4-L5; nucleus pulposus,confirmed
+Nucleus pulposus L3-L4,Nucleus pulposus L3-L4,meko jedro diska L3-L4,želatinozno jezgro diska L3-L4; nucleus pulposus,confirmed
+Nucleus pulposus L2-L3,Nucleus pulposus L2-L3,meko jedro diska L2-L3,želatinozno jezgro diska L2-L3; nucleus pulposus,confirmed
+Nucleus pulposus L1-L2,Nucleus pulposus L1-L2,meko jedro diska L1-L2,želatinozno jezgro diska L1-L2; nucleus pulposus,confirmed
+Nucleus pulposus T12-L1,Nucleus pulposus T12-L1,meko jedro diska T12-L1,želatinozno jezgro diska T12-L1; nucleus pulposus,confirmed
+Nucleus pulposus T11-T12,Nucleus pulposus T11-T12,meko jedro diska T11-T12,želatinozno jezgro diska T11-T12; nucleus pulposus,confirmed
+Nucleus pulposus T10-T11,Nucleus pulposus T10-T11,meko jedro diska T10-T11,želatinozno jezgro diska T10-T11; nucleus pulposus,confirmed
+Nucleus pulposus T9-T10,Nucleus pulposus T9-T10,meko jedro diska T9-T10,želatinozno jezgro diska T9-T10; nucleus pulposus,confirmed
+Nucleus pulposus T8-T9,Nucleus pulposus T8-T9,meko jedro diska T8-T9,želatinozno jezgro diska T8-T9; nucleus pulposus,confirmed
+Nucleus pulposus T7-T8,Nucleus pulposus T7-T8,meko jedro diska T7-T8,želatinozno jezgro diska T7-T8; nucleus pulposus,confirmed
+Nucleus pulposus T6-T7,Nucleus pulposus T6-T7,meko jedro diska T6-T7,želatinozno jezgro diska T6-T7; nucleus pulposus,confirmed
+Nucleus pulposus T5-T6,Nucleus pulposus T5-T6,meko jedro diska T5-T6,želatinozno jezgro diska T5-T6; nucleus pulposus,confirmed
+Nucleus pulposus T4-T5,Nucleus pulposus T4-T5,meko jedro diska T4-T5,želatinozno jezgro diska T4-T5; nucleus pulposus,confirmed
+Nucleus pulposus T3-T4,Nucleus pulposus T3-T4,meko jedro diska T3-T4,želatinozno jezgro diska T3-T4; nucleus pulposus,confirmed
+Nucleus pulposus T2-T3,Nucleus pulposus T2-T3,meko jedro diska T2-T3,želatinozno jezgro diska T2-T3; nucleus pulposus,confirmed
+Nucleus pulposus T1-T2,Nucleus pulposus T1-T2,meko jedro diska T1-T2,želatinozno jezgro diska T1-T2; nucleus pulposus,confirmed
+Nucleus pulposus C7-T1,Nucleus pulposus C7-T1,meko jedro diska C7-T1,želatinozno jezgro diska C7-T1; nucleus pulposus,confirmed
+Nucleus pulposus C6-C7,Nucleus pulposus C6-C7,meko jedro diska C6-C7,želatinozno jezgro diska C6-C7; nucleus pulposus,confirmed
+Nucleus pulposus C5-C6,Nucleus pulposus C5-C6,meko jedro diska C5-C6,želatinozno jezgro diska C5-C6; nucleus pulposus,confirmed
+Nucleus pulposus C4-C5,Nucleus pulposus C4-C5,meko jedro diska C4-C5,želatinozno jezgro diska C4-C5; nucleus pulposus,confirmed
+Nucleus pulposus C3-C4,Nucleus pulposus C3-C4,meko jedro diska C3-C4,želatinozno jezgro diska C3-C4; nucleus pulposus,confirmed
+Nucleus pulposus C2-C3,Nucleus pulposus C2-C3,meko jedro diska C2-C3,želatinozno jezgro diska C2-C3; nucleus pulposus,confirmed
+Sacrococcygeal symphysis,Symphysis Sacrococcygea,krsno-trtična simfiza,krstačno-trtična simfiza; sakrokokcigealna simfiza,derived
+External intercostal membrane,Membrana intercostalis externa,spoljašnja međurebarna opna,spoljašnja interkostalna membrana,derived
+Internal intercostal membrane,Membrana intercostalis interna,unutrašnja međurebarna opna,unutrašnja interkostalna membrana,derived
+Intra-articular ligament of head of rib,Ligamentum intraarticulare capitis costae,unutarzglobna veza glave rebra,intraartikularni ligament glave rebra,derived
+Radiate ligament of head of rib,Ligamentum radiatum capitis costae,zrakasta veza glave rebra,radijatni ligament glave rebra,confirmed
+Costotransverse ligament,Ligamentum costotransversarium,kostotransverzalna veza,kostotransverzalni ligament; rebarno-poprečna veza,confirmed
+Coraco-acromial ligament,Ligamentum coracoacromiale,korakoakromijalna veza,korakoakromijalni ligament; kljunasto-akromijalna veza,derived
+Superior transverse scapular ligament,Ligamentum transversum superius scapulae,gornja poprečna veza lopatice,gornji poprečni ligament lopatice,derived
+Inferior transverse scapular ligament,Ligamentum transversum inferius scapulae,donja poprečna veza lopatice,donji poprečni ligament lopatice,derived
+Trapezoid ligament,Ligamentum trapezoideum,trapezoidni ligament,trapezoidni deo korakoklavikularnog ligamenta,derived
+Conoid ligament,Ligamentum conoideum,konoidni ligament,kupasta veza; konoidni deo korakoklavikularnog ligamenta,derived
+Articular capsule of acromioclavicular joint,Capsula articularis articularis acromioclavicularis,zglobna čaura akromioklavikularnog zgloba,zglobna čahura akromioklavikularnog zgloba,derived
+Acromioclavicular ligament,Ligamentum acromioclaviculare,akromioklavikularna veza,akromioklavikularni ligament,derived
+Articular disc of acromioclavicular joint,Discus articulationis acromioclavicularis,zglobni kolut akromioklavikularnog zgloba,hrskavičavi kolut; zglobni disk akromioklavikularnog zgloba,derived
+Articular capsule of sternoclavicular joint,Capsula articularis articuli sternoclavicularis,zglobna čaura sternoklavikularnog zgloba,zglobna čaura grudno-ključnog zgloba,confirmed
+Articular disc of sternoclavicular joint,Discus articulationis sternoclavicularis,međuzglobni kolut sternoklavikularnog zgloba,zglobni kolut; hrskavičavi kolut; intraartikularni disk,confirmed
+Anterior sternoclavicular ligament,Ligamentum sternoclaviculare anterius,prednja sternoklavikularna veza,prednji sternoklavikularni ligament; prednja grudno-ključna veza,derived
+Costoclavicular ligament,Ligamentum costoclaviculare,kostoklavikularni ligament,kostoklavikularna veza; rebarno-ključna veza,confirmed
+Interclavicular ligament,Ligamentum interclaviculare,interklavikularna veza,interklavikularni ligament; međuključna veza,derived
+Posterior sternoclavicular ligament,Ligamentum sternoclaviculare posterius,zadnja sternoklavikularna veza,zadnji sternoklavikularni ligament; zadnja grudno-ključna veza,derived
+Oblique cord,Chorda obliqua,kosa vrpca,chorda obliqua,unconfirmed
+Superior glenohumeral ligament,Ligamentum glenohumerale superius,gornja čašično-ramena veza,gornji glenohumeralni ligament,derived
+Middle glenohumeral ligament,Ligamentum glenohumerale medium,srednja čašično-ramena veza,srednji glenohumeralni ligament,derived
+Inferior glenohumeral ligament,Ligamentum glenohumerale inferius,donja čašično-ramena veza,donji glenohumeralni ligament,derived
+Articular capsule of glenohumeral joint,Capsula articularis articulatio glenohumeralis,zglobna čaura zgloba ramena,zglobna čaura ramenog zgloba; zglobna čaura glenohumeralnog zgloba,confirmed
+Glenoid labrum,Labrum glenoideum,čašična usna,glenoidni labrum; fibrozno-hrskavičava usna,confirmed
+Coracohumeral ligament,Ligamentum coracohumerale,kljunasto-ramena veza,korakohumeralni ligament,confirmed
+Transverse humeral ligament,Ligamentum transversum humeri,poprečna veza ramene kosti,poprečni ligament ramenice; poprečni humeralni ligament,derived
+Articular capsule of elbow joint,Capsula articularis articulation cubiti,zglobna čaura zgloba lakta,zglobna čahura lakatnog zgloba,confirmed
+Radial collateral ligament,Ligamentum collaterale radiale cubiti,radijalna kolateralna veza lakta,radijalni kolateralni ligament; spoljašnja bočna veza lakta,derived
+Ulnar collateral ligament,Ligamentum collaterale ulnare cubiti,ulnarna kolateralna veza lakta,ulnarni kolateralni ligament; unutrašnja bočna veza lakta,derived
+Annular ligament of radius,Ligamentum anulare radii,prstenasta veza žbice,anularni ligament; prstenasti ligament žbice,derived
+Quadrate ligament,Ligamentum quadratum,četvrtasta veza,kvadratni ligament,derived
+Articular disc of distal radio-ulnar joint,Discus articulationis radioulnaris distalis,zglobni kolut distalnog žbično-laktičnog zgloba,trouglasti kolut; zglobni disk distalnog radioulnarnog zgloba,derived
+Palmar radio-ulnar ligament,Ligamentum radioulnare palmare,palmarna radioulnarna veza,palmarni radioulnarni ligament; prednja žbično-laktična veza,derived
+Dorsal radio-ulnar ligament,Ligamentum radioulnare dorsale,dorzalna radioulnarna veza,dorzalni radioulnarni ligament; zadnja žbično-laktična veza,derived
+Dorsal scaphotriquetral ligament,Ligamentum scaphotriquetrum dorsale,dorzalna skafotrikvetralna veza,dorzalna čunasto-troroglja veza,derived
+Dorsal intercarpal ligaments,Ligamenta intercarpea dorsalia,dorzalne interkarpalne veze,dorzalne međuručne veze; dorzalni interkarpalni ligamenti,derived
+Scaphotrapeziotrapezoidal ligament,Ligamentum scaphotrapeziotrapezoideum,skafotrapeziotrapezoidna veza,čunasto-trapezno-trapezoidna veza,derived
+Scaphocapitate ligament,Ligamentum scaphocapitatum,skafokapitatna veza,čunasto-glavičasta veza,derived
+Palmar scaphotriquetral ligament,Ligamentum scaphotriquetrum palmare,palmarna skafotrikvetralna veza,palmarna čunasto-troroglja veza,derived
+Triquetrocapitate ligament,Ligamentum triquetrocapitatum,trikvetrokapitatna veza,troroglo-glavičasta veza,derived
+Triquetrohamate ligament,Ligamentum triquetrohamatum,trikvetrohamatna veza,troroglo-kukasta veza,derived
+Pisotriquetral ligament,Ligamentum pisotriquetrum,pizotrikvetralna veza,graškasto-troroglja veza,derived
+Palmar capitohamate ligament,Ligamentum capitohamatum palmare,palmarna kapitohamatna veza,palmarna glavičasto-kukasta veza,derived
+Palmar trapezoideocapitate ligament,Ligamentum trapezoideocapitatum palmare,palmarna trapezoido-kapitatna veza,palmarna trapezoidno-glavičasta veza,derived
+Palmar lunotriquetral ligament,Ligamentum lunotriquetrum palmare,palmarna lunotrikvetralna veza,palmarna polumesečasto-troroglja veza,derived
+Scapholunate interosseous ligament,Ligamentum scapholunatum interosseum,skafolunatna međukoštana veza,čunasto-polumesečasta međukoštana veza; skafolunatni ligament,derived
+Trapeziotrapezoidal interosseous ligament,Ligamentum trapeziotrapezoideum interosseum,trapeziotrapezoidna međukoštana veza,trapezno-trapezoidna međukoštana veza,derived
+Capitohamate interosseous ligament,Ligamentum capitohamatum interosseum,kapitohamatna međukoštana veza,glavičasto-kukasta međukoštana veza; kapitohamatni interosealni ligament,derived
+Trapezoideocapitate interosseous ligament,Ligamentum trapezoideocapitatum interosseum,trapezoido-kapitatna međukoštana veza,trapezoidno-glavičasta međukoštana veza,derived
+Lunotriquetral interosseous ligament,Ligamentum lunotriquetrum interosseum,lunotrikvetralna međukoštana veza,polumesečasto-troroglja međukoštana veza; lunotrikvetralni ligament,derived
+Pisohamate ligament,Ligamentum pisohamatum,pizohamatna veza,graškasto-kukasta veza; pizohamatni ligament,derived
+Pisometacarpal ligament,Ligamentum pisometacarpeum,pizometakarpalna veza,graškasto-doručna veza; pizometakarpalni ligament,derived
+Dorsal carpometacarpal ligaments,Ligamenta carpometacarpea dorsalia,dorzalne karpometakarpalne veze,dorzalni karpometakarpalni ligamenti; zadnje ručno-doručne veze,derived
+Palmar carpometacarpal ligaments,Ligamenta carpometacarpea palmaria,palmarne karpometakarpalne veze,palmarni karpometakarpalni ligamenti; dlanske ručno-doručne veze,derived
+Dorsal metacarpal ligaments,Ligamenta metacarpea dorsalia,dorzalne metakarpalne veze,dorzalni metakarpalni ligamenti; dorzalne doručne veze,derived
+Palmar metacarpal ligaments,Ligamenta metacarpea palmaria,palmarne metakarpalne veze,palmarni metakarpalni ligamenti; palmarne doručne veze,derived
+Interosseous metacarpal ligaments,Ligamenta metacarpea interossea,međukoštane metakarpalne veze,međukoštani metakarpalni ligamenti; međukoštane doručne veze,derived
+Articular capsules of metacarpophalangeal joints,Capsulae articulariae articulationes metacarpophalnageae,zglobne čaure metakarpofalangealnih zglobova,zglobne čaure zglobova doručja i prstiju,derived
+Collateral metacarpophalangeal ligaments,Ligamenta metacarpophalangea collateralia,kolateralne metakarpofalangealne veze,kolateralni metakarpofalangealni ligamenti; bočne veze zglobova doručja i prstiju,derived
+Deep transverse metacarpal ligament,Ligamentum metacarpeum transversum profundum,duboka poprečna metakarpalna veza,duboki poprečni metakarpalni ligament,derived
+Articular capsules of proximal interphalangeal joints,Capsulae articulareae art. interphalangeae proximalis,zglobne čaure proksimalnih interfalangealnih zglobova šake,zglobne čaure proksimalnih međučlanačnih zglobova šake,derived
+Articular capsules of distal interphalangeal joints,Capsulae articulareae articulationes interphalangeae distalis,zglobne čaure distalnih interfalangealnih zglobova šake,zglobne čaure distalnih međučlanačnih zglobova šake,derived
+Collateral interphalangeal ligaments of hand,Ligamenta interphalangea collateralia manus,kolateralne interfalangealne veze šake,bočne veze međučlanačnih zglobova šake,derived
+Palmar interphalangeal ligaments,Ligamenta interphalangea palmaria,palmarne interfalangealne veze,palmarni interfalangealni ligamenti,derived
+Articular capsule of radiocarpal joint,Capsula articularis articulatio radiocarpea,zglobna čaura žbično-ručnog zgloba,zglobna čaura gornjeg zgloba šake; zglobna čaura ručnog zgloba,derived
+Radiocapitate ligament,Ligamentum radiocapitatum,radiokapitatna veza,žbično-glavičasta veza; radiokapitatni ligament,derived
+Radioscaphocapitate ligament,Ligamentum radioscaphocapitatum,radioskafokapitatna veza,žbično-čunasto-glavičasta veza,derived
+Ulnocapitate ligament,Ligamentum ulnocapitatum,ulnokapitatna veza,lakatno-glavičasta veza,derived
+Ulnopisiform ligament,Ligamentum ulnopisiforme,ulnopiziformna veza,lakatno-graškasta veza,derived
+Ulnotriquetral ligament,Ligamentum ulnotriquetrum,ulnotrikvetralna veza,lakatno-troroglja veza,derived
+Ulnolunate ligament,Ligamentum ulnolunatum,ulnolunatna veza,lakatno-polumesečasta veza,derived
+Dorsal radiocarpal ligament,Ligamentum radiocarpeum dorsale,dorzalni radiokarpalni ligament,dorzalna radiokarpalna veza; dorzalna žbično-ručna veza,confirmed
+Ulnar collateral ligament of wrist joint,Ligamentum collaterale ulnare carpi,ulnarna kolateralna veza ručnog zgloba,ulnarni kolateralni ligament ručja; lakatna bočna veza,derived
+Radial collateral ligament of wrist joint,Ligamentum collaterale radiale carpi,radijalna kolateralna veza ručnog zgloba,radijalni kolateralni ligament ručja; žbična bočna veza,derived
+Dorsal ulnocarpal ligament,Ligamentum ulnocarpeum dorsale,dorzalna ulnokarpalna veza,dorzalna lakatno-ručna veza,derived
+Radiate carpal ligament,Ligamentum radiatum carpi,zrakasta veza ručja,radijatni karpalni ligament,confirmed
+Obturator membrane,Membrana obturatoria,zaporna opna,opturatorna membrana,derived
+Sacrotuberous ligament,Ligamentum sacrotuberale,sakrotuberalna veza,sakrotuberozni ligament; krsno-kvrgasta veza,confirmed
+Sacrospinous ligament,Ligamentum sacrospinale,sakrospinalna veza,sakrospinozni ligament; krsno-trnasta veza,confirmed
+Iliolumbar ligament,Ligamentum iliolumbale,iliolumbalni ligament,iliolumbalna veza; bedreno-slabinska veza,confirmed
+Pubic symphysis,Symphysis pubica,preponska simfiza,stidna simfiza; pubična simfiza,confirmed
+Interpubic disc,Discus interpubicus,međustidni disk,međupreponski disk; međupreponski kolut,confirmed
+Inferior pubic ligament,Ligamentum pubicum inferius,donji stidni ligament,donja stidna veza; donji preponski ligament; lučni stidni ligament,confirmed
+Superior pubic ligament,Ligamentum pubicum superius,gornji stidni ligament,gornja stidna veza; gornji preponski ligament,confirmed
+Triradiate cartilage,Cartilago triradiata,trokraka hrskavica,Y-hrskavica; triradijatna hrskavica,unconfirmed
+Anterior sacro-iliac ligament,Ligamentum sacroiliacum anterius,prednji sakroilijačni ligament,prednji sakroilijakalni ligament; prednja krsno-bedrena veza,confirmed
+Posterior sacro-iliac ligament,Ligamentum sacroiliacum posterius,zadnji sakroilijačni ligament,zadnji sakroilijakalni ligament; leđni sakroilijačni ligament,confirmed
+Interosseous sacro-iliac ligament,Ligamentum sacroiliacum interosseum,međukoštani sakroilijačni ligament,međukoštana krsno-bedrena veza,derived
+Anterior tibiofibular ligament,Ligamentum tibiofibulare anterius,prednji tibiofibularni ligament,prednja tibiofibularna veza; prednja golenjačno-lišnjačna veza,confirmed
+Posterior tibiofibular ligament,Ligamentum tibiofibulare posterius,zadnji tibiofibularni ligament,zadnja tibiofibularna veza; zadnja golenjačno-lišnjačna veza,confirmed
+Transverse tibiofibular ligament,Ligamentum tibiofibulare transversum,poprečni tibiofibularni ligament,poprečna tibiofibularna veza,derived
+Interosseous membrane of leg,Membrana interossea cruris,međukoštana opna potkolenice,međukoštana membrana potkolenice; membrana interossea cruris,confirmed
+Transverse part of iliofemoral ligament,Pars transversa ligamenti iliofemoralis,poprečni deo bedreno-butne veze,poprečni deo iliofemoralnog ligamenta,derived
+Descending part of iliofemoral ligament,Pars descendens ligamenti iliofemoralis,silazni deo bedreno-butne veze,silazni deo iliofemoralnog ligamenta,derived
+Transverse acetabular ligament,Ligamentum transversum acetabuli,poprečna veza zglobne čašice,poprečni ligament acetabuluma,derived
+Acetabular labrum,Labrum acetabuli,čašična usna,acetabularni labrum; fibrozno-hrskavični prsten,confirmed
+Pubofemoral ligament,Ligamentum pubofemorale,preponsko-butna veza,stidno-butna veza; pubofemoralni ligament,derived
+Zona orbicularis,Zona orbicularis,zona orbikularis,kružna zona; kružna vlakna zglobne čaure kuka,confirmed
+Ischiofemoral ligament,Ligamentum ischiofemorale,sedalno-butna veza,ishiofemoralni ligament,derived
+Ligament of head of femur,Ligamentum capitis femoris,veza glave butne kosti,ligament glave butne kosti; okrugla veza,derived
+Articular capsule of hip joint,Capsula articularis coxae,zglobna čaura zgloba kuka,zglobna čahura zgloba kuka; zglobna kapsula kuka,confirmed
+Frenula capsulae,,uzdice zglobne čaure,retinakulumi zglobne čaure (Weitbrecht),unconfirmed
+Anterior meniscotibial ligament (Medial meniscus),Ligamentum meniscotibiale anterior (Meniscus medial),prednja meniskotibijalna veza unutrašnjeg meniskusa,prednji meniskotibijalni ligament unutrašnjeg meniskusa,derived
+Posterior meniscotibial ligament (Medial meniscus),Ligamentum meniscotibiale posterior (Meniscus medial),zadnja meniskotibijalna veza unutrašnjeg meniskusa,zadnji meniskotibijalni ligament unutrašnjeg meniskusa,derived
+Medial meniscus,Meniscus medialis,unutrašnji meniskus,medijalni meniskus,confirmed
+Anterior meniscotibial ligament (Lateral meniscus),Ligamentum meniscotibiale anterior (Meniscus lateral),prednja meniskotibijalna veza spoljašnjeg meniskusa,prednji meniskotibijalni ligament spoljašnjeg meniskusa,derived
+Posterior meniscotibial ligament (Lateral meniscus),Ligamentum meniscotibiale posterior (Meniscus lateral),zadnja meniskotibijalna veza spoljašnjeg meniskusa,zadnji meniskotibijalni ligament spoljašnjeg meniskusa,derived
+Superficial part of tibial collateral ligament,Pars superficialis ligamenti collateralis tibialis,površni deo unutrašnjeg kolateralnog ligamenta,površni deo golenjačnog kolateralnog ligamenta; površni deo unutrašnje bočne veze,confirmed
+Deep part of tibial collateral ligament,Pars profunda ligamenti collateralis tibialis,duboki unutrašnji kolateralni ligament,duboki deo golenjačnog kolateralnog ligamenta; duboki deo unutrašnje bočne veze,confirmed
+Lateral meniscus,Meniscus lateralis,spoljašnji meniskus,lateralni meniskus; spoljni meniskus,confirmed
+Articular capsule of knee joint,Capsula articularis genus,zglobna čaura zgloba kolena,zglobna čahura kolena,confirmed
+Meniscopatellar ligament,Ligamentum meniscopatellare,meniskopatelarni ligament,meniskopatelarna veza; meniskočašična veza,confirmed
+Transverse ligament of knee,Ligamentum transversum genus,poprečna veza kolena,poprečni ligament kolena,confirmed
+Posterior cruciate ligament,Ligamentum decussatum posterius,zadnja ukrštena veza,zadnji ukršteni ligament; LCP,confirmed
+Anterior cruciate ligament,Ligamentum cruciatum anterius,prednja ukrštena veza,prednji ukršteni ligament; LCA,confirmed
+Fibular collateral ligament,Ligamentum collaterale fibulare,lišnjačni kolateralni ligament,spoljna bočna veza; spoljašnji kolateralni ligament,confirmed
+Oblique popliteal ligament,Ligamentum popliteum obliquum,kosa zatkolena veza,kosi zatkoleni ligament,confirmed
+Infrapatellar fat pad,Corpus adiposum infrapatellare,podčašično masno tkivo,podčašično masno jastuče; masno jastuče kolena,confirmed
+Arcuate popliteal ligament,Ligamentum popliteum arcuatum,lučna zatkolena veza,lučni ligament; lučni zatkoleni ligament,confirmed
+Popliteofibular ligament,Ligamentum popliteofibulare,zatkoleno-lišnjačna veza,popliteofibularni ligament,derived
+Anterior ligament of fibular head,Ligamentum anterius capitis fibulae,prednja veza glave lišnjače,prednji ligament glave lišnjače,derived
+Posterior ligament of fibular head,Ligamentum posterius capitis fibulae,zadnja veza glave lišnjače,zadnji ligament glave lišnjače,derived
+Articular capsule of superior tibiofibular joint,Capsula articularis articularis tibiofibularis superior,zglobna čaura gornjeg tibiofibularnog zgloba,zglobna čaura gornjeg golenjačno-lišnjačnog zgloba,derived
+Posterior tibiotalar ligament,Ligamentum talotibiale posterius,zadnja tibiotalarna veza,zadnji tibiotalarni deo deltoidne veze; pars tibiotalaris posterior,derived
+Tibiocalcaneal ligament,Ligamentum calcaneotibiale,tibiokalkanearni ligament,tibiokalkanearni deo deltoidne veze; golenjačno-petna veza,confirmed
+Tibionavicular ligament,Ligamentum tibionaviculare,tibionavikularna veza,tibionavikularni deo deltoidne veze; golenjačno-čunasta veza,derived
+Posterior talofibular ligament,Ligamentum talofibulare posterius,zadnji talofibularni ligament,zadnja talofibularna veza; zadnja skočno-lišnjačna veza,confirmed
+Anterior talofibular ligament,Ligamentum talofibulare anterius,prednji talofibularni ligament,prednja talofibularna veza; prednja skočno-lišnjačna veza,confirmed
+Calcaneofibular ligament,Ligamentum calcaneofibulare,kalkaneofibularni ligament,kalkaneofibularna veza; petno-lišnjačna veza,confirmed
+Lateral talocalcaneal ligament,Ligamentum talocalcaneum laterale,spoljašnja talokalkanealna veza,lateralni talokalkanealni ligament; spoljašnja skočno-petna veza,derived
+Medial talocalcaneal ligament,Ligamentum talocalcaneum mediale,unutrašnja talokalkanealna veza,medijalni talokalkanealni ligament; unutrašnja skočno-petna veza,derived
+Posterior talocalcaneal ligament,Ligamentum talocalcaneum posterius,zadnja talokalkanealna veza,zadnji talokalkanealni ligament; zadnja skočno-petna veza,derived
+Talocalcaneal interosseous ligament,Ligamentum talocalcaneum interosseum,talokalkanealna međukoštana veza,međukoštana skočno-petna veza; talokalkanealni interosealni ligament,derived
+Anterior talocalcaneal ligament,Ligamentum talocalcaneum anterius,prednja talokalkanealna veza,prednji talokalkanealni ligament; prednja skočno-petna veza,derived
+Calcaneonavicular ligament,Ligamentum calcaneonaviculare,kalkaneonavikularna veza,petno-čunasta veza; kalkaneonavikularni ligament,confirmed
+Calcaneocuboid ligament,Ligamentum calcaneocuboideum,kalkaneokuboidna veza,petno-kockasta veza; kalkaneokuboidni ligament,derived
+Plantar calcaneonavicular ligament,Ligamentum calcaneonaviculare plantare,plantarna kalkaneonavikularna veza,plantarni kalkaneonavikularni ligament; petno-čunasta tabanska veza,derived
+Talonavicular ligament,Ligamentum talonaviculare,talonavikularna veza,skočno-čunasta veza; talonavikularni ligament,derived
+Plantar calcaneocuboid ligament,Ligamentum calcaneocuboideum plantare,plantarna kalkaneokuboidna veza,kratka plantarna veza; plantarni kalkaneokuboidni ligament,derived
+Dorsal calcaneocuboid ligament,Ligamentum calcaneocuboideum dorsale,dorzalna kalkaneokuboidna veza,dorzalna petno-kockasta veza,derived
+Long plantar ligament,Ligamentum plantare longum,duga plantarna veza,duga tabanska veza; dugi plantarni ligament,derived
+Dorsal cuneonavicular ligaments,Ligamenta cuneonavicularia dorsalia,dorzalne kuneonavikularne veze,dorzalne klinasto-čunaste veze,derived
+Plantar cuneonavicular ligaments,Ligamenta cuneonavicularia plantaria,plantarne kuneonavikularne veze,plantarne klinasto-čunaste veze,derived
+Cuneocuboid interosseous ligament,Ligamentum cuneocuboideum interosseum,kuneokuboidna međukoštana veza,klinasto-kockasta međukoštana veza,derived
+Dorsal cuneocuboid ligament,Ligamentum cuneocuboideum dorsale,dorzalna kuneokuboidna veza,dorzalna klinasto-kockasta veza,derived
+Plantar cuneocuboid ligament,Ligamentum cuneocuboideum plantare,plantarna kuneokuboidna veza,plantarna klinasto-kockasta veza,derived
+Plantar cuboideonavicular ligament,Ligamentum cuboideonaviculare plantare,plantarna kuboideonavikularna veza,plantarna kockasto-čunasta veza,derived
+Dorsal cuboideonavicular ligament,Ligamentum cuboideonaviculare dorsale,dorzalna kuboideonavikularna veza,dorzalna kockasto-čunasta veza,derived
+Intercuneiform interosseous ligaments,Ligamenta intercuneiformia interossea,interkuneiformne međukoštane veze,međuklinaste međukoštane veze,derived
+Dorsal intercuneiform ligaments,Ligamenta intercuneiformia dorsalia,dorzalne interkuneiformne veze,dorzalne međuklinaste veze,derived
+Plantar intercuneiform ligaments,Ligamenta intercuneiformia plantaria,plantarne interkuneiformne veze,plantarne međuklinaste veze,derived
+Dorsal tarsometatarsal ligaments,Ligamenta tarsometatarsea dorsalia,dorzalne tarzometatarzalne veze,dorzalni tarzometatarzalni ligamenti,derived
+Plantar tarsometatarsal ligaments,Ligamenta tarsometatarsea plantaria,plantarne tarzometatarzalne veze,plantarni tarzometatarzalni ligamenti,derived
+Cuneometatarsal interosseous ligaments,Ligamenta cuneometatarsea interossea,kuneometatarzalne međukoštane veze,klinasto-donožne međukoštane veze,derived
+Dorsal metatarsal ligaments,Ligamenta metatarsea dorsalia,dorzalne metatarzalne veze,dorzalni metatarzalni ligamenti; dorzalne donožne veze,derived
+Plantar metatarsal ligaments,Ligamenta metatarsea plantaria,plantarne metatarzalne veze,plantarni metatarzalni ligamenti; tabanske donožne veze,derived
+Metatarsal interosseous ligaments,Ligamenta metatarsea interossea,međukoštane metatarzalne veze,međukoštani metatarzalni ligamenti; međukoštane donožne veze,derived
+Intersesamoid ligament,Ligamentum intersesamoideum,intersezamoidna veza,međusezamoidna veza,derived
+Collateral metatarsophalangeal ligaments,Ligamenta metatarsophalangea collateralia,kolateralne metatarzofalangealne veze,kolateralni metatarzofalangealni ligamenti,derived
+Plantar metatarsophalangeal ligaments,Ligamenta metatarsophalangea plantaria,plantarne metatarzofalangealne veze,plantarni metatarzofalangealni ligamenti,derived
+Deep transverse metatarsal ligament,Ligamentum metatarseum transversum profundum,poprečna veza tabana,duboka poprečna metatarzalna veza; duboki poprečni metatarzalni ligament,confirmed
+Articular capsules of metatarsophalangeal joints,Capsulae articulareae articulationes glenohumerae,zglobne čaure metatarzofalangealnih zglobova,zglobne čaure zglobova donožja i prstiju,derived
+Articular capsules of distal interphalangeal joints of foot,Capsulae articulares distali art. interphalangelorum pedis,zglobne čaure distalnih interfalangealnih zglobova stopala,zglobne čaure distalnih međučlanačnih zglobova stopala,derived
+Articular capsule of interphalangeal joint of great toe,Capsula articularis articuli interphalangealis hallucis,zglobna čaura interfalangealnog zgloba palca stopala,zglobna čaura međučlanačnog zgloba palca noge,derived
+Articular capsules of proximal interphalangeal joints of foot,Capsulae articulares art. interphalangelorum prox. pedis,zglobne čaure proksimalnih interfalangealnih zglobova stopala,zglobne čaure proksimalnih međučlanačnih zglobova stopala,derived
+Collateral interphalangeal ligaments of foot,Ligamenta interphalangea collateralia pedis,kolateralne interfalangealne veze stopala,bočne veze međučlanačnih zglobova stopala; kolateralni interfalangealni ligamenti,derived
+Plantar interphalangeal ligaments,Ligamenta interphalangea plantaria,plantarne interfalangealne veze,plantarni interfalangealni ligamenti,derived
+Interosseous membrane of forearm,Membrana interossea antebrachii,međukoštana opna podlakta,međukoštana membrana podlaktice,confirmed
+Lateral rectus muscle,Musculus rectus lateralis bulbi oculi,spoljašnji pravi mišić,m. rectus lateralis,confirmed
+Superior oblique muscle,Musculus obliquus superior bulbi oculi,gornji kosi mišić,gornji kosi mišić očne jabučice; m. obliquus superior,confirmed
+Common tendinous ring,Anulus tendineus communis,zajednički tetivni prsten,anulus tendineus communis,confirmed
+Inferior oblique muscle,Musculus obliquus inferior bulbi oculi,donji kosi mišić,donji kosi mišić očne jabučice; m. obliquus inferior,confirmed
+Inferior rectus muscle,Musculus rectus inferior,donji pravi mišić,m. rectus inferior,confirmed
+Inferior tarsus,Tarsus inferior,donji tarzus,donja tarzalna ploča; tarsus inferior,derived
+Levator palpebrae superioris,Levator palpebrae superioris,mišić podizač gornjeg očnog kapka,m. levator palpebrae superioris,confirmed
+Medial rectus muscle,Musculus rectus medialis,unutrašnji pravi mišić,m. rectus medialis,confirmed
+Superior rectus muscle,Musculus rectus superior,gornji pravi mišić,m. rectus superior,confirmed
+Superior tarsus,Tarsus superior,gornji tarzus,gornja tarzalna ploča; tarsus superior,confirmed
+Trochlea of superior oblique muscle,Trochlea musculi obliqui superioris,kotur gornjeg kosog mišića,trochlea m. obliqui superioris,derived
+Frontalis muscle,Musculus frontalis,čeoni trbuh potiljačno-čeonog mišića,čeoni mišić; venter frontalis m. occipitofrontalis,derived
+Occipitalis muscle,Musculus occipitalis,potiljačni trbuh potiljačno-čeonog mišića,potiljačni mišić; venter occipitalis m. occipitofrontalis,derived
+Epicranial aponeurosis,Galea aponeurotica,aponeuroza svoda lobanje,galea aponeurotica,confirmed
+Temporoparietalis muscle,Musculus temporoparietalis,slepoočno-temeni mišić,m. temporoparietalis,derived
+Nasalis muscle,Musculus nasalis,nosni mišić,m. nasalis,confirmed
+Orbital part of orbicularis oculi,Pars orbitalis musculi orbicularis oculi,orbitalni deo kružnog mišića oka,pars orbitalis m. orbicularis oculi,derived
+Palpebral part of orbicularis oculi,Pars palpebralis musculi orbicularis oculi,kapačni deo kružnog mišića oka,pars palpebralis m. orbicularis oculi,derived
+Orbicularis oris muscle,Musculus orbicularis oris,kružni mišić usana,m. orbicularis oris,confirmed
+Zygomaticus major muscle,Musculus zygomaticus major,veliki jabučni mišić,m. zygomaticus major,confirmed
+Corrugator supercilii,Musculus corrugator supercilii,mišić nabirač obrve,m. corrugator supercilii,confirmed
+Depressor anguli oris,Depressor anguli oris,mišić obarač usnog ugla,m. depressor anguli oris,confirmed
+Depressor labii inferioris,Depressor labii inferioris,mišić obarač donje usne,m. depressor labii inferioris,confirmed
+Levator anguli oris,Levator anguli oris,mišić podizač usnog ugla,m. levator anguli oris,confirmed
+Procerus muscle,Musculus procerus,tanki mišić,m. procerus,confirmed
+Risorius muscle,Musculus risorius,mišić smeha,m. risorius,confirmed
+Zygomaticus minor muscle,Musculus zygomaticus minor,mali jabučni mišić,m. zygomaticus minor,confirmed
+Levator labii superioris,Levator labii superioris,mišić podizač gornje usne,m. levator labii superioris,confirmed
+Depressor septi nasi,Depressor septi nasi,mišić obarač nosne pregrade,m. depressor septi nasi,confirmed
+Mentalis muscle,Musculus mentalis,bradni mišić,m. mentalis,confirmed
+Levator nasolabialis,Levator nasolabialis,mišić podizač gornje usne i nosnog krilca,m. levator labii superioris alaeque nasi,confirmed
+Bucinator,Bucinator,obrazni mišić,m. buccinator,confirmed
+Superficial part of masseter,Pars superficialis masseteris,površinski deo maseteričnog mišića,pars superficialis m. masseteris,derived
+Deep part of masseter,Pars profunda masseteris,duboki deo maseteričnog mišića,pars profunda m. masseteris,derived
+Medial pterygoid muscle,Musculus pterygoideus medialis,unutrašnji krilasti mišić,m. pterygoideus medialis,confirmed
+Inferior head of lateral pterygoid muscle,Caput inferius musculi pterygoidei lateralis,donja glava spoljašnjeg krilastog mišića,caput inferius m. pterygoidei lateralis,derived
+Superior head of lateral pterygoid muscle,Caput superius musculi pterygoidei lateralis,gornja glava spoljašnjeg krilastog mišića,gornji snop spoljašnjeg krilastog mišića; caput superius m. pterygoidei lateralis,derived
+Temporalis muscle,Musculus temporalis,slepoočni mišić,m. temporalis,confirmed
+Hyoglossus muscle,Musculus hyoglossus,hioglosni mišić,m. hyoglossus,confirmed
+Genioglossus muscle,Musculus genioglossus,genioglosni mišić,m. genioglossus,confirmed
+Palatopharyngeus muscle,Musculus palatopharyngeus,nepčano-ždrelni mišić,palatofaringealni mišić; m. palatopharyngeus,confirmed
+Superficial layer of temporal fascia,Lamina superficialis fasciae temporalis,površinski list slepoočne fascije,lamina superficialis fasciae temporalis,derived
+Masseteric fascia,Fascia masseterica,maseterična fascija,fascia masseterica,derived
+Sternocleidomastoid muscle,Musculus sternocleidomastoideus,sternokleidomastoidni mišić,m. sternocleidomastoideus,confirmed
+Intermediate tendon of digastric muscle,Tendo intermedius musculi digastrici,međutrbušna tetiva dvotrbušnog mišića,tendo intermedius m. digastrici,derived
+Anterior belly of digastric muscle,Venter anterior musculi digastrici,prednji trbuh dvotrbušnog mišića,venter anterior m. digastrici,derived
+Posterior belly of digastric muscle,Venter posterior musculi digastrici,zadnji trbuh dvotrbušnog mišića,venter posterior m. digastrici,derived
+Mylohyoid muscle,Musculus mylohyoideus,milohioidni mišić,m. mylohyoideus,confirmed
+Stylohyoid muscle,Musculus stylohyoideus,stilohioidni mišić,m. stylohyoideus,confirmed
+Geniohyoid muscle,Musculus geniohyoideus,geniohioidni mišić,m. geniohyoideus,confirmed
+Omohyoid muscle,Musculus omohyoideus,omohioidni mišić,m. omohyoideus,confirmed
+Sternohyoid muscle,Musculus sternohyoideus,sternohioidni mišić,m. sternohyoideus,confirmed
+Sternothyroid muscle,Musculus sternothyreoideus,sternotiroidni mišić,m. sternothyroideus,confirmed
+Thyrohyoid muscle,Musculus thyreohyoideus,tirohioidni mišić,m. thyrohyoideus,confirmed
+Superior pharyngeal constrictor,Constrictor superior pharyngis,gornji konstriktor ždrela,mišić gornji konstriktor ždrela; m. constrictor pharyngis superior,confirmed
+Middle pharyngeal constrictor,Constrictor medius pharyngis,srednji konstriktor ždrela,mišić srednji konstriktor ždrela; m. constrictor pharyngis medius,confirmed
+Inferior pharyngeal constrictor,Constrictor inferior pharyngis,donji konstriktor ždrela,mišić donji konstriktor ždrela; m. constrictor pharyngis inferior,confirmed
+Stylopharyngeus muscle,Musculus stylopharyngeus,stilofaringealni mišić,m. stylopharyngeus,confirmed
+Oblique part of cricothyroid muscle,Pars obliqua musculi cricothyreoidei,kosi deo krikotiroidnog mišića,pars obliqua m. cricothyroidei,derived
+Straight part of cricothyroid muscle,Pars recta musculi cricothyreoidei,pravi deo krikotiroidnog mišića,pars recta m. cricothyroidei,derived
+External part of thyro-arytenoid muscle,Pars externa musculi thyreoarytenoidei,spoljašnji deo tiroaritenoidnog mišića,pars externa m. thyroarytenoidei,derived
+Ary-epiglottic part of oblique arytenoid muscle,Pars aryepiglottica musculi arytenoidei obliqui,ariepiglotični deo kosog aritenoidnog mišića,ariepiglotični mišić; pars aryepiglottica m. arytenoidei obliqui,derived
+Thyro-epiglottic part of thyro-arytenoid muscle,Pars thyreoepiglottica musculi thyreoarytenoidei,tiroepiglotični deo tiroaritenoidnog mišića,tiroepiglotični mišić; pars thyroepiglottica m. thyroarytenoidei,derived
+Transverse arytenoid muscle,Musculus arytenoideus transversus,poprečni aritenoidni mišić,m. arytenoideus transversus,confirmed
+Lateral crico-arytenoid muscle,Musculus cricoarytendoideus lateralis,spoljašnji krikoaritenoidni mišić,m. cricoarytenoideus lateralis,confirmed
+Posterior crico-arytenoid muscle,Musculus cricoarytenoideus posterior,zadnji krikoaritenoidni mišić,m. cricoarytenoideus posterior,confirmed
+Platysma,Platysma,platizma,potkožni mišić vrata; platysma,confirmed
+Scalenus medius muscle,Musculus scalenus medius,srednji skalenski mišić,m. scalenus medius,confirmed
+Scalenus posterior muscle,Musculus scalenus posterior,zadnji skalenski mišić,m. scalenus posterior,confirmed
+Scalenus anterior muscle,Musculus scalenus anterior,prednji skalenski mišić,m. scalenus anterior,confirmed
+Longus capitis muscle,Musculus longus capitis,dugi mišić glave,m. longus capitis,confirmed
+Longus colli muscle,Musculus longus colli,dugi mišić vrata,m. longus colli,confirmed
+Rectus anterior capitis muscle,Musculus rectus anterior capitis,prednji pravi mišić glave,m. rectus capitis anterior,confirmed
+Rectus lateralis capitis muscle,Musculus rectus lateralis capitis,bočni pravi mišić glave,m. rectus capitis lateralis,confirmed
+Superficial investing cervical fascia,Fascia investiens superficialis colli lamina,površinski list vratne fascije,lamina superficialis fasciae cervicalis,derived
+Posterior layer of thoracolumbar fascia,Lamina posterior fasciae thoracolumbaris,zadnji list grudno-slabinske fascije,zadnji list torakolumbalne fascije; lamina posterior fasciae thoracolumbalis,derived
+Middle layer of thoracolumbar fascia,Lamina media fasciae thoracolumbaris,srednji list grudno-slabinske fascije,srednji list torakolumbalne fascije; lamina media fasciae thoracolumbalis,derived
+Anterior layer of thoracolumbar fascia,Lamina anterior fasciae thoracolumbaris,prednji list grudno-slabinske fascije,prednji list torakolumbalne fascije; lamina anterior fasciae thoracolumbalis,derived
+Obliquus inferior capitis muscle,Musculus obliquus inferior capitis,donji kosi mišić glave,m. obliquus capitis inferior,confirmed
+Obliquus superior capitis muscle,Musculus obliquus superior capitis,gornji kosi mišić glave,m. obliquus capitis superior,confirmed
+Rectus posterior major capitis muscle,Musculus rectus posterior major capitis,veliki pravi zadnji mišić glave,m. rectus capitis posterior major,confirmed
+Rectus posterior minor capitis muscle,Musculus rectus posterior minor capitis,mali pravi zadnji mišić glave,m. rectus capitis posterior minor,confirmed
+Iliocostalis lumborum muscle,Musculus iliocostalis lumborum,bedreno-rebarni mišić slabina,m. iliocostalis lumborum,derived
+Iliocostalis thoracis muscle,Musculus iliocostalis thoracis,bedreno-rebarni mišić grudi,m. iliocostalis thoracis,derived
+Iliocostalis colli muscle,Musculus iliocostalis colli,bedreno-rebarni mišić vrata,m. iliocostalis cervicis,confirmed
+Longissimus thoracis muscle,Musculus longissimus thoracis,najduži mišić grudi,m. longissimus thoracis,derived
+Longissimus capitis muscle,Musculus longissimus capitis,najduži mišić glave,m. longissimus capitis,confirmed
+Longissimus colli muscle,Musculus longissimus colli,najduži mišić vrata,m. longissimus cervicis,confirmed
+Spinalis capitis muscle,Musculus spinalis capitis,rtenični mišić glave,m. spinalis capitis,confirmed
+Spinalis colli muscle,Musculus spinalis colli,rtenični mišić vrata,m. spinalis cervicis,confirmed
+Spinalis thoracis muscle,Musculus spinalis thoracis,rtenični mišić grudi,m. spinalis thoracis,derived
+Splenius capitis muscle,Musculus splenius capitis,zavojni mišić glave,m. splenius capitis,confirmed
+Splenius colli muscle,Musculus splenius colli,zavojni mišić vrata,m. splenius cervicis,confirmed
+Multifidus colli muscle,Musculus multifidus colli,mnogokraki mišić vrata,m. multifidus cervicis,derived
+Multifidus thoracis muscle,Musculus multifidus thoracis,mnogokraki mišić grudi,m. multifidus thoracis,derived
+Multifidus lumborum muscle,Musculus multifidus lumborum,mnogokraki mišić slabina,m. multifidus lumborum,derived
+Semispinalis thoracis muscle,Musculus semispinalis thoracis,polurtenični mišić grudi,m. semispinalis thoracis,derived
+Semispinalis colli muscle,Musculus semispinalis colli,polurtenični mišić vrata,m. semispinalis cervicis,derived
+Rotatores,Rotatores,mišići uvrtači,mm. rotatores,confirmed
+Interspinales colli muscles,Musculi interspinales colli,međurtenični mišići vrata,mm. interspinales cervicis,confirmed
+Interspinales thoracis muscles,Musculi interspinales thoracis,međurtenični mišići grudi,mm. interspinales thoracis,derived
+Interspinales lumborum muscles,Musculi interspinales lumborum,međurtenični mišići slabina,mm. interspinales lumborum,derived
+Ascending part of trapezius muscle,Pars ascendens musculi trapezii,uzlazni deo trapezastog mišića,donji deo trapeznog mišića; pars ascendens m. trapezii,derived
+Descending part of trapezius muscle,Pars descendens musculi trapezii,silazni deo trapezastog mišića,gornji deo trapeznog mišića; pars descendens m. trapezii,derived
+Transverse part of trapezius muscle,Pars transversa musculi trapezii,poprečni deo trapezastog mišića,srednji deo trapeznog mišića; pars transversa m. trapezii,derived
+Dorsal parts of lateral intertransversarii lumborum muscles,Partes dors. musculorum intertransversariorum lat. lumborum,zadnji delovi spoljašnjih međupoprečnih mišića slabina,partes dorsales mm. intertransversariorum lateralium lumborum,derived
+Ventral parts of lateral intertransversarii lumborum muscles,Partes vent. musculorum intertransversariorum lat. lumborum,prednji delovi spoljašnjih međupoprečnih mišića slabina,partes ventrales mm. intertransversariorum lateralium lumborum,derived
+Levator scapulae,Levator scapulae,mišić podizač lopatice,podizač lopatice; m. levator scapulae,confirmed
+Rhomboid major muscle,Musculus rhomboideus major,veliki rombasti mišić,m. rhomboideus major,confirmed
+Rhomboid minor muscle,Musculus rhomboideus minor,mali rombasti mišić,m. rhomboideus minor,confirmed
+Latissimus dorsi muscle,Musculus latissimus dorsi,najširi leđni mišić,široki leđni mišić; m. latissimus dorsi,confirmed
+Serratus posterior inferior muscle,Musculus serratus posterior inferior,donji zadnji zupčasti mišić,m. serratus posterior inferior,derived
+Serratus posterior superior muscle,Musculus serratus posterior superior,gornji zadnji zupčasti mišić,m. serratus posterior superior,derived
+Clavicular head of pectoralis major muscle,Pars clavicularis musculi pectoralis majoris,ključnjački deo velikog grudnog mišića,pars clavicularis m. pectoralis majoris,derived
+Sternocostal head of pectoralis major muscle,Pars sternocostalis musculi pectoralis majoris,grudno-rebarni deo velikog grudnog mišića,pars sternocostalis m. pectoralis majoris,derived
+(Abdominal part of pectoralis major muscle),(Pars abdominalis musculi pectoralis majoris),trbušni deo velikog grudnog mišića,pars abdominalis m. pectoralis majoris,derived
+Levatores longi costarum,Levatores longi costarum,dugi podizači rebara,mm. levatores costarum longi,derived
+Levatores breves costarum,Levatores breves costarum,kratki podizači rebara,mm. levatores costarum breves,derived
+Pectoralis minor muscle,Musculus pectoralis minor,mali grudni mišić,m. pectoralis minor,confirmed
+External intercostal muscles,Musculi intercostales externi,spoljašnji međurebarni mišići,mm. intercostales externi,derived
+Internal intercostal muscles,Musculi intercostales interni,unutrašnji međurebarni mišići,interkostalni mišići; mm. intercostales interni,confirmed
+Serratus anterior muscle,Musculus serratus anterior,prednji zupčasti mišić,m. serratus anterior,confirmed
+Innermost intercostal muscles,Musculi intercostales intimi,najdublji međurebarni mišići,mm. intercostales intimi,derived
+Subclavius muscle,Musculus subclavius,podključni mišić,m. subclavius,confirmed
+Transversus thoracis muscle,Musculus transversus thoracis,poprečni grudni mišić,m. transversus thoracis,derived
+Pectoral fascia,Fascia pectoralis,fascija velikog grudnog mišića,grudna fascija; fascia pectoralis,derived
+Diaphragm,Diaphragma,dijafragma,prečaga; ošit; diaphragma,confirmed
+Rectus abdominis muscle,Musculus rectus abdominis,pravi trbušni mišić,m. rectus abdominis,confirmed
+Inguinal ligament,Ligamentum inguinale,preponska veza,ingvinalni ligament; lig. inguinale,confirmed
+External abdominal oblique muscle,Musculus obliquus externus abdominis,spoljašnji kosi trbušni mišić,m. obliquus externus abdominis,confirmed
+Internal abdominal oblique muscle,Musculus obliquus internus abdominis,unutrašnji kosi trbušni mišić,manji kosi trbušni mišić; m. obliquus internus abdominis,confirmed
+Transversus abdominis muscle,Musculus transversus abdominis,poprečni trbušni mišić,m. transversus abdominis,confirmed
+Linea alba,Linea alba,bela linija,linea alba,unconfirmed
+Pyramidalis muscle,Musculus pyramidalis,piramidalni mišić,m. pyramidalis,confirmed
+Quadratus lumborum muscle,Musculus quadratus lumborum,četvrtasti slabinski mišić,m. quadratus lumborum,derived
+Investing abdominal fascia,Fascia investiens abdominis,površinska fascija trbuha,fascia investiens abdominis,derived
+Coccygeus muscle,Musculus coccygeus,kokcigealni mišić,trtični mišić; m. coccygeus,confirmed
+Iliococcygeus muscle,Musculus iliococcygeus,iliokokcigealni mišić,m. iliococcygeus,confirmed
+Pubo-analis muscle,Musculus puboanalis,pubo-analni mišić,m. puboanalis,derived
+Pubococcygeus muscle,Musculus pubococcygeus,pubokokcigealni mišić,m. pubococcygeus,confirmed
+Piriformis fascia,Fascia musculi piriformis,fascija kruškolikog mišića,fascia m. piriformis,derived
+Acromial part of deltoid muscle,Pars acromialis musculi deltoidei,akromijalni deo deltastog mišića,srednji deo deltastog mišića; pars acromialis m. deltoidei,derived
+Clavicular part of deltoid muscle,Pars clavicularis musculi deltoidei,ključnjački deo deltastog mišića,prednji deo deltastog mišića; pars clavicularis m. deltoidei,derived
+Scapular spinal part of deltoid muscle,Pars spinalis scapularis musculi deltoidei,grebeni deo deltastog mišića,zadnji deo deltastog mišića; pars spinalis m. deltoidei,derived
+Subscapularis muscle,Musculus subscapularis,podlopatični mišić,m. subscapularis,confirmed
+Supraspinatus muscle,Musculus supraspinatus,nadgrebeni mišić,nadgrebni mišić; m. supraspinatus,confirmed
+Teres minor muscle,Musculus teres minor,mali obli mišić,mali obli mišić ramena; m. teres minor,confirmed
+Infraspinatus muscle,Musculus infraspinatus,podgrebeni mišić,podgrebni mišić; m. infraspinatus,confirmed
+Teres major muscle,Musculus teres major,veliki obli mišić,veliki obli mišić ramena; m. teres major,confirmed
+Long head of biceps brachii,Caput longum musculi bicipitis brachii,duga glava dvoglavog mišića nadlakta,duga glava dvoglavog mišića nadlaktice; caput longum m. bicipitis brachii,derived
+Short head of biceps brachii,Caput breve musculi bicipitis brachii,kratka glava dvoglavog mišića nadlakta,kratka glava dvoglavog mišića nadlaktice; caput breve m. bicipitis brachii,derived
+Brachialis muscle,Musculus brachialis,nadlaktni mišić,nadlakatni mišić; m. brachialis,confirmed
+Coracobrachialis muscle,Musculus coracobrachialis,kljunasto-ramenični mišić,m. coracobrachialis,confirmed
+Medial head of triceps brachii,Caput mediale musculi tricipitis caput brachii,unutrašnja glava troglavog mišića nadlakta,caput mediale m. tricipitis brachii,derived
+Lateral head of triceps brachii,Caput laterale musculi tricipitis brachii,spoljašnja glava troglavog mišića nadlakta,caput laterale m. tricipitis brachii,derived
+Long head of triceps brachii,Caput longum musculi tricipitis brachii,duga glava troglavog mišića nadlakta,caput longum m. tricipitis brachii,derived
+Superficial head of pronator teres,Caput superficiale pronatoris teretis,površna glava oblog uvrtača podlakta,ramenični snop oblog uvrtača; caput humerale m. pronatoris teretis,derived
+Deep head of pronator teres,Caput profundum pronatoris teretis,duboka glava oblog uvrtača podlakta,lakatni snop oblog uvrtača; caput ulnare m. pronatoris teretis,derived
+Humeral head of flexor carpi ulnaris,Caput humerale flexoris ulnaris carpi,ramenična glava unutrašnjeg pregibača šake,ramenični snop unutrašnjeg pregibača šake; caput humerale m. flexoris carpi ulnaris,derived
+Ulnar head of flexor carpi ulnaris,Caput ulnare flexoris ulnaris carpi,lakatna glava unutrašnjeg pregibača šake,lakatni snop unutrašnjeg pregibača šake; caput ulnare m. flexoris carpi ulnaris,derived
+Humero-ulnar head of flexor digitorum superficialis,Caput humeroulnare flexoris superficialis digitorum,ramenično-lakatna glava površnog pregibača prstiju,ramenični i lakatni snop površnog pregibača prstiju; caput humero-ulnare m. flexoris digitorum superficialis,derived
+Flexor carpi radialis,Flexor radialis carpi,spoljašnji pregibač šake,spoljni pregibač šake; m. flexor carpi radialis,confirmed
+Palmaris longus muscle,Musculus palmaris longus,dugi dlanski mišić,m. palmaris longus,confirmed
+Radial head of flexor digitorum superficialis,Caput radiale flexoris superficialis digitorum,žbična glava površnog pregibača prstiju,žbični snop površnog pregibača prstiju; caput radiale m. flexoris digitorum superficialis,derived
+Flexor digitorum profundus,Flexor profundus digitorum,duboki pregibač prstiju,m. flexor digitorum profundus,confirmed
+Flexor pollicis longus,Flexor longus pollicis,dugi pregibač palca,m. flexor pollicis longus,confirmed
+Pronator quadratus,Pronator quadratus,četvrtasti uvrtač podlakta,četvrtasti uvrtač; m. pronator quadratus,confirmed
+Extensor digitorum,Extensor digitorum,zajednički opružač prstiju,m. extensor digitorum,confirmed
+Ulnar head of extensor carpi ulnaris,Caput ulnare extensoris ulnaris carpi,lakatna glava unutrašnjeg opružača šake,caput ulnare m. extensoris carpi ulnaris,derived
+Humeral head of extensor carpi ulnaris,Caput humerale extensoris ulnaris carpi,ramenična glava unutrašnjeg opružača šake,caput humerale m. extensoris carpi ulnaris,derived
+Brachioradialis muscle,Musculus brachioradialis,ramenično-žbični mišić,brahioradijalis; m. brachioradialis,confirmed
+Extensor carpi radialis longus,Extensor radialis longus carpi,dugi spoljašnji opružač šake,m. extensor carpi radialis longus,confirmed
+Extensor carpi radialis brevis,Extensor radialis brevis carpi,kratki spoljašnji opružač šake,m. extensor carpi radialis brevis,confirmed
+Anconeus muscle,Musculus anconeus,lakatni mišić,m. anconeus,confirmed
+Extensor digiti minimi,Extensor digiti minimi,poseban opružač malog prsta,posebni opružač malog prsta; m. extensor digiti minimi,confirmed
+Supinator,Supinator,izvrtač podlakta,supinator; m. supinator,confirmed
+Abductor pollicis longus,Abductor longus pollicis,dugi odvodilac palca,m. abductor pollicis longus,confirmed
+Extensor indicis,Extensor indicis,poseban opružač kažiprsta,posebni opružač kažiprsta; m. extensor indicis,confirmed
+Extensor pollicis brevis,Extensor brevis pollicis,kratki opružač palca,m. extensor pollicis brevis,confirmed
+Extensor pollicis longus,Extensor longus pollicis,dugi opružač palca,m. extensor pollicis longus,confirmed
+Superficial head of flexor pollicis brevis,Caput superficiale flexoris brevis pollicis,površna glava kratkog pregibača palca,površni snop kratkog pregibača palca; caput superficiale m. flexoris pollicis brevis,derived
+Deep head of flexor pollicis brevis,Caput profundum flexoris brevis pollicis,duboka glava kratkog pregibača palca,duboki snop kratkog pregibača palca; caput profundum m. flexoris pollicis brevis,derived
+Oblique head of adductor pollicis,Caput obliquum adductoris pollicis,kosa glava privodioca palca,kosi snop privodioca palca; caput obliquum m. adductoris pollicis,derived
+Transverse head of adductor pollicis,Caput transversum adductoris pollicis,poprečna glava privodioca palca,poprečni snop privodioca palca; caput transversum m. adductoris pollicis,derived
+Abductor pollicis brevis,Abductor brevis pollicis,kratki odvodilac palca,m. abductor pollicis brevis,confirmed
+Opponens pollicis muscle,Musculus opponens pollicis,suprotilac palca,m. opponens pollicis,confirmed
+Abductor digiti minimi of hand,Abductor digiti minimi manus,odvodilac malog prsta šake,odvodilac malog prsta; m. abductor digiti minimi manus,confirmed
+Flexor digiti minimi of hand,Flexor digiti minimi manus,kratki pregibač malog prsta šake,kratki pregibač malog prsta; m. flexor digiti minimi brevis manus,confirmed
+Opponens digiti minimi muscle of hand,Musculus opponens digiti minimi manus,suprotilac malog prsta šake,suprotilac malog prsta; m. opponens digiti minimi manus,confirmed
+Lumbrical muscles of hand,Musculi lumbricales manus,glistasti mišići šake,glistasti mišići; mm. lumbricales manus,confirmed
+Dorsal interossei muscles of hand,Musculi interossei dorsales manus,zadnji međukoštani mišići šake,dorzalni međukoštani mišići šake; mm. interossei dorsales manus,confirmed
+Palmar interossei muscles,Musculi interossei palmares,prednji međukoštani mišići,dlanski međukoštani mišići; mm. interossei palmares,confirmed
+Medial intermuscular septum of arm,Septum intermusculare mediale brachii,unutrašnja međumišićna pregrada nadlakta,septum intermusculare brachii mediale,confirmed
+Lateral intermuscular septum of arm,Septum intermusculare laterale brachii,spoljašnja međumišićna pregrada nadlakta,septum intermusculare brachii laterale,confirmed
+Deltoid fascia,Fascia deltoidea,fascija deltastog mišića,fascia deltoidea,derived
+Brachial fascia,Fascia brachii,fascija nadlakta,fascia brachii,derived
+Antebrachial fascia,Fascia antebrachii,duboka fascija podlakta,fascija podlakta; fascia antebrachii,confirmed
+Extensor retinaculum of wrist,Retinaculum extensorium carpi,vezica mišića opružača,ekstenzorski retinakulum; retinaculum musculorum extensorum,confirmed
+Flexor retinaculum of wrist,Retinaculum flexorium carpi,vezica mišića pregibača,retinakulum fleksora; retinaculum musculorum flexorum,confirmed
+Dorsal fascia of hand,Fascia dorsalis manus,fascija nadlanice,površinska fascija nadlanice; fascia dorsalis manus,derived
+Superficial transverse metacarpal ligament,Ligamentum metacarpeum transversum superficiale,površinska poprečna veza doručja,lig. metacarpale transversum superficiale,derived
+Palmar aponeurosis,Aponeurosis palmaris,dlanska aponeuroza,palmarna aponeuroza; aponeurosis palmaris,confirmed
+Iliacus muscle,Musculus iliacus,bedrenski mišić,bočni mišić; m. iliacus,confirmed
+Psoas major,Psoas major,veliki slabinski mišić,m. psoas major,confirmed
+Gluteus medius muscle,Musculus gluteus medius,srednji sedalni mišić,m. gluteus medius,confirmed
+Gluteus maximus muscle,Musculus gluteus maximus,veliki sedalni mišić,m. gluteus maximus,confirmed
+Gluteus minimus muscle,Musculus gluteus minimus,mali sedalni mišić,m. gluteus minimus,confirmed
+Tensor fasciae latae,Tensor fasciae latae,mišić zatezač široke fascije,zatezač butne fascije; m. tensor fasciae latae,confirmed
+Piriformis muscle,Musculus piriformis,kruškoliki mišić,m. piriformis,confirmed
+Quadratus femoris muscle,Musculus quadratus femoris,četvrtasti butni mišić,četvrtasti bedreni mišić; m. quadratus femoris,confirmed
+Inferior gemellus muscle,Musculus gemellus inferior,donji blizanački mišić,m. gemellus inferior,confirmed
+Obturator internus,Obturator internus,unutrašnji zaporni mišić,m. obturator internus,confirmed
+Superior gemellus muscle,Musculus gemellus superior,gornji blizanački mišić,m. gemellus superior,confirmed
+Lateral patellar retinaculum,Retinaculum laterale patellae,spoljašnji retinakulum čašice,retinaculum patellae laterale,derived
+Medial patellar retinaculum,Retinaculum mediale patellae,unutrašnji retinakulum čašice,retinaculum patellae mediale,derived
+Rectus femoris muscle,Musculus rectus femoris,pravi mišić buta,m. rectus femoris,confirmed
+Vastus lateralis muscle,Musculus vastus lateralis,spoljašnji stegneni mišić,m. vastus lateralis,confirmed
+Vastus medialis muscle,Musculus vastus medialis,unutrašnji stegneni mišić,m. vastus medialis,confirmed
+Vastus intermedius muscle,Musculus vastus intermedius,srednji stegneni mišić,m. vastus intermedius,confirmed
+Sartorius muscle,Musculus sartorius,terzijski mišić,krojački mišić; m. sartorius,confirmed
+Adductor magnus,Adductor magnus,veliki privodilac buta,veliki mišić privodilac; m. adductor magnus,confirmed
+Adductor longus,Adductor longus,dugi privodilac buta,dugi mišić privodilac; m. adductor longus,confirmed
+Pectineus muscle,Musculus pectineus,češljasti mišić,m. pectineus,confirmed
+Adductor brevis,Adductor brevis,kratki privodilac buta,kratki mišić privodilac; m. adductor brevis,confirmed
+(Adductor minimus),(Adductor minimus),najmanji privodilac buta,m. adductor minimus,derived
+Gracilis muscle,Musculus gracilis,unutrašnji pravi mišić buta,vitki mišić; m. gracilis,confirmed
+Obturator externus,Obturator externus,spoljašnji zaporni mišić,m. obturator externus,confirmed
+Long head of biceps femoris,Caput longum musculi bicipitis femoris,duga glava dvoglavog mišića buta,duga glava dvoglavog mišića natkolenice; caput longum m. bicipitis femoris,derived
+Short head of biceps femoris,Caput breve musculi bicipitis femoris,kratka glava dvoglavog mišića buta,kratka glava dvoglavog mišića natkolenice; caput breve m. bicipitis femoris,derived
+Semimembranosus muscle,Musculus semimembranosus,poluopnasti mišić,poluopnasti mišić buta; m. semimembranosus,confirmed
+Semitendinosus muscle,Musculus semitendinosus,polužilasti mišić,polutetivni mišić; m. semitendinosus,confirmed
+Extensor digitorum longus,Extensor longus digitorum,dugi opružač prstiju,m. extensor digitorum longus,confirmed
+Tendon of extensor digitorum longus,Tendon extensoris digitorum longi,tetiva dugog opružača prstiju,tendo m. extensoris digitorum longi,derived
+Tibialis anterior muscle,Musculus tibialis anterior,prednji golenjačni mišić,prednji golenjačin mišić; m. tibialis anterior,confirmed
+Fibularis tertius muscle,Musculus fibularis tertius,treći lišnjačni mišić,treći lišnjačin mišić; treći peronealni mišić; m. peroneus tertius,derived
+Extensor hallucis longus,Extensor longus hallucis,dugi opružač palca stopala,dugi opružač palca; m. extensor hallucis longus,confirmed
+Fibularis longus muscle,Musculus fibularis longus,dugi lišnjačni mišić,m. peroneus longus; m. fibularis longus,confirmed
+Fibularis brevis muscle,Musculus fibularis brevis,kratki lišnjačni mišić,m. peroneus brevis; m. fibularis brevis,confirmed
+Lateral head of gastrocnemius,Caput laterale musculi gastrocnemii,spoljašnja glava trbušastog mišića lista,spoljašnja glava dvoglavog mišića lista; caput laterale m. gastrocnemii,derived
+Medial head of gastrocnemius,Caput mediale musculi gastrocnemii,unutrašnja glava trbušastog mišića lista,unutrašnja glava dvoglavog mišića lista; caput mediale m. gastrocnemii,derived
+Calcaneal tendon,Tendo calcaneus,Ahilova tetiva,petna tetiva; tendo calcaneus,confirmed
+Soleus muscle,Musculus soleus,lisni mišić,široki mišić lista; m. soleus,confirmed
+Plantaris muscle,Musculus plantaris,tabanski mišić,m. plantaris,confirmed
+Flexor digitorum longus,Musculus flexor digitorum longus,dugi pregibač prstiju,dugi pregibač prstiju stopala; m. flexor digitorum longus,confirmed
+Popliteus muscle,Musculus popliteus,zatkoleni mišić,m. popliteus,confirmed
+Tibialis posterior muscle,Musculus tibialis posterior,zadnji golenjačni mišić,zadnji golenjačin mišić; m. tibialis posterior,confirmed
+Flexor hallucis longus,Flexor longus hallucis,dugi pregibač palca stopala,dugi pregibač palca; m. flexor hallucis longus,confirmed
+Medial head of flexor hallucis brevis,Caput mediale flexoris brevis hallucis,unutrašnja glava kratkog pregibača palca stopala,caput mediale m. flexoris hallucis brevis,derived
+Lateral head of flexor hallucis brevis,Caput laterale flexoris brevis hallucis,spoljašnja glava kratkog pregibača palca stopala,caput laterale m. flexoris hallucis brevis,derived
+Oblique head of adductor hallucis,Caput obliquum adductoris hallucis,kosa glava privodioca palca stopala,kosa glava m. adductor hallucis; caput obliquum,derived
+Transverse head of adductor hallucis,Caput transversum adductoris hallucis,poprečna glava privodioca palca stopala,poprečna glava m. adductor hallucis; caput transversum,derived
+Abductor digiti minimi of foot,Abductor digiti minimi pedis,odvodilac malog prsta stopala,m. abductor digiti minimi pedis,derived
+Abductor hallucis,Abductor hallucis,odvodilac palca stopala,m. abductor hallucis,confirmed
+Extensor digitorum brevis,Extensor brevis digitorum,kratki opružač prstiju,m. extensor digitorum brevis,confirmed
+Extensor hallucis brevis,Extensor brevis hallucis,kratki opružač palca stopala,m. extensor hallucis brevis,confirmed
+Dorsal interossei muscles of foot,Musculi interossei dorsales pedis,zadnji međukoštani mišići stopala,dorzalni međukoštani mišići stopala; mm. interossei dorsales pedis,derived
+Flexor digitorum brevis,Flexor brevis digitorum,kratki pregibač prstiju,m. flexor digitorum brevis,confirmed
+Flexor digiti minimi of foot,Flexor digiti minimi pedis pedis,kratki pregibač malog prsta stopala,m. flexor digiti minimi brevis pedis,confirmed
+Lumbrical muscles of foot,Musculi lumbricales pedis,glistoliki mišići stopala,glistasti mišići stopala; mm. lumbricales pedis,confirmed
+(Opponens digiti minimi muscle of foot),(Musculus opponens digiti minimi pedis),suprotilac malog prsta stopala,m. opponens digiti minimi pedis,derived
+Plantar interossei muscles,Musculi interossei plantares,tabanski međukoštani mišići,mm. interossei plantares,confirmed
+Quadratus plantae muscle,Musculus quadratus plantae,četvrtasti tabanski mišić,m. quadratus plantae,confirmed
+Iliotibial tract,Tractus iliotibialis,bedreno-golenjačni snop,iliotibijalni trakt; tractus iliotibialis,confirmed
+Fascia lata,Fascia lata,široka fascija,butna fascija; fascia lata,confirmed
+Medial femoral intermuscular septum,Septum intermusculare mediale femoris,unutrašnja međumišićna pregrada buta,septum intermusculare femoris mediale,derived
+Lateral femoral intermuscular septum,Septum intermusculare laterale femoris,spoljašnja međumišićna pregrada buta,septum intermusculare femoris laterale,derived
+Popliteal fascia,Fascia poplitea,zatkolena fascija,fascia poplitea,confirmed
+Crural fascia,Fascia cruris,fascija potkolenice,duboka fascija noge; fascia cruris,derived
+Anterior intermuscular septum of leg,Septum intermusculare anterius cruris,prednja međumišićna pregrada potkolenice,septum intermusculare cruris anterius,derived
+Posterior intermuscular septum of leg,Septum intermusculare posterius cruris,zadnja međumišićna pregrada potkolenice,septum intermusculare cruris posterius,derived
+Transverse intermuscular septum of leg,Septum intermusculare transversum cruris,poprečna međumišićna pregrada potkolenice,septum intermusculare cruris transversum,derived
+Superior extensor retinaculum of ankle,Retinaculum extensorium superius tali,gornja vezica mišića opružača skočnog zgloba,retinaculum musculorum extensorum superius,derived
+Inferior extensor retinaculum of ankle,Retinaculum extensorium inferius tali,donja vezica mišića opružača skočnog zgloba,retinaculum musculorum extensorum inferius,derived
+Superior fibular retinaculum,Retinaculum fibulare superius,gornja vezica lišnjačnih mišića,retinaculum musculorum fibularium superius,derived
+Inferior fibular retinaculum,Retinaculum fibulare inferius,donja vezica lišnjačnih mišića,retinaculum musculorum fibularium inferius,derived
+Superficial transverse metatarsal ligament,Ligamentum metatarseum transversum superficiale,površinska poprečna veza donožja,lig. metatarsale transversum superficiale,derived
+Plantar aponeurosis,Aponeurosis plantaris,plantarna aponeuroza,tabanska aponeuroza; aponeurosis plantaris,confirmed
+Flexor retinaculum of ankle,Retinaculum flexorium tali,vezica mišića pregibača skočnog zgloba,retinaculum musculorum flexorum pedis,derived
+Iliopectineal arch,Arcus iliopectineus,bedreno-češljasti luk,arcus iliopectineus,derived
+External anal sphincter,Sphincter externus ani,spoljašnji analni sfinkter,sphincter ani externus,confirmed
+Clavipectoral fascia,Fascia clavipectoralis,ključno-grudna fascija,fascia clavipectoralis,derived
+Iliopsoas fascia,Fascia iliopsoae,fascija bedrenoslabinskog mišića,ilijačna fascija; fascia iliopsoatica,derived
+Transversalis fascia,Fascia transversalis,poprečna fascija,transverzalna fascija; fascia transversalis,confirmed
+Diaphragmatic fascia,Fascia diaphragmatica,fascija dijafragme,dijafragmalna fascija; fascia diaphragmatica,derived
+Tendinous arch of levator ani,Arcus tendineus levatoris ani,tetivni luk mišića podizača čmara,arcus tendineus m. levatoris ani,confirmed
+Subtendinous bursa of trapezius muscle,Bursa subtendinea musculi trapezii,podtetivna burza trapezastog mišića,bursa subtendinea m. trapezii,derived
+Subcutaneous acromial bursa,,potkožna akromijalna burza,bursa subcutanea acromialis,derived
+Subacromial bursa,Bursa subacromialis,subakromijalna burza,podnatplećna burza; bursa subacromialis,derived
+Subdeltoid bursa,Bursa subdeltoidea,subdeltoidna burza,burza ispod deltastog mišića; bursa subdeltoidea,derived
+Coracobrachial bursa,,burza kljunasto-rameničnog mišića,bursa m. coracobrachialis,derived
+Subtendinous bursa of infraspinatus muscle,Bursa subtendinea musculi infraspinati,podtetivna burza podgrebenog mišića,bursa subtendinea m. infraspinati,derived
+Subtendinous bursa of teres major muscle,Bursa subtendinea musculi teretis majoris,podtetivna burza velikog oblog mišića,bursa subtendinea m. teretis majoris,derived
+Subtendinous bursa of triceps brachii muscle,Bursa subtendinea musculi tricipitis,podtetivna burza troglavog mišića nadlakta,bursa subtendinea m. tricipitis brachii,derived
+Bicipitoradial bursa,Bursa bicipitoradialis,dvoglavo-žbična burza,bursa bicipitoradialis,derived
+Subcutaneous trochanteric bursa,Bursa subcutanea trochanterica,potkožna trohanterična burza,bursa subcutanea trochanterica,derived
+Trochanteric bursa of gluteus medius muscle,,trohanterična burza srednjeg sedalnog mišića,bursa trochanterica m. glutei medii,derived
+Trochanteric bursa of gluteus maximus muscle,Bursa trochanterica musculi glutei maximi,trohanterična burza velikog sedalnog mišića,bursa trochanterica m. glutei maximi,derived
+Trochanteric bursa of gluteus minimus muscle,Bursa trochanterica musculi glutei minimi,trohanterična burza malog sedalnog mišića,bursa trochanterica m. glutei minimi,derived
+Bursa of piriformis muscle,Bursa musculi piriformis,burza kruškolikog mišića,bursa m. piriformis,derived
+Sciatic bursa of obturator internus,Bursa ischiadica obturatoris interni,sedalna burza unutrašnjeg zapornog mišića,bursa ischiadica m. obturatorii interni,derived
+Subtendinous bursa of obturator internus,Bursa subtendinea obturatoris interni,podtetivna burza unutrašnjeg zapornog mišića,bursa subtendinea m. obturatorii interni,derived
+Sciatic bursa of gluteus maximus muscle,Bursa ischiadica musculi glutei maximi,sedalna burza velikog sedalnog mišića,bursa ischiadica m. glutei maximi,derived
+Intermuscular gluteal bursae,Bursae intermusculares gluteae,međumišićne sedalne burze,bursae intermusculares musculorum gluteorum,derived
+(Iliopectineal bursa),(Bursa iliopectinea),bedreno-češljasta burza,bursa iliopectinea,derived
+Subtendinous bursa of iliacus muscle,Bursa subtendinea iliaca,podtetivna burza bedrenskog mišića,bursa subtendinea iliaca,derived
+Superior bursa of biceps femoris muscle,Bursa superior musculi bicipitis femoris,gornja burza dvoglavog mišića buta,bursa m. bicipitis femoris superior,derived
+Subtendinous prepatellar bursa,(Bursa subtendinea prepatellaris),podtetivna prepatelarna burza,bursa subtendinea prepatellaris,derived
+Subcutaneous prepatellar bursa,Bursa subcutanea prepatellaris,potkožna prepatelarna burza,bursa subcutanea prepatellaris,derived
+Deep infrapatellar bursa,Bursa infrapatellaris profunda,duboka infrapatelarna burza,bursa infrapatellaris profunda,derived
+Subfacial prepatellar bursa,,podfascijalna prepatelarna burza,bursa subfascialis prepatellaris,derived
+Subcutaneous infrapatellar bursa,Bursa subcutanea infrapatellaris,potkožna infrapatelarna burza,bursa subcutanea infrapatellaris,derived
+Suprapatellar bursa,Bursa suprapatellaris,suprapatelarna burza,bursa suprapatellaris,derived
+Subcutaneous bursa of tuberosity of tibia,Bursa subcutanea tuberositatis tibiae,potkožna burza tuberoziteta golenjače,bursa subcutanea tuberositatis tibiae,derived
+Inferior subtendinous bursa of biceps femoris muscle,Bursa subtendinea inferior musculi bicipitis femoris,donja podtetivna burza dvoglavog mišića buta,bursa subtendinea m. bicipitis femoris inferior,derived
+Subtendinous bursa of sartorius muscle,Bursa subtendinea musculi sartorii,podtetivna burza terzijskog mišića,bursa subtendinea m. sartorii,derived
+Anserine bursa,Bursa anserina,burza guščje stope,anserinska burza; bursa anserina,unconfirmed
+Medial subtendinous bursa of gastrocnemius muscle,Bursa subtendinea medialis musculi gastrocnemii,unutrašnja podtetivna burza trbušastog mišića lista,bursa subtendinea m. gastrocnemii medialis,derived
+Lateral subtendinous bursa of gastrocnemius muscle,Bursa subtendinea lateralis musculi gastrocnemii,spoljašnja podtetivna burza trbušastog mišića lista,bursa subtendinea m. gastrocnemii lateralis,derived
+Semimembranosus bursa,Bursa musculi semimembranosi,burza poluopnastog mišića,bursa m. semimembranosi,derived
+Subcutaneous bursa of lateral malleolus,Bursa subcutanea malleoli lateralis,potkožna burza spoljašnjeg gležnja,bursa subcutanea malleoli lateralis,derived
+Subcutaneous bursa of medial malleolus,Bursa subcutanea malleoli,potkožna burza unutrašnjeg gležnja,bursa subcutanea malleoli medialis,derived
+Subtendinous bursa of tibialis anterior,Bursa subtendinea musculi tibialis anterioris,podtetivna burza prednjeg golenjačnog mišića,bursa subtendinea m. tibialis anterioris,derived
+Subcutaneous calcaneal bursa,Bursa subcutanea calcanea,potkožna petna burza,bursa subcutanea calcanea,derived
+Subtendinous calcaneal bursa,Bursa subtendinea calcanea,podtetivna petna burza,burza Ahilove tetive; bursa tendinis calcanei,derived
+Intertubercular tendon sheath,Vagina tendinis intertubercularis,međukvržični omotač tetive,vagina tendinis intertubercularis,derived
+Tendon sheath of flexor pollicis longus,Vagina tendinis flexoris longi pollicis,omotač tetive dugog pregibača palca,vagina tendinis m. flexoris pollicis longi,derived
+Tendon sheath of flexor carpi radialis,Vagina tendinis flexoris radialis carpi,omotač tetive spoljašnjeg pregibača šake,vagina tendinis m. flexoris carpi radialis,derived
+Common flexor tendon sheath,Vagina communis tendinum flexorum,zajednički omotač tetiva pregibača,vagina communis tendinum musculorum flexorum,derived
+Tendon sheath of extensor carpi ulnaris,Vagina tendinis extensoris ulnaris carpi,omotač tetive unutrašnjeg opružača šake,vagina tendinis m. extensoris carpi ulnaris,derived
+Synovial sheaths of digits of hand,Vaginae synoviales digitorum,sinovijalni omotači tetiva prstiju šake,vaginae synoviales digitorum manus,derived
+Cruciform part of fibrous sheath of digit of hand,,krstasti deo fibroznog omotača prsta šake,pars cruciformis vaginae fibrosae digitorum manus,unconfirmed
+Tendon sheath of extensor digiti minimi manus,,omotač tetive posebnog opružača malog prsta,vagina tendinis m. extensoris digiti minimi,derived
+Tendon sheath of extensor pollicis longus,Vagina tendinis musculi extensoris pollicis longi,omotač tetive dugog opružača palca,vagina tendinis m. extensoris pollicis longi,derived
+Tendon sheath - abd. pollicis longus - ext. pollicis brevis,Vagina tendinum abd. longi et extensoris brevis pollicis,omotač tetiva dugog odvodioca i kratkog opružača palca,vagina tendinum m. abductoris longi et m. extensoris brevis pollicis,derived
+Tendon sheath of extensors carpi radialis,,omotač tetiva spoljašnjih opružača šake,vagina tendinum mm. extensorum carpi radialium,derived
+Tendon sheath of extensor digitorum and extensor indicis,Vagina tendinum musc. ext. digitorum - extensoris indicis,omotač tetiva zajedničkog opružača prstiju i posebnog opružača kažiprsta,vagina tendinum mm. extensoris digitorum et extensoris indicis,derived
+Tendon sheath of tibialis anterior,,omotač tetive prednjeg golenjačnog mišića,vagina tendinis m. tibialis anterioris,derived
+Tendon sheath of extensor hallucis longus,Vagina tendinis extensoris longi hallucis,omotač tetive dugog opružača palca stopala,vagina tendinis m. extensoris hallucis longi,derived
+Tendon sheath of extensor digitorum longus,Vagina tendinum extensoris longi digitorum,omotač tetiva dugog opružača prstiju,vagina tendinum m. extensoris digitorum longi,derived
+Tendon sheath of flexor digitorum longus,Vagina tendinis flexoris digitorum longus,omotač tetive dugog pregibača prstiju,vagina tendinum m. flexoris digitorum longi,derived
+Tendon sheath of tibialis posterior muscle,Vagina tendinis musculi tibialis posterioris,omotač tetive zadnjeg golenjačnog mišića,vagina tendinis m. tibialis posterioris,derived
+Tendon sheath of flexor hallucis longus,Vagina tendinis flexoris longi hallucis,omotač tetive dugog pregibača palca stopala,vagina tendinis m. flexoris hallucis longi,derived
+Common tendon sheath of fibularis muscles,Vagina communis tendinum musculorum fibularium,zajednički omotač tetiva lišnjačnih mišića,vagina communis tendinum mm. fibularium,derived
+Plantar tendon sheath of fibularis longus muscle,Vagina plantaris tendinis musculi fibularis longi,tabanski omotač tetive dugog lišnjačnog mišića,vagina plantaris tendinis m. fibularis longi,derived
+Inferior leaflet of right atrioventricular valve,Cuspis inferior valvae atrioventricularis dextrae,donji listić trikuspidnog zalistka,donji listić desnog pretkomorskokomorskog zalistka,derived
+Septal leaflet of right atrioventricular valve,Cuspis septalis valvae atrioventricularis dextrae,septalni listić trikuspidnog zalistka,septalni listić desnog pretkomorskokomorskog zalistka,derived
+Posterior leaflet of left atrioventricular valve,Cuspis posterior valvae atrioventricularis sinistrae,zadnji listić mitralnog zalistka,zadnji listić levog pretkomorskokomorskog zalistka,derived
+Left coronary leaflet,Valvula coronaria sinistra aortae,levi polumesečasti listić aortnog zalistka,levi koronarni listić aortnog zalistka,derived
+Non-coronary leaflet,Valvula noncoronaria valvae aortae,zadnji polumesečasti listić aortnog zalistka,nekoronarni listić aortnog zalistka,derived
+Right coronary leaflet,Valvula coronaria dextra aortae,desni polumesečasti listić aortnog zalistka,desni koronarni listić aortnog zalistka,derived
+Anterior semilunar leaflet of pulmonary valve,Valvula semilunaris anterior valvae trunci pulmonalis,prednji polumesečasti listić zalistka plućnog stabla,prednji polumesečasti listić plućnog zalistka,derived
+Left semilunar leaflet of pulmonary valve,Valvula semilunaris sinistra valvae trunci pulmonalis,levi polumesečasti listić zalistka plućnog stabla,levi polumesečasti listić plućnog zalistka,derived
+Right semilunar leaflet of pulmonary valve,Valvula semilunaris dextra valvae trunci pulmonalis,desni polumesečasti listić zalistka plućnog stabla,desni polumesečasti listić plućnog zalistka,derived
+Right atrium,Atrium dextrum,desna pretkomora,desni atrijum,confirmed
+Inferior papillary muscle of right ventricle,Musculus papillaris inferior ventriculi dextri,donji papilarni mišić desne komore,zadnji papilarni mišić desne komore,derived
+Anterior papillary muscle of right ventricle,Musculus papillaris anterior ventriculi dextri,prednji papilarni mišić desne komore,,derived
+Septal papillary muscle of right ventricle,Musculus papillaris septalis ventriculi dextri,septalni papilarni mišić desne komore,unutrašnji papilarni mišić desne komore,confirmed
+Right ventricle,Ventriculus dexter,desna komora,desni ventrikul,confirmed
+Left atrium,Atrium sinistrum,leva pretkomora,levi atrijum,confirmed
+Inferior papillary muscle of left ventricle,Musculus papillaris inferior ventriculi sinistri,donji papilarni mišić leve komore,zadnji papilarni mišić leve komore,derived
+Left ventricle,Ventriculus sinister,leva komora,levi ventrikul,confirmed
+Bifurcation of pulmonary trunk,Bifurcatio trunci pulmonalis,račva plućnog stabla,bifurkacija plućnog arterijskog stabla,confirmed
+Pulmonary trunk,Truncus pulmonalis,plućno arterijsko stablo,plućno stablo,confirmed
+Superior lobar artery of right lung,Arteria lobaris superior pulmonis dextri,gornja režanjska arterija desnog pluća,arterija gornjeg režnja desnog pluća,derived
+Apical segmental artery of right lung,Arteria segmentalis apicalis pulmonis dextri,apikalna segmentna arterija desnog pluća,,derived
+Anterior segmental artery of right lung,Arteria segmentalis anterior pulmonis dextri,prednja segmentna arterija desnog pluća,anteriorna segmentna arterija desnog pluća,derived
+Posterior segmental artery of right lung,Arteria segmentalis posterior pulmonis dextri,zadnja segmentna arterija desnog pluća,posteriorna segmentna arterija desnog pluća,derived
+Middle lobar artery of right lung,Arteria lobaris media pulmonis dextri,srednja režanjska arterija desnog pluća,arterija srednjeg režnja,derived
+Posterior basal segmental artery of right lung,Arteria segmentalis basalis posterior pulmonis dextri,zadnja bazalna segmentna arterija desnog pluća,posterobazalna segmentna arterija desnog pluća,derived
+Inferior lobar artery of right lung,Arteria lobaris inferior pulmonis dextri,donja režanjska arterija desnog pluća,arterija donjeg režnja desnog pluća,derived
+Lateral basal segmental artery of right lung,Arteria segmentalis basalis lateralis pulmonis dextri,bočna bazalna segmentna arterija desnog pluća,laterobazalna segmentna arterija desnog pluća,derived
+Anterior basal segmental artery of right lung,Arteria segmentalis basalis anterior pulmonis dextri,prednja bazalna segmentna arterija desnog pluća,anterobazalna segmentna arterija desnog pluća,derived
+Medial basal segmental artery of right lung,Arteria segmentalis basalis medialis pulmonis dextri,medijalna bazalna segmentna arterija desnog pluća,mediobazalna segmentna arterija desnog pluća,derived
+Medial segmental artery of right lung,Arteria segmentalis medialis pulmonis dextri,medijalna segmentna arterija desnog pluća,medijalna segmentna arterija srednjeg režnja,derived
+Lateral segmental artery of right lung,Arteria segmentalis lateralis pulmonis dextri,bočna segmentna arterija desnog pluća,lateralna segmentna arterija srednjeg režnja,derived
+Superior segmental artery of right lung,Arteria segmentalis superior pulmonis dextri,gornja segmentna arterija desnog pluća,arterija apikalnog segmenta donjeg režnja desnog pluća,derived
+Superior lingular artery of left lung,Arteria lingularis superior pulmonis sinistri,gornja lingularna arterija levog pluća,gornja arterija za lingulu,unconfirmed
+Inferior lingular artery of left lung,Arteria lingularis inferior pulmonis sinistri,donja lingularna arterija levog pluća,donja arterija za lingulu,unconfirmed
+Apical segmental artery of left lung,Arteria segmentalis apicalis pulmonis sinistri,apikalna segmentna arterija levog pluća,,derived
+Posterior segmental artery of left lung,Arteria segmentalis posterior pulmonis sinistri,zadnja segmentna arterija levog pluća,posteriorna segmentna arterija levog pluća,derived
+Anterior segmental artery of left lung,Arteria segmentalis anterior pulmonis sinistri,prednja segmentna arterija levog pluća,anteriorna segmentna arterija levog pluća,derived
+Superior segmental artery of left lung,Arteria segmentalis superior pulmonis sinistri,gornja segmentna arterija levog pluća,arterija apikalnog segmenta donjeg režnja levog pluća,derived
+Lateral basal segmental artery of left lung,Arteria segmentalis basalis lateralis pulmonis sinistri,bočna bazalna segmentna arterija levog pluća,laterobazalna segmentna arterija levog pluća,derived
+Posterior basal segmental artery of left lung,Arteria segmentalis basalis posterior pulmonis sinistri,zadnja bazalna segmentna arterija levog pluća,posterobazalna segmentna arterija levog pluća,derived
+Medial basal segmental artery of left lung,Arteria segmentalis basalis medialis pulmonis sinistri,medijalna bazalna segmentna arterija levog pluća,mediobazalna segmentna arterija levog pluća,derived
+Anterior basal segmental artery of left lung,Arteria segmentalis basalis anterior pulmonis sinistri,prednja bazalna segmentna arterija levog pluća,anterobazalna segmentna arterija levog pluća,derived
+Left pulmonary artery,Arteria pulmonalis sinistra,leva plućna arterija,,confirmed
+Right superior pulmonary vein,Vena pulmonalis dextra superior,gornja desna plućna vena,desna gornja plućna vena,confirmed
+Medial vein of right lung,Vena medialis pulmonalis dextri,medijalna vena desnog pluća,medijalna vena srednjeg režnja,unconfirmed
+Apical vein of right lung,Vena apicalis pulmonis dextri,apikalna vena desnog pluća,apikalna segmentna vena desnog pluća,derived
+Posterior vein of right lung,Vena posterior pulmonis dextri,zadnja vena desnog pluća,posteriorna vena desnog pluća,unconfirmed
+Anterior vein of right lung,Vena anterior pulmonis dextri,prednja vena desnog pluća,vena prednjeg segmenta desnog pluća,unconfirmed
+Lateral vein of right lung,Vena lateralis pulmonis dextri,bočna vena desnog pluća,lateralna vena srednjeg režnja,unconfirmed
+Inferior basal vein of right lung,Vena basalis inferior pulmonis dextri,donja bazalna vena desnog pluća,,unconfirmed
+Superior vein of right lung,Vena superior pulmonis dextri,gornja vena desnog pluća,vena apikalnog segmenta donjeg režnja desnog pluća,unconfirmed
+Superior basal vein of right lung,Vena basalis superior pulmonis dextri,gornja bazalna vena desnog pluća,,unconfirmed
+Anterior vein of left lung,Vena anterior pulmonis sinistri,prednja vena levog pluća,vena prednjeg segmenta levog pluća,unconfirmed
+Apicoposterior vein of left lung,Vena apicoposterior pulmonis sinistri,apikozadnja vena levog pluća,apikoposteriorna vena levog pluća,unconfirmed
+Inferior lingular vein of left lung,Vena lingularis inferior pulmonis sinistri,donja vena za lingulu,donja lingularna vena levog pluća,confirmed
+Superior lingular vein of left lung,Vena lingularis superior pulmonis sinistri,gornja lingularna vena levog pluća,gornja vena za lingulu,derived
+Superior basal vein of left lung,Vena basalis superior pulmonis sinistri,gornja bazalna vena levog pluća,,unconfirmed
+Superior vein of left lung,Vena superior pulmonis sinistri,gornja vena levog pluća,vena apikalnog segmenta donjeg režnja levog pluća,unconfirmed
+Inferior basal vein of left lung,Vena basalis inferior pulmonis sinistri,donja bazalna vena levog pluća,,unconfirmed
+Right coronary artery,Arteria coronaria dextra,desna koronarna arterija,desna venečna arterija,confirmed
+Circumflex artery of heart,Arteria circumflexa cordis,cirkumfleksna arterija,leva cirkumfleksna arterija; leva polukružna arterija,confirmed
+Anterior interventricular artery,Arteria interventricularis ant. arteriae coronariae sinistrae,prednja nishodna arterija (LAD),prednja silazna grana; prednja međukomorska grana leve koronarne arterije,confirmed
+Left coronary artery,Arteria coronaria sinistra,leva koronarna arterija,leva venečna arterija,confirmed
+Right inferolateral branch of right coronary artery,(Ramus inferolateralis dexter arteriae coronariae dextrae),desna donjebočna grana desne koronarne arterije,desna inferolateralna grana desne koronarne arterije,derived
+Septal branches of anterior interventricular artery,Rami sept. art. Intervent. ant. sept. arteriae coron. sinis.,septalne grane prednje nishodne arterije,septalne grane prednje međukomorske grane,confirmed
+Great cardiac vein,Vena magna cordis,velika srčana vena,,confirmed
+Middle cardiac vein,Vena media cordis interventricularis inferior,srednja srčana vena,,derived
+Inferior vein of left ventricle (//Posterior ''),,donja vena leve komore,zadnja vena leve komore,unconfirmed
+Coronary sinus,Sinus coronarius,koronarni sinus,srčani venski sinus,confirmed
+Inferior vein of left ventricle,Vena inferior ventriculi sinistri,donja vena leve komore,zadnja vena leve komore,unconfirmed
+Brachiocephalic trunk,Truncus brachiocephalicus,brahiocefalično stablo,ručnoglavno stablo,confirmed
+Right common carotid artery,Carotis communis dextra,desna zajednička karotidna arterija,,confirmed
+Right subclavian artery,Arteria subclavia dextra,desna potključna arterija,desna subklavijalna arterija,confirmed
+Aortic arch,Arcus aortae,luk aorte,aortni luk,confirmed
+Left common carotid artery,Carotis communis sinistra,leva zajednička karotidna arterija,,confirmed
+Left subclavian artery,Arteria subclavia sinistra,leva potključna arterija,leva subklavijalna arterija,confirmed
+Posterior intercostal arteries,Arteriae intercostales posteriores,zadnje međurebarne arterije,,confirmed
+Subcostal artery,Arteria subcostalis,subkostalna arterija,potrebarna arterija,unconfirmed
+Superior phrenic arteries,Arteriae phrenicae superiores,gornje frenične arterije,gornje arterije prečage,unconfirmed
+Thoracic aorta,Aorta thoracica,grudna aorta,torakalna aorta,confirmed
+Inferior suprarenal artery,Arteria suprarenalis inferior,donja nadbubrežna arterija,,confirmed
+Inferior phrenic artery,Arteria phrenica inferior,donja frenična arterija,donja arterija prečage,unconfirmed
+Lumbar arteries,Arteriae lumbales,slabinske arterije,lumbalne arterije,unconfirmed
+Splenic artery,Arteria splenica,slezinska arterija,lijenalna arterija,confirmed
+Anterior inferior pancreaticoduodenal artery,Arteria pancreaticoduodenalis inferior anterior,prednja donja pankreatikoduodenalna arterija,prednja donja pankreasnodvanaestopalačna arterija,unconfirmed
+Colic branch of ileocolic artery,Ramus colicus arteriae ileocolicae,količna grana ileokolične arterije,,unconfirmed
+Ileocolic artery,Arteria ileocolica,ileokolična arterija,,unconfirmed
+Ileal branch of ileocolic artery,Ramus ilealis arteriae ileocolicae,ilealna grana ileokolične arterije,,unconfirmed
+Appendicular artery,Arteria appendicularis,arterija crvuljka,apendikularna arterija,unconfirmed
+Superior mesenteric artery,Arteria mesenteries superior,gornja mezenterična arterija,,confirmed
+Marginal artery,Arteria marginalis coli,marginalna arterija debelog creva,ivična arterija debelog creva (Drummond),derived
+Right colic artery,Arteria colica dextra,desna količna arterija,,unconfirmed
+Proper hepatic artery,Arteria hepatica propria,sopstvena jetrena arterija,sopstvena hepatična arterija,derived
+Coeliac trunk,Truncus coeiiacus,celijačno stablo,trbušno stablo,confirmed
+Left gastric artery,Arteria gastrica sinistra,leva želudačna arterija,,confirmed
+Common hepatic artery,Arteria hepatica communis,zajednička jetrena arterija,zajednička hepatična arterija,confirmed
+Gastroduodenal artery,Arteria gastroduodenalis,gastroduodenalna arterija,želudačno-dvanaestopalačna arterija,unconfirmed
+Anterior branch of renal artery,Ramus anterior arteriae renalis,prednja grana bubrežne arterije,,derived
+Posterior branch of renal artery,Ramus posterior arteriae renalis,zadnja grana bubrežne arterije,,derived
+Intrarenal arteries of left kidney,Arteriae intrarenales renis sinistri,intrarenalne arterije levog bubrega,unutarbubrežne arterije levog bubrega,unconfirmed
+Intrarenal arteries of right kidney,Arteriae intrarenales renis dextri,intrarenalne arterije desnog bubrega,unutarbubrežne arterije desnog bubrega,unconfirmed
+Right renal artery,Arteria renum dextra,desna bubrežna arterija,,confirmed
+Left renal artery,Arteria renum sinistra,leva bubrežna arterija,,confirmed
+Right testicular artery,Arteria testicularis dextra,desna testikularna arterija,desna arterija semenika,derived
+Descending branch of left colic artery,Ramus descendens arteriae colicae sinistrae,nishodna grana leve količne arterije,,derived
+Left colic artery,Arteria colica sinistra,leva količna arterija,leva arterija debelog creva,unconfirmed
+Ascending branch of left colic artery,Ramus ascendens arteriae,ushodna grana leve količne arterije,ushodna grana leve arterije debelog creva,derived
+Inferior mesenteric artery,Arteria mesenterica inferior,donja mezenterična arterija,,confirmed
+Sigmoid arteries,Arteriae sigmoideae,sigmoidne arterije,,unconfirmed
+Abdominal aorta,Aorta abdominalis,trbušna aorta,abdominalna aorta,confirmed
+Median sacral artery,Arteria sacralis mediana,srednja krsna arterija,srednja sakralna arterija,confirmed
+Iliacus branch of iliolumbar artery,Ramus iliacus arteriae iliolumbalis,bedrena grana iliolumbalne arterije,ilijačna grana iliolumbalne arterije,unconfirmed
+Superior gluteal artery,Arteria glutea superior,gornja sedalna arterija,gornja glutealna arterija,derived
+Posterior division of internal iliac artery,Divisio posterior arteriae iliacae internaecus,zadnje stablo unutrašnje bedrene arterije,zadnja grana unutrašnje ilijačne arterije,derived
+Deep artery of penis,Arteria profunda penis,duboka arterija penisa,,unconfirmed
+Dorsal artery of penis,Arteria dorsalis penis,dorzalna arterija penisa,,derived
+Inferior gluteal artery,Arteria glutea inferior,donja sedalna arterija,donja glutealna arterija,confirmed
+Anterior division of internal iliac artery,Divisio anterior arteriae iliacae internae,prednje stablo unutrašnje bedrene arterije,prednja grana unutrašnje ilijačne arterije,derived
+Internal iliac artery,Arteria iliaca interna,unutrašnja bedrena arterija,unutrašnja ilijačna arterija,confirmed
+Inferior epigastric artery,Arteria epigastrica inferior,donja epigastrična arterija,,confirmed
+External iliac artery,Arteria iliaca externa,spoljašnja bedrena arterija,spoljašnja ilijačna arterija,confirmed
+Common iliac artery,Arteria iliaca communis,zajednička bedrena arterija,zajednička ilijačna arterija,confirmed
+Ascending aorta,Aorta ascendens,ushodni deo aorte,ushodna aorta,confirmed
+Ascending pharyngeal artery,Arteria pharyngea ascendens,ushodna ždrelna arterija,ascendentna faringealna arterija,confirmed
+Superior labial artery,Arteria labialis superior,gornja usnena arterija,gornja labijalna arterija,unconfirmed
+Facial artery,Arteria facialis,arterija lica,facijalna arterija; lična arterija,confirmed
+Angular artery,Arteria angularis,ugaona arterija,angularna arterija,unconfirmed
+Inferior labial artery,Arteria labialis inferior,donja usnena arterija,donja labijalna arterija,unconfirmed
+Submental artery,Arteria submentalis,podbradna arterija,submentalna arterija,unconfirmed
+Occipital artery,Arteria occipitalis,potiljačna arterija,okcipitalna arterija,confirmed
+Superficial temporal artery,Arteria temporalis superficialis,površinska slepoočna arterija,površna slepoočna arterija; površna temporalna arterija,confirmed
+Frontal branch of superficial temporal artery,Ramus fontale arteriae temporalis superficialis,čeona grana površinske slepoočne arterije,frontalna grana površne temporalne arterije,derived
+Transverse facial artery,Arteria transversa faciei,poprečna arterija lica,transverzalna facijalna arterija,derived
+Mental branch of inferior alveolar artery,Ramus mentalis arteriae alveolaris inferioris,bradna grana donje zubne arterije,mentalna grana donje alveolarne arterije,derived
+Inferior alveolar artery,Arteria alveolaris inferior,donja zubna arterija,donja alveolarna arterija,derived
+Mylohyoid branch of inferior alveolar artery,Ramus mylohyoideus arteriae alveolaris inferioris,milohioidna grana donje zubne arterije,milohioidna grana donje alveolarne arterije,derived
+Middle meningeal artery,Arteria meningea media,srednja moždanična arterija,srednja meningealna arterija,confirmed
+Accessory branch of middle meningeal artery,Ramus accessorius arteriae meningeae mediae,pomoćna grana srednje moždanične arterije,akcesorna grana srednje meningealne arterije,derived
+Posterior deep temporal artery,Arteria temporalis profunda posterior,zadnja duboka slepoočna arterija,zadnja duboka temporalna arterija,derived
+Posterior superior alveolar artery,Arteria alveolaris superior posterior,zadnja gornja zubna arterija,zadnja gornja alveolarna arterija,confirmed
+Artery of pterygoid canal,Arteria canalis pterygoidei,arterija krilastog kanala,arterija pterigoidnog kanala,unconfirmed
+Posterior lateral nasal branches of sphenopalatine artery.,,zadnje bočne nosne grane klinastonepčane arterije,zadnje lateralne nosne grane sfenopalatinalne arterije,derived
+Maxillary artery,Arteria maxillaris,vilična arterija,maksilarna arterija,confirmed
+Anterior deep temporal artery,Arteria temporalis profunda anterior,prednja duboka slepoočna arterija,prednja duboka temporalna arterija,derived
+External carotid artery,Carotis externa,spoljašnja karotidna arterija,,confirmed
+Central retinal artery,Arteria centralis retinae,centralna arterija mrežnjače,centralna retinalna arterija,derived
+Short posterior ciliary arteries,Arteriae ciliares posteriores breves,kratke zadnje cilijarne arterije,,unconfirmed
+Long posterior ciliary arteries,Arteriae ciliares posteriores longae,duge zadnje cilijarne arterije,,unconfirmed
+Anterior ethmoidal artery,Arteria ethmoidea anterior,prednja sitasta arterija,prednja etmoidalna arterija,derived
+Anterior septal branches of anterior ethmoidal artery,Rami septales anteriores arteriae ethmoideae anterioris,prednje septalne grane prednje sitaste arterije,prednje grane za nosnu pregradu prednje etmoidalne arterije,derived
+Septal branches of posterior ethmoidal artery,Rami septales arteriae ethmoideae posterioris,septalne grane zadnje sitaste arterije,septalne grane zadnje etmoidalne arterije,derived
+Posterior ethmoidal artery,Arteria ethmoidea posterior,zadnja sitasta arterija,zadnja etmoidalna arterija,derived
+Ophthalmic artery,Arteria ophthalmica,oftalmična arterija,očna arterija,confirmed
+Lacrimal artery,Arteria lacrimalis,suzna arterija,lakrimalna arterija,derived
+Supra-orbital artery,Arteria supraorbitalis,nadočnjačna arterija,supraorbitalna arterija,unconfirmed
+Supratrochlear artery,Arteria supratrochlearis,supratrohlearna arterija,nadkoturna arterija,unconfirmed
+Callosomarginal artery,Arteria callosomarginalis,kalozomarginalna arterija,,unconfirmed
+Frontal branches of callosomarginal artery,Rami frontales arteriae callosomarginal,čeone grane kalozomarginalne arterije,frontalne grane kalozomarginalne arterije,derived
+Pericallosal artery,Arteria pericallosa,perikalozna arterija,,unconfirmed
+Orbitofrontal branches of anterior cerebral artery,Rami orbitofrontales arteriae cerebri anterior,orbitofrontalne grane prednje moždane arterije,,derived
+Proximal lateral striate branches,,proksimalne bočne strijatne grane,proksimalne lateralne lentikulostrijatne grane,unconfirmed
+Distal lateral striate branches,,distalne bočne strijatne grane,distalne lateralne lentikulostrijatne grane,unconfirmed
+Insular branches of middle cerebral artery (M2),Rami insulares arteriae mediae cerebri (M2),insularne grane srednje moždane arterije (M2),ostrvske grane srednje moždane arterije (M2),derived
+Insular branches of middle cerebral artery (M2-segment),,insularne grane srednje moždane arterije (M2-segment),ostrvske grane srednje moždane arterije (M2),derived
+Anterior temporal branch,,prednja slepoočna grana,prednja temporalna grana,unconfirmed
+Temporal branches of middle cerebral artery,Rami temporales arteriae mediae cerebri,slepoočne grane srednje moždane arterije,temporalne grane srednje moždane arterije,derived
+Posterior temporal branch,,zadnja slepoočna grana,zadnja temporalna grana,unconfirmed
+Branch to angular gyrus,,grana za ugaonu vijugu,arterija angularnog girusa,unconfirmed
+Temporo-occipital branch,,slepoočno-potiljačna grana,temporookcipitalna grana,unconfirmed
+Prefrontal artery,,prefrontalna arterija,,unconfirmed
+Lateral frontobasal artery,,bočna frontobazalna arterija,lateralna frontobazalna arterija,unconfirmed
+Posterior parietal artery,,zadnja temena arterija,zadnja parijetalna arterija,unconfirmed
+Artery of central sulcus,,arterija centralnog žleba,,unconfirmed
+Artery of precentral sulcus,,arterija precentralnog žleba,,unconfirmed
+Postcentral arterial branch,Ramus arteriosus postcentralis,arterija postcentralnog žleba,postcentralna arterijska grana,unconfirmed
+Parietal branches of middle cerebral artery,Rami pariétales arteriae mediae cerebri,temene grane srednje moždane arterije,parijetalne grane srednje moždane arterije,derived
+Middle cerebral artery (M3-segment),Arteria cerebri media (Pars M3),srednja moždana arterija (M3-segment),srednja velikomoždana arterija (M3),confirmed
+Middle cerebral artery (M1-segment),Arteria cerebri media (Pars M1),srednja moždana arterija (M1-segment),srednja velikomoždana arterija (M1),confirmed
+Middle cerebral artery (M3 segment),,srednja moždana arterija (M3-segment),srednja velikomoždana arterija (M3),confirmed
+Internal carotid artery,Carotis interna,unutrašnja karotidna arterija,,confirmed
+Anterior communicating artery,Arteria communicans anterior,prednja komunikantna arterija,prednja spojnična arterija,confirmed
+Posterior communicating artery,Arteria communicans posterior,zadnja komunikantna arterija,zadnja spojnična arterija,confirmed
+Anterior spinal artery,Arteria spinalis anterior,prednja spinalna arterija,prednja kičmena arterija,confirmed
+Anterior inferior cerebellar artery,Arteria cerebelli inferior anterior,prednja donja malomoždana arterija,prednja donja cerebelarna arterija,confirmed
+Lateral pontine branches of basilar artery,Rami laterales pontis arteriae basilaris,bočne grane bazilarne arterije za most,lateralne pontinske grane bazilarne arterije,derived
+Medial pontine branches of basilar artery,Rami mediales pontis arteriae basilaris,unutrašnje grane bazilarne arterije za most,medijalne pontinske grane bazilarne arterije,derived
+Lateral occipital artery,Arteria occipitalis lateralis,bočna potiljačna arterija,lateralna okcipitalna arterija,derived
+Medial occipital artery,Arteria occipitalis medialis,unutrašnja potiljačna arterija,medijalna okcipitalna arterija,derived
+Posterior cerebral artery,Arteria cerebri posterior,zadnja moždana arterija,zadnja velikomoždana arterija; zadnja cerebralna arterija,confirmed
+Parieto-occipital artery,Arteria paritooccipitale,temeno-potiljačna arterija,parijetookcipitalna arterija,unconfirmed
+Basilar artery,Arteria basilaris,bazilarna arterija,,confirmed
+Superior cerebellar artery,Arteria cerebelli superior,gornja malomoždana arterija,gornja cerebelarna arterija,confirmed
+Vertebral artery,Arteria vertebralis,kičmena arterija,vertebralna arterija,confirmed
+Posterior inferior cerebellar artery,Arteria cerebelli inferior posterior,zadnja donja malomoždana arterija,zadnja donja cerebelarna arterija,confirmed
+Internal thoracic artery,Arteria thoracica interna,unutrašnja grudna arterija,unutrašnja torakalna arterija,confirmed
+Musculophrenic artery,Arteria musculoohrenica,mišićno-prečažna arterija,muskulofrenična arterija,unconfirmed
+Superior epigastric artery,Arteria epigastrica superior,gornja epigastrična arterija,,confirmed
+Inferior thyroid artery,Arteria thyreoidea inferior arteria thyroidea inferior,donja štitna arterija,donja tiroidna arterija,confirmed
+Suprascapular artery,Arteria suprascapularis,nadlopatična arterija,supraskapularna arterija,unconfirmed
+(Deep branch of transverse cervical artery),(Ramus profundus arteriae transversae colli),duboka grana poprečne vratne arterije,,derived
+Transverse cervical artery,Arteria transversa colli arteria transversa cervicis,poprečna vratna arterija,,confirmed
+(Superficial branch of transverse cervical artery),(Ramus superficial arteriae transversae colli),površna grana poprečne vratne arterije,,derived
+Thyrocervical trunk,Truncus thyreocervicalis,štitno-vratno stablo,tireocervikalno stablo,confirmed
+First posterior intercostal artery,Arteria intercostalis posterior prima,prva zadnja međurebarna arterija,,derived
+Second posterior intercostal artery,Arteria intercostalis posterior secunda,druga zadnja međurebarna arterija,,derived
+Costocervical trunk,Truncus costocervicalis,rebarno-vratno stablo,kostocervikalno stablo,confirmed
+Deep cervical artery,Arteria cervicalis profunda,duboka vratna arterija,,derived
+Thoraco-acromial artery,Arteria thoracoacromialis,torakoakromijalna arterija,grudno-akromijalna arterija,unconfirmed
+Pectoral branches of thoraco-acromial artery,Rami pectorales arteriae thoracoacromialis,grudne grane torakoakromijalne arterije,pektoralne grane torakoakromijalne arterije,derived
+Lateral thoracic artery,Arteria thoracica lateralis,bočna grudna arterija,lateralna torakalna arterija,derived
+Thoracodorsal artery,Arteria thoracodorsalis,torakodorzalna arterija,,unconfirmed
+Deep brachial artery,Arteria profunda brachii,duboka nadlaktična arterija,duboka brahijalna arterija,derived
+Radial collateral artery,Arteria collateralis radialis,žbična kolateralna arterija,radijalna kolateralna arterija,derived
+Middle collateral artery,Arteria collateralis media,srednja kolateralna arterija,,derived
+Dorsal metacarpal arteries,Arteriae metacarpeae dorsales,dorzalne metakarpalne arterije,dorzalne arterije doručja,confirmed
+Dorsal digital arteries of hand,Arteriae digitales dorsales manus,dorzalne arterije prstiju šake,dorzalne digitalne arterije šake,derived
+Dorsal carpal anastomosis,Rete dorsale carpi,dorzalna arterijska mreža ručja,dorzalna karpalna mreža,confirmed
+Palmar metacarpal arteries,Arteriae metacarpeae palmares,dlanske metakarpalne arterije,palmarne metakarpalne arterije,confirmed
+Deep palmar arch,Arcus palmaris profundus,duboki dlanski luk,duboki palmarni luk,confirmed
+Radial artery,Arteria radialis,žbična arterija,radijalna arterija,confirmed
+Palmar carpal branch of radial artery,Ramus carpeus palmaris arteriae,palmarna arterijska grana ručja žbične arterije,palmarna karpalna grana radijalne arterije,derived
+(Ulnar recurrent artery),(Arteria recurrens ulnaris),povratna lakatna arterija,ulnarna rekurentna arterija,confirmed
+Recurrent interosseous artery,Arteria interossea recurrens,povratna međukoštana arterija,rekurentna interosealna arterija,confirmed
+Posterior interosseous artery,Arteria interossea posterior,zadnja međukoštana arterija,,confirmed
+Common palmar digital arteries,Arteriae digitales palmares communes,zajedničke dlanske arterije prstiju,zajedničke palmarne digitalne arterije,confirmed
+Proper palmar digital arteries,Arteriae digitales palmares propriae,posebne dlanske arterije prstiju,sopstvene palmarne digitalne arterije,confirmed
+Ulnar artery,Arteria ulnaris,lakatna arterija,ulnarna arterija,confirmed
+Superficial palmar arch,Arcus palmaris superficialis,površni dlanski luk,površinski dlanski luk,confirmed
+Dorsal carpal branch of ulnar artery,Ramus carpeus dorsalis arteriae ulnaris,dorzalna arterijska grana ručja lakatne arterije,dorzalna karpalna grana ulnarne arterije,derived
+Brachial artery,Arteria brachialis,brahijalna arterija,nadlaktična arterija,confirmed
+Superior ulnar collateral artery,Arteria collateralis ulnaris superior,gornja lakatna kolateralna arterija,gornja ulnarna kolateralna arterija,derived
+Inferior ulnar collateral artery,Arteria collateralis ulnaris inferior,donja lakatna kolateralna arterija,donja ulnarna kolateralna arterija,derived
+Axillary artery,Arteria axillaris,pazušna arterija,aksilarna arterija,confirmed
+Anterior circumflex humeral artery,Arteria circumflexa anterior humeri,prednja cirkumfleksna arterija ramenice,prednja obuhvatna arterija nadlaktice,derived
+Posterior circumflex humeral artery,Arteria circumflexa posterior humeri,zadnja cirkumfleksna arterija ramenice,zadnja obuhvatna arterija nadlaktice,derived
+Medial circumflex femoral artery,Arteria circumflexa medialis femoris,unutrašnja cirkumfleksna butna arterija,medijalna cirkumfleksna femoralna arterija,derived
+Lateral circumflex femoral artery,Arteria circumflexa lateralis femoris,spoljašnja cirkumfleksna butna arterija,lateralna cirkumfleksna femoralna arterija,derived
+Descending branch of lateral circumflex femoral artery,Ramus descendens arteriae circumflexae lateralis femoris,nishodna grana spoljašnje cirkumfleksne butne arterije,nishodna grana lateralne cirkumfleksne femoralne arterije,derived
+Perforating femoral arteries,Arteriae perforantes femoris,probojne arterije buta,perforantne arterije,unconfirmed
+Deep femoral artery,Arteria profunda femoris,duboka butna arterija,duboka femoralna arterija,confirmed
+Dorsal digital arteries of foot,Arteriae digitales dorsales pedis,dorzalne arterije prstiju stopala,dorzalne digitalne arterije stopala,derived
+Arcuate artery,Arteria arcuata,lučna arterija stopala,arkuatna arterija,derived
+Dorsalis pedis artery,Arteria dorsalis pedis,dorzalna arterija stopala,,confirmed
+Deep plantar artery,Arteria plantaris profunda,duboka tabanska arterija,duboka plantarna arterija,unconfirmed
+Lateral tarsal artery,Arteria tarsea lateralis,spoljašnja tarzalna arterija,lateralna tarzalna arterija,unconfirmed
+Anterior tibial artery,Arteria tibialis anterior,prednja golenjačna arterija,prednja tibijalna arterija,confirmed
+Calcaneal branches of fibular artery,Rami calcanei arteriae fibularis,petne grane lišnjačne arterije,kalkanealne grane fibularne arterije,unconfirmed
+Fibular artery,Arteria fibularis,lišnjačna arterija,fibularna (peronealna) arterija,unconfirmed
+Superficial branch of medial plantar artery,Ramus superficialis arteriae plantaris medialis,površna grana unutrašnje tabanske arterije,površna grana medijalne plantarne arterije,unconfirmed
+Medial plantar artery,Arteria plantaris medialis,unutrašnja tabanska arterija,medijalna plantarna arterija,unconfirmed
+Common plantar digital arteries,Arteriae digitales plantares communes,zajedničke tabanske arterije prstiju,zajedničke plantarne digitalne arterije,derived
+Proper plantar digital arteries,Arteriae digitales plantares propriae,posebne tabanske arterije prstiju,sopstvene plantarne digitalne arterije,derived
+Plantar metatarsal arteries,Arteriae metatarseae plantares,tabanske metatarzalne arterije,plantarne metatarzalne arterije,unconfirmed
+Perforating branches of plantar metatarsal arteries,Rami perforantes arteriarum metatarsearum plantarium,probojne grane tabanskih metatarzalnih arterija,perforantne grane plantarnih metatarzalnih arterija,derived
+Plantar arch,Arcus plantaris,arterijski tabanski luk,plantarni luk,confirmed
+Lateral plantar artery,Arteria plantaris lateralis,spoljašnja tabanska arterija,lateralna plantarna arterija,unconfirmed
+Posterior tibial artery,Arteria tibialis posterior,zadnja golenjačna arterija,zadnja tibijalna arterija,confirmed
+Calcaneal branches of posterior tibial artery,Rami calcanei arteriae tibialis posterioris,petne grane zadnje golenjačne arterije,kalkanealne grane zadnje tibijalne arterije,derived
+Popliteal artery,Arteria poplitea,zatkolena arterija,poplitealna arterija,confirmed
+Superior medial genicular artery,Arteria superior medialis genus,gornja unutrašnja arterija kolena,gornja medijalna genikularna arterija,confirmed
+Inferior medial genicular artery,Arteria inferior medialis genus,donja unutrašnja arterija kolena,donja medijalna genikularna arterija,confirmed
+Inferior lateral genicular artery,Arteria inferior lateralis genus,donja spoljašnja arterija kolena,donja lateralna genikularna arterija,confirmed
+Middle genicular artery,,srednja arterija kolena,srednja genikularna arterija,confirmed
+Superior lateral genicular artery,Arteria superior lateralis genus,gornja spoljašnja arterija kolena,gornja lateralna genikularna arterija,confirmed
+Patellar anastomosis,Rete patellare,arterijska mreža čašice,patelarna arterijska mreža,unconfirmed
+Femoral artery,Arteria femoralis,butna arterija,femoralna arterija,confirmed
+Superficial epigastric artery,Arteria epigastrica superficialis,površna epigastrična arterija,,derived
+Accessory hemi-azygos vein,Vena hemiazyga accessoria,akcesorna vena hemiazigos,pomoćna poluneparna vena,derived
+Left ascending lumbar vein,Vena lumbalis ascendens sinistra,leva ushodna slabinska vena,leva uzlazna lumbalna vena,derived
+Hemi-azygos vein,Vena hemiazyga,vena hemiazigos,poluneparna vena,confirmed
+Left subcostal vein,Vena subcostalis sinistra,leva subkostalna vena,leva potrebarna vena,unconfirmed
+Azygos vein,Vena azyga,vena azigos,neparna vena,confirmed
+Right ascending lumbar vein,Vena lumbalis ascendens dextra,desna ushodna slabinska vena,desna uzlazna lumbalna vena,derived
+Right superior phrenic vein,Vena phrenica superior dextra,desna gornja frenična vena,desna gornja vena prečage,unconfirmed
+Right subcostal vein,Vena subcostalis dextra,desna subkostalna vena,desna potrebarna vena,unconfirmed
+Vertebral vein,Vena vertebralis,kičmena vena,vertebralna vena,confirmed
+Internal thoracic veins,Venae thoracicae internae,unutrašnje grudne vene,unutrašnje torakalne vene,derived
+Musculophrenic veins,Venae musculophrenicae,mišićno-prečažne vene,muskulofrenične vene,unconfirmed
+Superior epigastric veins,Venae epigastricae superiores,gornje epigastrične vene,,derived
+Right brachiocephalic vein,Vena brachiocephalica dextra,desna brahiocefalična vena,,confirmed
+Left superior intercostal vein,Vena intercostalis superior sinistra,leva gornja međurebarna vena,,derived
+Right superior intercostal vein,Vena intercostalis superior dextra,desna gornja međurebarna vena,,derived
+Left brachiocephalic vein,Vena brachiocephalica sinistra,leva brahiocefalična vena,,confirmed
+Superior vena cava,Vena cava superior,gornja šuplja vena,,confirmed
+Posterior division of retromandibular vein,Divisio posterior venae retromandibularis,zadnja grana zadvilične vene,zadnja grana retromandibularne vene,derived
+Angular vein,Vena angularis,angularna vena,ugaona vena,confirmed
+Submental vein,Vena submentalis,podbradna vena,submentalna vena,unconfirmed
+Inferior labial veins,Venae labiales inferiores,donje usnene vene,donje labijalne vene,unconfirmed
+Superior labial vein,Vena labialis superior,gornja usnena vena,gornja labijalna vena,unconfirmed
+Facial vein,Vena facialis,vena lica,facijalna vena,confirmed
+Inferior ophthalmic vein,Vena ophthalmica inferior,donja očna vena,donja oftalmična vena,confirmed
+Superior thyroid vein,Vena thyreoidea superior,gornja štitna vena,gornja tiroidna vena,confirmed
+Occipital vein,Vena occipitalis,potiljačna vena,okcipitalna vena,confirmed
+Superficial temporal veins,Venae temporales superficiales,površinske slepoočne vene,površne temporalne vene,confirmed
+Posterior auricular vein,Vena auricularis posterior,zadnja ušna vena,zadnja aurikularna vena,confirmed
+Maxillary veins,Venae maxillares,vilične vene,maksilarne vene,confirmed
+Lingual vein,Vena lingualis,jezična vena,lingvalna vena,confirmed
+Common facial vein,Vena facialis communis,zajednička vena lica,zajednička facijalna vena,derived
+Internal jugular vein,Vena jugularis interna,unutrašnja jugularna vena,,confirmed
+Straight sinus,Sinus rectus,pravi sinus,,unconfirmed
+Inferior sagittal sinus,Sinus sagittalis inferior,donji sagitalni sinus,,derived
+Superior sagittal sinus,Sinus sagittalis superior,gornji sagitalni sinus,,confirmed
+Occipital sinus,Sinus occipitalis,potiljačni sinus,okcipitalni sinus,unconfirmed
+Superior petrosal sinus,Sinus petrosus superior,gornji kameni sinus,gornji petrozni sinus,derived
+Transverse sinus,Sinus transversus,poprečni sinus,transverzalni sinus,confirmed
+Sigmoid sinus,Sinus sigmoideus,sigmoidni sinus,esasti sinus,confirmed
+Anterior jugular vein,Vena iugularis anterior,prednja jugularna vena,,confirmed
+Suprascapular vein,Vena suprascapularis,supraskapularna vena,nadlopatična vena,confirmed
+External jugular vein,Vena iugularis externa,spoljašnja jugularna vena,,confirmed
+Anterior division of retromandibular vein,Divisio anterior venae mandibularis,prednja grana zadvilične vene,prednja grana retromandibularne vene,derived
+Dorsal digital veins of hand,Venae digitales dorsales manus,dorzalne vene prstiju šake,dorzalne digitalne vene šake,derived
+Dorsal venous network of hand,Rete venosum dorsale manus,dorzalna venska mreža šake,,confirmed
+Cephalic vein,Vena cephalica,cefalična vena,spoljašnja potkožna vena ruke,confirmed
+Thoracodorsal vein,Vena thoracodorsalis,torakodorzalna vena,,unconfirmed
+Circumflex scapular vein,Vena circumflexa scapulae,cirkumfleksna vena lopatice,,derived
+Median cubital vein,Vena mediana cubiti,srednja vena lakta,medijana kubitalna vena,derived
+Median antebrachial vein,Vena mediana antebrachii,srednja vena podlakta,medijana vena podlaktice,unconfirmed
+Basilic vein,Vena basilica,bazilična vena,unutrašnja potkožna vena ruke,unconfirmed
+Superficial venous palmar arch,Arcus venosus palmaris superficialis,površni venski dlanski luk,,derived
+Palmar digital veins,Venae digitales palmares,dlanske vene prstiju,palmarne digitalne vene,derived
+Ulnar veins,Venae ulnares,lakatne vene,ulnarne vene,derived
+Deep venous palmar arch,Arcus venosus palmaris profundus,duboki venski dlanski luk,,derived
+Radial veins,Venae radiales,radijalne vene,žbične vene,confirmed
+Brachial veins,Venae brachiales,nadlaktične vene,brahijalne vene,unconfirmed
+Anterior circumflex humeral vein,Vena circumflexa anterior humeri,prednja cirkumfleksna vena ramenice,,derived
+Posterior circumflex humeral vein,Vena circumflexa posterior humeri,zadnja cirkumfleksna vena ramenice,,derived
+Lateral thoracic vein,Vena thoracica lateralis,bočna grudna vena,lateralna torakalna vena,derived
+Axillary vein,Vena axillaris,pazušna vena,aksilarna vena,confirmed
+Left subclavian vein,Vena subclavia sinistra,leva potključna vena,leva subklavijalna vena,confirmed
+Right subclavian vein,Vena subclavia dextra,desna potključna vena,desna subklavijalna vena,confirmed
+Hepatic veins,Venae hepaticae,jetrene vene,hepatične vene,confirmed
+Intrarenal veins of right kidney,Venae intrarenales renis dextri,intrarenalne vene desnog bubrega,,unconfirmed
+Right renal vein,Vena renalis dextra,desna bubrežna vena,,confirmed
+Intrarenal veins of left kidney,Venae intrarenales renis sinistri,intrarenalne vene levog bubrega,,unconfirmed
+Left renal vein,Vena renalis sinistra,leva bubrežna vena,,confirmed
+Right testicular vein,Vena testicularis dextra,desna testikularna vena,desna vena semenika,unconfirmed
+Lateral sacral veins,Venae sacrales latérales,bočne krsne vene,lateralne sakralne vene,derived
+Internal pudendal vein,Vena pudendalis interna,unutrašnja stidna vena,unutrašnja pudendalna vena,derived
+Deep dorsal vein of penis,Vena dorsalis profunda penis,duboka dorzalna vena penisa,,derived
+Inferior gluteal veins,Venae gluteae inferiores,donje sedalne vene,donje glutealne vene,derived
+Internal iliac vein,Vena iliaca interna,unutrašnja ilijačna vena,unutrašnja bedrena vena,confirmed
+Superior gluteal veins,Venae gluteae superiores,gornje sedalne vene,gornje glutealne vene,derived
+Inferior epigastric vein,Vena epigastrica inferior,donja epigastrična vena,,derived
+External iliac vein,Vena iliaca externa,spoljašnja bedrena vena,spoljašnja ilijačna vena,derived
+Common iliac vein,Vena iliaca communis,zajednička ilijačna vena,zajednička bedrena vena,confirmed
+Iliolumbar vein,Vena iliolumbalis,iliolumbalna vena,,unconfirmed
+Inferior vena cava (thoracic part),Vena cava inferior (part thoracica),donja šuplja vena (grudni deo),,derived
+Inferior vena cava (abdominal part),Vena cava inferior (pars abdominis),donja šuplja vena (trbušni deo),,derived
+Lumbar veins,Venae lumbales,slabinske vene,lumbalne vene,confirmed
+Superficial dorsal veins of penis,Venae dorsales superficiales penis,površne dorzalne vene penisa,,derived
+Great saphenous vein,Vena saphena magna,velika safenska vena,,confirmed
+Superficial epigastric vein,Vena epigastrica superficialis,površna epigastrična vena,,derived
+Deep femoral vein,Vena profunda femoris,duboka butna vena,duboka femoralna vena,derived
+Perforating veins,Venae perforantes,probojne vene,perforantne vene,unconfirmed
+Anterior tibial veins,Venae tibiales anteriores,prednje golenjačne vene,prednje tibijalne vene,derived
+Plantar digital veins,Venae digitales plantares,tabanske vene prstiju,plantarne digitalne vene,unconfirmed
+Plantar metatarsal veins,Venae metatarseae plantares,tabanske metatarzalne vene,plantarne metatarzalne vene,unconfirmed
+Plantar venous arch,Arcus venosus plantaris,tabanski venski luk,plantarni venski luk,unconfirmed
+Lateral plantar veins,Venae plantares latérales,spoljašnje tabanske vene,lateralne plantarne vene,unconfirmed
+Posterior tibial veins,Venae tibiales posteriores,zadnje golenjačne vene,zadnje tibijalne vene,derived
+Fibular veins,Venae fibulares,lišnjačne vene,fibularne vene,unconfirmed
+Medial plantar veins,Venae plantares mediales,unutrašnje tabanske vene,medijalne plantarne vene,unconfirmed
+Dorsal venous arch of foot,Arcus venosus dorsalis pedis,dorzalni venski luk stopala,,derived
+Intercapitular veins of foot,Venae intercapitulares pedis,interkapitularne vene stopala,,unconfirmed
+Small saphenous vein,Vena saphena parva,mala safenska vena,,confirmed
+Popliteal vein,Vena poplitea,zatkolena vena,poplitealna vena,confirmed
+Genicular veins,Venae geniculares,vene kolena,genikularne vene,derived
+Femoral vein,Vena femoralis,butna vena,femoralna vena,derived
+Lateral circumflex femoral veins,Venae circumflexae latérales,spoljašnje cirkumfleksne butne vene,lateralne cirkumfleksne femoralne vene,derived
+Medial circumflex femoral veins,Venae circumflexae mediales,unutrašnje cirkumfleksne butne vene,medijalne cirkumfleksne femoralne vene,derived
+Superior mesenteric vein,Vena mesenterica superior,gornja mezenterična vena,,confirmed
+Middle colic vein,Vena colica media,srednja količna vena,,unconfirmed
+Right colic vein,Vena colica dextra,desna količna vena,,unconfirmed
+Right gastro-omental vein,Vena gastroomentalis dextra,desna gastroepiploična vena,desna gastroomentalna vena,derived
+Left gastro-omental vein,Vena gastroomentalis sinistra,leva gastroepiploična vena,leva gastroomentalna vena,derived
+Sigmoid veins,Venae sigmoideae,sigmoidne vene,,unconfirmed
+Splenic vein,Vena splenica,slezinska vena,splenična vena; lijenalna vena,confirmed
+Inferior mesenteric vein,Vena mesenterica inferior,donja mezenterična vena,,derived
+Dorsal metatarsal arteries,Arteriae metatarseae dorsales,dorzalne metatarzalne arterije,dorzalne arterije donožja,derived
+Internal pudendal artery,Arteria pudendalis interna,unutrašnja stidna arterija,unutrašnja pudendalna arterija,confirmed
+Dorsal metatarsal veins,Venae metatarseae dorsales,dorzalne metatarzalne vene,,unconfirmed
+Dorsal digital veins of foot,Venae digitales dorsales pedis,dorzalne vene prstiju stopala,dorzalne digitalne vene stopala,derived
+Common interosseous artery,Arteria interossea communis,zajednička međukoštana arterija,,confirmed
+Left testicular artery,Arteria testicularis sinistra,leva testikularna arterija,leva arterija semenika,derived
+Left testicular vein,Vena testicularis sinistra,leva testikularna vena,leva vena semenika,unconfirmed
+Supreme intercostal artery,Arteria intercostalis suprema,najviša međurebarna arterija,,confirmed
+Subscapular artery,Arteria subscapularis,podlopatična arterija,subskapularna arterija,unconfirmed
+Circumflex scapular artery,Arteria circumflexa scapulae,cirkumfleksna arterija lopatice,obuhvatna arterija lopatice,derived
+Iliolumbar artery,Arteria iliolumbalis,iliolumbalna arterija,bedrenoslabinska arterija,unconfirmed
+Spinal branch of iliolumbar artery,Ramus spinalis arteriae iliolumbalis,kičmena grana iliolumbalne arterije,spinalna grana iliolumbalne arterije,unconfirmed
+Lumbar branch of iliolumbar artery,Ramus lumbalis arteriae iliolumbalis,slabinska grana iliolumbalne arterije,,derived
+Inferior pancreaticoduodenal artery,Arteria pancreaticoduodenalis,donja pankreatikoduodenalna arterija,,unconfirmed
+Hepatic portal vein,Vena portae hepatis,vena porta,portna vena,confirmed
+External pudendal veins,Venae pudendales extemae,spoljašnje stidne vene,spoljašnje pudendalne vene,derived
+Superficial external pudendal artery,Arteria pudendalis externa superficialis,površna spoljašnja stidna arterija,površna spoljašnja pudendalna arterija,derived
+Deep external pudendal artery,Arteria pudendalis externa profunda,duboka spoljašnja stidna arterija,duboka spoljašnja pudendalna arterija,derived
+Subscapular vein,Vena subscapularis,podlopatična vena,subskapularna vena,unconfirmed
+Retromandibular vein,Vena retromandibularis,zadvilična vena,retromandibularna vena,confirmed
+Inferior petrosal sinus,Sinus petrosus inferior,donji petrozni sinus,donji kameni sinus,confirmed
+Basilar venous plexus,Plexus venosus basilaris,bazilarni venski splet,,confirmed
+Cavernous sinus,Sinus cavernosus,kavernozni sinus,,confirmed
+Posterior intercavernous sinus,Sinus intercavernosus posterior,zadnji međukavernozni sinus,zadnji interkavernozni sinus,derived
+Anterior intercavernous sinus,Sinus intercavernosus anterior,prednji međukavernozni sinus,prednji interkavernozni sinus,derived
+Superior ophthalmic vein,Vena ophthalmica superior,gornja očna vena,gornja oftalmična vena,confirmed
+Anterior cerebral artery,Arteria cerebri anterior,prednja moždana arterija,prednja velikomoždana arterija; prednja cerebralna arterija,confirmed
+Right pulmonary artery,Arteria pulmonalis dextra,desna plućna arterija,,confirmed
+Right inferior pulmonary vein,Vena pulmonalis dextra inferior,donja desna plućna vena,desna donja plućna vena,confirmed
+Left inferior pulmonary vein,Vena pulmonalis sinistra inferior,donja leva plućna vena,leva donja plućna vena,confirmed
+Left superior pulmonary vein,Vena pulmonalis sinistra superior,gornja leva plućna vena,leva gornja plućna vena,confirmed
+Lingular vein of left lung,Vena lingularis pulmonis sinistri,vena za lingulu,lingularna vena levog pluća,confirmed
+Buccal artery,Arteria buccalis,obrazna arterija,bukalna arterija,unconfirmed
+Descending palatine artery,Arteria palatina descendens,nishodna nepčana arterija,descendentna palatinalna arterija,derived
+Posterior septal branches of sphenopalatine artery,Rami septales posteriores arteriae sphenopalatinae,zadnje unutrašnje nosne arterije,zadnje septalne grane klinastonepčane arterije,confirmed
+Infra-orbital artery,Arteria infraorbitalis,infraorbitalna arterija,podočnjačna arterija; podorbitalna arterija,confirmed
+Greater palatine artery,Arteria palatina major,velika nepčana arterija,,confirmed
+Middle colic artery,Arteria colica media,srednja količna arterija,,unconfirmed
+Superior anorectal artery,Arteria anorectalis superior,gornja rektalna arterija,gornja anorektalna arterija,derived
+Obturator artery,Arteria obturatoria,zaporna arterija,obturatorna arterija,unconfirmed
+Pretracheal nodes,Nodi pretracheales,pretrahealni limfni čvorovi,pretrahealni nodusi,confirmed
+Thyroid nodes,Nodi thyreoidei,tiroidni limfni čvorovi,peritiroidni limfni čvorovi; limfni čvorovi štitaste žlezde,derived
+Anterior inferior jugular nodes,Nodi jugulares inferiores anteriores,prednji donji jugularni limfni čvorovi,,derived
+Supraclavicular nodes,Nodi supraclaviculares,supraklavikularni limfni čvorovi,natključni limfni čvorovi,confirmed
+Paratracheal cervical nodes,Nodi paratrachéales colli,paratrahealni limfni čvorovi vrata,paratrahealni cervikalni limfni čvorovi,confirmed
+Retropharyngeal nodes,Nodi retropharyngei,zaždrelni limfni čvorovi,retrofaringealni limfni čvorovi; zaždrelne limfne žlezde,derived
+Superficial lateral cervical nodes,Nodi cervicales latérales superficiales,površni bočni vratni limfni čvorovi,površni lateralni cervikalni limfni čvorovi; površinske limfne žlezde vrata,derived
+Jugulodigastric node,Nodus jugulodigastricus,jugulodigastrični limfni čvor,Kitnerov (Küttnerov) čvor; subdigastrični limfni čvor,derived
+Lateral superior jugular node,Nodus jugularis superior lateralis,lateralni gornji jugularni limfni čvor,,derived
+Inferior deep lateral cervical nodes,Nodi cervicales latérales profundi inferiores,donji duboki bočni vratni limfni čvorovi,donji duboki lateralni cervikalni limfni čvorovi,derived
+Posterior axillary nodes,Nodi axillares posteriores nodi subscapulares,zadnji aksilarni limfni čvorovi,subskapularni limfni čvorovi; zadnji pazušni limfni čvorovi,derived
+Brachial nodes,Nodi brachiales,brahijalni limfni čvorovi,nadlaktični limfni čvorovi,unconfirmed
+Inferior diaphragmatic nodes,Nodi phrenici inferiores,donji dijafragmalni limfni čvorovi,donji frenični limfni čvorovi; subdijafragmalni limfni čvorovi,derived
+Anterior axillary nodes,Nodi axillares anteriores nodi pectorales,prednji aksilarni limfni čvorovi,pektoralni limfni čvorovi; prednji pazušni limfni čvorovi,derived
+Precaval nodes,Nodi precavales,prekavalni limfni čvorovi,,derived
+Lateral caval nodes,Nodi cavales latérales,lateralni kavalni limfni čvorovi,laterokavalni limfni čvorovi,derived
+Retrocaval nodes,Nodi retrocavales,retrokavalni limfni čvorovi,,derived
+Occipital nodes,Nodi occipitales,potiljačni limfni čvorovi,okcipitalni limfni čvorovi; potiljačne limfne žlezde,derived
+Nasolabial node,Nodus nasolabialis,nazolabijalni limfni čvor,,unconfirmed
+Bucinator node,Nodus bucinatorius,bukcinatorni limfni čvor,obrazni limfni čvor,unconfirmed
+Mandibular node,Nodus mandibularis,mandibularni limfni čvor,donjovilični limfni čvor,unconfirmed
+Submental nodes,Nodi submentales,podbradni limfni čvorovi,submentalni limfni čvorovi; podbradne limfne žlezde,derived
+Mastoid nodes,Nodi mastoidei,mastoidni limfni čvorovi,retroaurikularni limfni čvorovi; zaušni limfni čvorovi,derived
+Palatine tonsil,Tonsilla palatina,nepčani krajnik,palatinalna tonzila,confirmed
+Superficial anterior cervical nodes,Nodi cervicales anteriores superficiales,površni prednji vratni limfni čvorovi,površni prednji cervikalni limfni čvorovi,derived
+Interpectoral nodes,Nodi interpectorales,interpektoralni limfni čvorovi,Roterovi čvorovi,confirmed
+Infraclavicular nodes,Nodi infraclaviculares nodi deltopectorales,infraklavikularni limfni čvorovi,deltopektoralni limfni čvorovi; potključni limfni čvorovi,confirmed
+Cubital nodes,Nodi cubitales,lakatni limfni čvorovi,kubitalni limfni čvorovi,derived
+Supratrochlear nodes,Nodi supratrochleares,supratrohlearni limfni čvorovi,epitrohlearni limfni čvorovi,unconfirmed
+Intermediate lumbar nodes,Nodi lumbales intermedii,srednji lumbalni limfni čvorovi,intermedijarni lumbalni limfni čvorovi; interaortokavalni limfni čvorovi,derived
+Pre-aortic nodes,Nodi preaortici,preaortni limfni čvorovi,preaortalni limfni čvorovi,derived
+Lateral aortic nodes,Nodi aortici latérales,lateralni aortni limfni čvorovi,paraaortalni limfni čvorovi,derived
+Retro-aortic nodes,Nodi retroaortici,retroaortni limfni čvorovi,retroaortalni limfni čvorovi,derived
+Inferior epigastric nodes,Nodi epigastrici inferiores,donji epigastrični limfni čvorovi,,unconfirmed
+Coeliac nodes,Nodi coeliaci,celijačni limfni čvorovi,,confirmed
+Right gastric nodes,Nodi gastrici dextri caudales,desni želudačni limfni čvorovi,desni gastrični limfni čvorovi,derived
+Right gastro-omental nodes,Nodi gastroomentales dextri,desni gastroomentalni limfni čvorovi,desni gastroepiploični limfni čvorovi,unconfirmed
+(Suprapyloric node),(Nodus suprapyloricus),(suprapilorični limfni čvor),(suprapilorički limfni čvor),derived
+(Subpyloric nodes),(Nodi subpylorici),(subpilorični limfni čvorovi),(infrapilorični limfni čvorovi),derived
+(Retropyloric nodes),(Nodi retropylorici),(retropilorični limfni čvorovi),(retropilorički limfni čvorovi),derived
+Superior pancreatic nodes,Nodi pancreatici superiores,gornji pankreasni limfni čvorovi,suprapankreatični limfni čvorovi,derived
+Inferior pancreatic nodes,Nodi pancreatici inferiores,donji pankreasni limfni čvorovi,infrapankreatični limfni čvorovi,derived
+Splenic nodes,Nodi splenici,splenični limfni čvorovi,limfni čvorovi hilusa slezine; lijenalni limfni čvorovi,confirmed
+Superior pancreaticoduodenal nodes,Nodi pancreaticoduodenales superiores,gornji pankreatikoduodenalni limfni čvorovi,,derived
+Cystic node,Nodus cysticus,cistični limfni čvor,limfni čvor žučne kese,unconfirmed
+Paracolic superior mesenteric nodes,Nodi mesenterici superiores paracolici,parakolični limfni čvorovi,parakolični gornji mezenterični limfni čvorovi,confirmed
+Central superior mesenteric nodes,Nodi mesenterici superiores centrales,centralni gornji mezenterični limfni čvorovi,,derived
+Ileocolic nodes,Nodi ileocolici,ileokolični limfni čvorovi,,confirmed
+Left lobe of thymus,Lobus thymi sinistri,levi režanj timusa,levi režanj grudne žlezde,derived
+Right lobe of thymus,Lobus thymi dextri,desni režanj timusa,desni režanj grudne žlezde,confirmed
+Spleen,Lien,slezina,,confirmed
+Precaecal nodes,Nodi precaecales,precekalni limfni čvorovi,,derived
+Retrocaecal nodes,Nodi retrocaecales,retrocekalni limfni čvorovi,,derived
+Appendicular nodes,Nodi appendiculares,apendikularni limfni čvorovi,limfni čvorovi crvuljka,unconfirmed
+Juxta-intestinal mesenteric nodes,Nodi juxtaintestinales,jukstaintestinalni mezenterični limfni čvorovi,paraintestinalni limfni čvorovi,derived
+Middle colic nodes,Nodi colici medii,srednji količni limfni čvorovi,,derived
+Right colic nodes,Nodi colici dextri,desni količni limfni čvorovi,,confirmed
+Left colic nodes,Nodi colici sinistri,levi količni limfni čvorovi,,derived
+Sigmoid nodes,Nodi sigmoidei,sigmoidni limfni čvorovi,,derived
+Subaortic nodes,Nodi subaortici,subaortni limfni čvorovi,subaortalni limfni čvorovi,derived
+Medial common iliac nodes,Nodi iliaci communes mediales,medijalni zajednički ilijačni limfni čvorovi,,derived
+Lateral common iliac nodes,Nodi iliaci communes latérales,lateralni zajednički ilijačni limfni čvorovi,bočni zajednički ilijačni limfni čvorovi,derived
+Intermediate common iliac nodes,Nodi iliaci communes intermedii,srednji zajednički ilijačni limfni čvorovi,intermedijarni zajednički ilijačni limfni čvorovi,derived
+Median sacral nodes,Nodi sacrales mediani,srednji sakralni limfni čvorovi,presakralni limfni čvorovi,derived
+Intermediate external iliac nodes,Nodi iliaci externi intermedii,srednji spoljašnji ilijačni limfni čvorovi,intermedijarni spoljašnji ilijačni limfni čvorovi,derived
+Medial external iliac nodes,Nodi iliaci externi mediales,medijalni spoljašnji ilijačni limfni čvorovi,medijalna grupa spoljašnjih ilijačnih čvorova,derived
+(Medial lacunar node),(Nodus lacunaris medialis),(medijalni lakunarni limfni čvor),,unconfirmed
+(Intermediate lacunar node),(Nodus lacunaris intermedius),(srednji lakunarni limfni čvor),,unconfirmed
+(Lateral lacunar node),(Nodus lacunaris lateralis),(lateralni lakunarni limfni čvor),,unconfirmed
+Obturator nodes,Nodi obturatorii,opturatorni limfni čvorovi,obturatorni limfni čvorovi,confirmed
+Inferior gluteal nodes,Nodi glutei inferiores,donji glutealni limfni čvorovi,donji sedalni limfni čvorovi,unconfirmed
+Superior gluteal nodes,Nodi glutei superiores,gornji glutealni limfni čvorovi,gornji sedalni limfni čvorovi,unconfirmed
+Lateral sacral nodes,Nodi sacrales latérales,lateralni sakralni limfni čvorovi,bočni sakralni limfni čvorovi,derived
+Prevesical nodes,Nodi prevesicales,prevezikalni limfni čvorovi,,derived
+Postvesical nodes,Nodi postvesicales,postvezikalni limfni čvorovi,,derived
+Lateral vesical nodes,Nodi vesicales latérales,lateralni vezikalni limfni čvorovi,bočni mokraćnobešični limfni čvorovi,derived
+Pararectal nodes,Nodi pararectales,pararektalni limfni čvorovi,,confirmed
+Inferior superficial inguinal nodes,Nodi inguinales superficiales inferiores,donji površni ingvinalni limfni čvorovi,donji površni preponski limfni čvorovi,derived
+Superolateral superficial inguinal nodes,Nodi inguinales superficiales superolaterales,gornjolateralni površni ingvinalni limfni čvorovi,gornjolateralni površni preponski limfni čvorovi,derived
+Superomedial superficial inguinal nodes,Nodi inguinales superficiales superomediales,gornjomedijalni površni ingvinalni limfni čvorovi,gornjomedijalni površni preponski limfni čvorovi,derived
+(Proximal deep inguinal node),(Nodus inguinalis profundus proximalis),(proksimalni duboki ingvinalni limfni čvor),(Klokeov / Rozenmilerov čvor),derived
+(Intermediate deep inguinal node),(Nodus inguinalis profundus intermedius),(srednji duboki ingvinalni limfni čvor),(srednji duboki preponski limfni čvor),derived
+Superficial popliteal nodes,Nodi poplitei superficiales,površni zatkoleni limfni čvorovi,površni poplitealni limfni čvorovi,derived
+Deep popliteal nodes,Nodi poplitei profundi,duboki zatkoleni limfni čvorovi,duboki poplitealni limfni čvorovi,derived
+(Anterior tibial node),(Nodus tibialis anterior),(prednji tibijalni limfni čvor),(prednji golenjački limfni čvor),unconfirmed
+(Fibular node),(Nodus fibularis),(fibularni limfni čvor),(lisnjački limfni čvor),unconfirmed
+(Posterior tibial node),(Nodus tibialis posterior),(zadnji tibijalni limfni čvor),(zadnji golenjački limfni čvor),unconfirmed
+Pre-auricular nodes,Nodi preauriculares,preaurikularni limfni čvorovi,predušni limfni čvorovi,derived
+Intraglandular parotid nodes,Nodi parotidei intraglandulares,intraglandularni parotidni limfni čvorovi,unutaržlezdani parotidni limfni čvorovi,derived
+Infra-auricular nodes,Nodi infraauriculares,infraaurikularni limfni čvorovi,podušni limfni čvorovi,derived
+Apical axillary nodes,Nodi axillares apicales,apikalni aksilarni limfni čvorovi,vršni pazušni limfni čvorovi,derived
+Central axillary nodes,Nodi axillares centrales,centralni aksilarni limfni čvorovi,centralni pazušni limfni čvorovi,derived
+Lateral axillary nodes,Nodi axillares latérales nodi humerales,lateralni aksilarni limfni čvorovi,humeralni limfni čvorovi; bočni pazušni limfni čvorovi,derived
+Superficial parotid nodes,Nodi parotidei superficiales,površni parotidni limfni čvorovi,površinske parotidne limfne žlezde,derived
+Submandibular nodes,Nodi submandibulares,podvilični limfni čvorovi,submandibularni limfni čvorovi; podvilične limfne žlezde,derived
+Superior tracheobronchial nodes,Nodi tracheobronchiales superiores,gornji traheobronhijalni limfni čvorovi,,derived
+Superior diaphragmatic nodes,Nodi phrenici superiores,gornji dijafragmalni limfni čvorovi,gornji frenični limfni čvorovi,derived
+Prevertebral nodes,Nodi prevertebrales,prevertebralni limfni čvorovi,pretkičmeni limfni čvorovi,derived
+Prepericardial nodes,Nodi prepericadiaci,preperikardni limfni čvorovi,,derived
+Paratracheal thoracic nodes,Nodi paratracheales thoracis,paratrahealni limfni čvorovi grudnog koša,medijastinalni paratrahealni limfni čvorovi,derived
+Parasternal nodes,Nodi parasternales,parasternalni limfni čvorovi,unutrašnji mamarni limfni čvorovi,derived
+Node of ligamentum arteriosum,,limfni čvor arterijskog ligamenta,limfni čvor Botalovog ligamenta,unconfirmed
+Node of arch of azygos vein,,limfni čvor luka vene azigos,,derived
+Lateral pericardial nodes,Nodi pericardiaci latérales,lateralni perikardni limfni čvorovi,bočni perikardni limfni čvorovi,derived
+Juxta-oesophageal nodes,Nodi juxtaoesophagei,paraezofagealni limfni čvorovi,jukstaezofagealni limfni čvorovi; periezofagealni limfni čvorovi,confirmed
+Intrapulmonary nodes,Nodi intrapulmonales,intrapulmonalni limfni čvorovi,unutarplućni limfni čvorovi,derived
+Intercostal nodes,Nodi intercostales,interkostalni limfni čvorovi,međurebarni limfni čvorovi,derived
+Inferior tracheobronchial nodes,Nodi tracheobronchiales inferiores,donji traheobronhijalni limfni čvorovi,subkarinalni limfni čvorovi,derived
+Brachiocephalic nodes,Nodi brachiocephalici,brahiocefalični limfni čvorovi,,derived
+Tentorium cerebelli,Tentorium cerebelli,šator malog mozga,tentorium cerebelli,confirmed
+Falx cerebri,Falx cerebri,moždani srp,falx cerebri,confirmed
+Spinal dura,Dura spinalis,tvrda moždana opna kičmene moždine,spinalna dura; dura mater spinalis,confirmed
+Choroid plexus,Plexus chorioideus,horoidni pleksus,sudovni splet; plexus choroideus,confirmed
+Temporal pole,Polus temporalis,slepoočni pol,polus temporalis,confirmed
+Occipital pole,Polus occipitalis,potiljačni pol,polus occipitalis,confirmed
+Central sulcus,Sulcus centralis,centralni žleb,centralna brazda; Rolandov žleb; sulcus centralis,confirmed
+Parieto-occipital sulcus,Sulcus parietooccipitalis,parijetookcipitalni žleb,temeno-potiljačni žleb; sulcus parietooccipitalis,confirmed
+Subparietal sulcus,Sulcus subparietalis,subparijetalni žleb,sulcus subparietalis,confirmed
+Cingulate sulcus (Marginal part*),,granični deo pojasnog žleba,granični žleb; sulcus marginalis,derived
+Circular sulcus of insula,Sulcus circularis insulae,kružni žleb ostrva,sulcus circularis insulae,derived
+Collateral sulcus,Sulcus collateralis,kolateralni žleb,sulcus collateralis,confirmed
+Anterior occipital sulcus*,,prednji potiljačni žleb,sulcus occipitalis anterior,derived
+Opercular part of inferior frontal gyrus,Pars opercularis gyri frontalis inferioris,operkularni deo donje čeone vijuge,pars opercularis gyri frontalis inferioris,derived
+Orbital part of  inferior frontal gyrus,Pars orbitalis gyri frontalis inferioris,orbitalni deo donje čeone vijuge,pars orbitalis gyri frontalis inferioris,derived
+Triangular part of inferior frontal gyrus,Pars triangularis gyri frontalis inferioris,trouglasti deo donje čeone vijuge,pars triangularis gyri frontalis inferioris,derived
+Orbital gyri (Frontomarginal gyrus and sulcus*),,frontomarginalna vijuga i žleb,gyrus et sulcus frontomarginalis,derived
+Paracentral gyrus and sulcus*,,paracentralni režnjić i žleb,lobulus et sulcus paracentralis,derived
+Transverse frontopolar gyrus and sulcus*,,poprečne frontopolarne vijuge i žleb,gyri et sulci frontopolares transversi,derived
+Straight gyrus (Gyrus rectus),,prava vijuga,gyrus rectus,confirmed
+Lat_Fis-ant-Vertical,,prednja uzlazna grana bočnog žleba,ramus ascendens sulci lateralis,derived
+Inferior frontal sulcus,Sulcus frontalis inferior,donji čeoni žleb,donja frontalna brazda; sulcus frontalis inferior,derived
+Middle frontal gyrus,Gyrus frontalis medius,srednja čeona vijuga,srednja frontalna vijuga; gyrus frontalis medius,derived
+Orbital gyri,Gyri orbitales,orbitalne vijuge,gyri orbitales,confirmed
+Precentral gyrus,Gyrus precentralis,precentralna vijuga,gyrus precentralis,confirmed
+Superior frontal gyrus,Gyrus frontalis superior,gornja čeona vijuga,gornja frontalna vijuga; gyrus frontalis superior,derived
+Superior frontal sulcus,Sulcus frontalis superior,gornji čeoni žleb,gornja frontalna brazda; sulcus frontalis superior,derived
+Paracentral sulcus,Sulcus paracentralis,paracentralni žleb,sulcus paracentralis,derived
+Orbital sulci (H-shaped orbital sulci*),,orbitalni žlebovi,H-oblik; sulci orbitales,derived
+Orbital sulci (Lateral Orbital sulcus*),,lateralni orbitalni žleb,sulcus orbitalis lateralis,derived
+Olfactory sulcus,Sulcus olfactorius,mirisni žleb,olfaktorni žleb; sulcus olfactorius,derived
+Precentral sulcus (inferior part)*,,donji deo precentralnog žleba,"sulcus precentralis, pars inferior",derived
+Precentral sulcus (Superior part)*,,gornji deo precentralnog žleba,"sulcus precentralis, pars superior",derived
+Angular gyrus,Gyrus angularis,ugaona vijuga,angularna vijuga; gyrus angularis,derived
+Supramarginal gyrus,Gyrus supramarginalis,supramarginalna vijuga,gyrus supramarginalis,derived
+Postcentral gyrus,Gyrus postcentralis,postcentralna vijuga,gyrus postcentralis,derived
+Postcentral sulcus,Sulcus postcentralis,postcentralni žleb,sulcus postcentralis,confirmed
+Precuneus,Precuneus,prekuneus,precuneus,confirmed
+Superior parietal lobule,Lobulus parietalis superior,gornji temeni režnjić,gornji parijetalni režnjić; lobulus parietalis superior,derived
+Intraparietal sulcus,Sulcus intraparietalis,intraparijetalni žleb,sulcus intraparietalis,derived
+Inferior occipital gyrus and sulcus*,,donja potiljačna vijuga i žleb,gyrus et sulcus occipitalis inferior,derived
+Lingual gyrus,Gyrus lingualis,jezična vijuga,lingvalna vijuga; gyrus lingualis,confirmed
+Lateral occipital gyrus (Middle occipital gyrus*),,srednja potiljačna vijuga,lateralna potiljačna vijuga; gyrus occipitalis medius,derived
+Calcarine sulcus,Sulcus calcarinus,kandžasti žleb,kalkarinski žleb; sulcus calcarinus,confirmed
+Cuneus,Cuneus,cuneus,klin; kuneus,confirmed
+Superior occipital gyri,Gyri occipitales superiores,gornje potiljačne vijuge,gyri occipitales superiores,derived
+Lunate sulcus,,polumesečasti žleb,sulcus lunatus,derived
+Transverse occipital sulcus,Sulcus occipitalis transversus,poprečni potiljačni žleb,sulcus occipitalis transversus,derived
+Transverse temporal gyri,Gyri temporales transversi,poprečne slepoočne vijuge,Hešlove vijuge; gyri temporales transversi,derived
+Temporal plane,Planum temporale,slepoočna ravan,planum temporale,unconfirmed
+Superior temporal gyrus (Lateral part),,"gornja slepoočna vijuga, lateralni deo",gornja temporalna vijuga; gyrus temporalis superior,derived
+Lateral occipitotemporal gyrus,Gyrus occipitotemporalis lateralis,lateralna okcipitotemporalna vijuga,fuziformna vijuga; gyrus occipitotemporalis lateralis,derived
+Medial occipitotemporal gyrus (Parahippocampal*),,parahipokampalna vijuga,medijalna okcipitotemporalna vijuga; gyrus parahippocampalis,confirmed
+Inferior temporal sulcus,Sulcus temporalis inferior,donji slepoočni žleb,donja temporalna brazda; sulcus temporalis inferior,derived
+Inferior temporal gyrus,Gyrus temporalis inferior,donja slepoočna vijuga,donja temporalna vijuga; gyrus temporalis inferior,derived
+Middle temporal gyrus,Gyrus temporalis medius,srednja slepoočna vijuga,srednja temporalna vijuga; gyrus temporalis medius,derived
+Superior temporal sulcus,Sulcus temporalis superior,gornji slepoočni žleb,gornja temporalna brazda; sulcus temporalis superior,derived
+Occipitotemporal sulcus (Lateral part*),,"okcipitotemporalni žleb, lateralni deo",sulcus occipitotemporalis,derived
+Insula (Subcentral gyrus and ant. and post. sulci*),,subcentralna vijuga s prednjim i zadnjim subcentralnim žlebom,gyrus subcentralis; sulci subcentrales anterior et posterior,derived
+Cingulate gyrus and sulcus (Middle anterior part),,"pojasna vijuga i žleb, srednje-prednji deo",gyrus et sulcus cinguli,derived
+Cingulate gyrus and sulcus (Middle posterior part),,"pojasna vijuga i žleb, srednje-zadnji deo",gyrus et sulcus cinguli,derived
+Cingulate gyrus and sulcus (Posterior dorsal part),,"pojasna vijuga i žleb, zadnje-gornji deo",gyrus et sulcus cinguli,derived
+Cingulate gyrus (Posteroventral part*),,"pojasna vijuga, zadnje-donji deo","gyrus cinguli, pars posteroventralis",derived
+Hippocampus,Hippocampus,hipokampus,hippocampus,confirmed
+Amygdaloid body,Corpus amygdaloideum,amigdaloidno telo,amigdala; bademasto telo; corpus amygdaloideum,confirmed
+Septal nuclei,Nuclei septales,septalna jedra,nuclei septales,confirmed
+Caudate nucleus,Nucleus caudatus,repato jedro,nucleus caudatus,confirmed
+Putamen,Putamen,putamen,ljuska,confirmed
+Globus pallidus,Globus pallidus,globus pallidus,bledo jedro; palidum,confirmed
+Lentiform nucleus,Nucleus lentiformis,nucleus lentiformis,sočivasto jedro,confirmed
+Corpus callosum,Corpus callosum,žuljevito telo,corpus callosum,confirmed
+Anterior commissure,Commissura anterior,prednja moždana komisura,commissura anterior,confirmed
+Hippocampal commissure,Commissura hippocampi,komisura hipokampusa,commissura hippocampi; komisura forniksa,derived
+Fornix,Fornix,moždani svod,forniks; fornix,confirmed
+Stria terminalis,Stria terminalis,stria terminalis,granična pruga,confirmed
+White matter of telencephalon,Substantia alba telencephali,bela masa velikog mozga,substantia alba telencephali,derived
+Lateral ventricle,Ventriculus lateralis,bočna moždana komora,lateralna komora; ventriculus lateralis,confirmed
+Septum pellucidum,Septum pellucidum,providna pregrada,septum pellucidum,unconfirmed
+Lat_Fis-ant-Horizont,,prednja horizontalna grana bočnog žleba,ramus anterior horizontalis sulci lateralis,derived
+Lat_Fis-post,,zadnja grana bočnog žleba,ramus posterior sulci lateralis,derived
+Posterior transverse collateral sulcus,,zadnji poprečni kolateralni žleb,sulcus collateralis transversus posterior,derived
+Sulcus interm_prim-Jensen,,primarni intermedijarni žleb (Jensenov),sulcus intermedius primus (Jensen),derived
+Habenula,Habenula,habenula,uzdica,derived
+Optic tract,Tractus opticus,optički trakt,vidni trak; tractus opticus,unconfirmed
+Thalamus,Thalamus,talamus,thalamus,confirmed
+Hypothalamus,Hypothalamus,hipotalamus,hypothalamus,confirmed
+Stria medullaris thalami,Stria medullaris thalami,stria medullaris thalami,moždinska pruga talamusa,confirmed
+Posterior commissure,Commissura posterior,zadnja komisura,commissura posterior,confirmed
+Third ventricle,Ventriculus tertius,treća moždana komora,ventriculus tertius,confirmed
+Lateral geniculate body,Corpus geniculatum laterale,spoljašnje kolenasto telo,lateralno genikulatno telo; corpus geniculatum laterale,confirmed
+Medial geniculate body,Corpus geniculatum mediale,unutrašnje kolenasto telo,medijalno genikulatno telo; corpus geniculatum mediale,confirmed
+Mamillary body,Corpus mammillare,bradavičasto telašce,mamilarno telo; corpus mammillare,confirmed
+Optic chiasm,Chiasma opticum,optička raskrsnica,hijazma; chiasma opticum,confirmed
+Base of peduncle,Basis pedunculi,baza moždanog kraka,basis pedunculi,unconfirmed
+Nucleus of oculomotor nerve,Nucleus nervi oculomotorius,jedro okulomotornog živca,jedro živca pokretača oka; nucleus nervi oculomotorii,derived
+Accessory nucleus of oculomotor nerve,Nucleus accessorius nervi oculomotorii,pomoćno jedro okulomotornog živca,Edinger-Westphalovo jedro; nucleus accessorius nervi oculomotorii,derived
+Red nucleus,Nucleus ruber,crveno jedro,nucleus ruber,derived
+Aqueduct of midbrain,Aquaeductus mesencephali,Silvijev akvadukt,moždani akvadukt; aqueductus mesencephali,confirmed
+Superior colliculus,Colliculus superior,gornja kvržica srednjeg mozga,gornji kolikulus; colliculus superior,confirmed
+Inferior colliculus,Colliculus inferior,donja kvržica srednjeg mozga,donji kolikulus; colliculus inferior,confirmed
+Midbrain,Mesencephalon,srednji mozak,mesencephalon,confirmed
+Interpeduncular fossa,Fossa interpeduncularis,interpedunkularna jama,međukračna jama; fossa interpeduncularis,unconfirmed
+Vestibular nuclei,Nuclei vestibulares,vestibularna jedra,nuclei vestibulares,confirmed
+Nucleus of abducens nerve,Nucleus nervi abducentis,jedro živca odvodioca,jedro abducensa; nucleus nervi abducentis,derived
+Motor nucleus of facial nerve,Nucleus nervi facialis,motorno jedro facijalnog živca,motorno jedro živca lica; nucleus nervi facialis,confirmed
+Superior salivatory nucleus,Nucleus salivatorius superior,nucleus salivatorius superior,gornje pljuvačno jedro,confirmed
+Pons,Pons,moždani most,Varolijev most; pons,confirmed
+Fourth ventricle,Ventriculus quartus,četvrta moždana komora,ventriculus quartus,confirmed
+Anterior cochlear nucleus,Nucleus cochlearis anterior,prednje kohlearno jedro,nucleus cochlearis anterior,derived
+Medulla oblongata,Medulla oblongata,produžena moždina,medulla oblongata,confirmed
+Pyramid of medulla oblongata,Pyramis medullae oblongatae,piramida produžene moždine,pyramis medullae oblongatae,confirmed
+Olive,Oliva,maslina,oliva,derived
+Nucleus of accessory nerve,Nucleus nervi accessorii,jedro pomoćnog živca,nucleus nervi accessorii,derived
+Central canal',,centralni kanal kičmene moždine,canalis centralis,confirmed
+Olfactory nerve (I),Nervus olfactorius (I),mirisni živci (I),olfaktorni živci; nervi olfactorii,confirmed
+Optic nerve (II),Nervus opticus (II),vidni živac (II),optički živac; nervus opticus,confirmed
+Oculomotor nerve (III),Nervus oculomotorius (III),živac pokretač oka (III),okulomotorni živac; nervus oculomotorius,confirmed
+Sensory root of trigeminal nerve,Radix sensoria nervi trigemini,senzitivni koren trigeminalnog živca,senzorni koren; radix sensoria nervi trigemini,confirmed
+Trigeminal nerve (V),Nervus trigeminus (V),trograni živac (V),trigeminalni živac; trigeminus; nervus trigeminus,confirmed
+Inferior alveolar nerve,Nervus alveolaris inferior,donji zubni živac,donji alveolarni živac; nervus alveolaris inferior,confirmed
+Mental nerve,Nervus mentalis,bradni živac,nervus mentalis,unconfirmed
+Nerve to mylohyoid muscle,Nervus mylohyoideus,živac milohioidnog mišića,milohioidni živac; nervus mylohyoideus,unconfirmed
+Buccal nerve,Nervus buccalis,obrazni živac,bukalni živac; nervus buccalis,confirmed
+Posterior division of mandibular nerve,Divisio posterior nervi mandibularis,zadnja završna grana donjoviličnog živca,divisio posterior nervi mandibularis,confirmed
+Anterior division of mandibular nerve,Divisio anterior nervi mandibularis,prednja završna grana donjoviličnog živca,divisio anterior nervi mandibularis,confirmed
+Lingual nerve,Nervus lingualis,jezični živac,nervus lingualis,confirmed
+Maxillary nerve,Nervus maxillaris,gornjovilični živac,maksilarni živac; nervus maxillaris,confirmed
+Ophthalmic nerve,Nervus ophthalmicus,oftalmični živac,oftalmikus; nervus ophthalmicus,confirmed
+Meningeal branch of maxillary nerve,Ramus meningeus nervi maxillaris,moždanična grana gornjoviličnog živca,ramus meningeus nervi maxillaris,derived
+Motor root of trigeminal nerve,Radix motoria nervi trigemini,motorni koren trigeminalnog živca,motorni koren trogranog živca; radix motoria nervi trigemini,confirmed
+Chorda tympani,Chorda tympani,bubna vrpca,chorda tympani,confirmed
+Facial nerve (VII),Nervus facialis (VII),živac lica (VII),facijalni živac; nervus facialis,confirmed
+Vestibular nerve,Nervus vestibularis,tremni živac,vestibularni živac; nervus vestibularis,confirmed
+Cochlear nerve,Nervus cochlearis,pužni živac,pužni koren; kohlearni živac; nervus cochlearis,confirmed
+Vestibulocochlear nerve (VIII),Nervus vestibulocochlearis (VIII),tremno-pužni živac (VIII),vestibulokohlearni živac; nervus vestibulocochlearis,confirmed
+Glossopharyngeal nerve (IX),Nervus glossopharyngeus (IX),jezično-ždrelni živac (IX),glosofaringealni živac; nervus glossopharyngeus,confirmed
+Vagus nerve (X),Nervus vagus (X),živac lutalac (X),vagus; nervus vagus,confirmed
+Accessory nerve (XI),Nervus accessorius (XI),pomoćni živac (XI),akcesorni živac; nervus accessorius,confirmed
+Hypoglossal nerve (XII),Nervus hypoglossus (XII),podjezični živac (XII),hipoglosni živac; nervus hypoglossus,confirmed
+Abducens nerve (VI),Nervus abducens (VI),živac odvodilac (VI),abducens; nervus abducens,confirmed
+Trochlear nerve (IV),Nervus trochlearis (IV),trohlearni živac (IV),nervus trochlearis,confirmed
+Superior trunk of brachial plexus,Truncus superior plexus brachialis,gornje stablo brahijalnog pleksusa,truncus superior plexus brachialis,derived
+Posterior division of superior trunk of brachial plexus,Divisio posterior trunci superioris plexus brachialis,zadnja grana gornjeg stabla brahijalnog pleksusa,divisio posterior trunci superioris,derived
+Anterior division of superior trunk of brachial plexus,Divisio anterior trunci superioris plexus brachialis,prednja grana gornjeg stabla brahijalnog pleksusa,divisio anterior trunci superioris,derived
+Middle trunk of brachial plexus,Truncus medius plexus brachialis,srednje stablo brahijalnog pleksusa,truncus medius plexus brachialis,derived
+Anterior division of middle trunk of brachial plexus,Divisio anterior trunci medii plexus brachialis,prednja grana srednjeg stabla brahijalnog pleksusa,divisio anterior trunci medii,derived
+Posterior division of middle trunk of brachial plexus,Divisio posterior trunci medii plexus brachialis,zadnja grana srednjeg stabla brahijalnog pleksusa,divisio posterior trunci medii,derived
+Inferior trunk of brachial plexus,Truncus inferior plexus brachialis,donje stablo brahijalnog pleksusa,truncus inferior plexus brachialis,derived
+Anterior division of inferior trunk of brachial plexus,Divisio anterior trunci inferioris plexus brachialis,prednja grana donjeg stabla brahijalnog pleksusa,divisio anterior trunci inferioris,derived
+Posterior division of inferior trunk of brachial plexus,Divisio posterior trunci inferioris plexus brachialis,zadnja grana donjeg stabla brahijalnog pleksusa,divisio posterior trunci inferioris,derived
+Roots of brachial plexus,Radices plexus brachialis,korenovi brahijalnog pleksusa,radices plexus brachialis,confirmed
+Dorsal scapular nerve,Nervus dorsalis scapulae,leđni živac lopatice,dorzalni skapularni nerv; nervus dorsalis scapulae,unconfirmed
+Long thoracic nerve,Nervus thoracicus longus,dugi grudni živac,nervus thoracicus longus,unconfirmed
+Suprascapular nerve,Nervus suprascapularis,nadlopatični živac,supraskapularni nerv; nervus suprascapularis,unconfirmed
+Subclavian nerve,Nervus subclavius,potključni živac,nervus subclavius,unconfirmed
+Axillary nerve,Nervus axillaris,pazušni živac,aksilarni nerv; nervus axillaris,confirmed
+Posterior cord of brachial plexus,Fasciculus posterior plexus brachialis,zadnji snop brahijalnog pleksusa,zadnji fascikulus; fasciculus posterior plexus brachialis,confirmed
+Lateral pectoral nerve,Nervus pectoralis lateralis,spoljašnji grudni živac,lateralni pektoralni nerv; nervus pectoralis lateralis,unconfirmed
+Musculocutaneous nerve,Nervus musculocutaneus,mišićno-kožni živac,muskulokutaneus; nervus musculocutaneus,derived
+Lateral antebrachial cutaneous nerve,Nervus cutaneus lateralis antebrachii,spoljašnji kožni živac podlakta,nervus cutaneus antebrachii lateralis,derived
+Deep branch of radial nerve,Ramus profundus nervi radialis,duboka grana žbičnog živca,ramus profundus nervi radialis,confirmed
+Posterior interosseous nerve of forearm,Nervus interosseus posterior antebrachii,zadnji međukoštani živac,nervus interosseus posterior,confirmed
+Superficial branch of radial nerve,Ramus superficialis nervi radialis,površna grana žbičnog živca,ramus superficialis nervi radialis,confirmed
+Dorsal digital branches of radial nerve,Rami digitales dorsales nervi radialis,dorzalne prstne grane žbičnog živca,rami digitales dorsales nervi radialis,unconfirmed
+Posterior antebrachial cutaneous nerve,Nervus cutaneus posterior antebrachii,zadnji kožni živac podlakta,nervus cutaneus antebrachii posterior,confirmed
+Radial nerve,Nervus radialis,žbični živac,radijalni živac; radijalis; nervus radialis,confirmed
+Inferior lateral brachial cutaneous nerve,Nervus cutaneus lateralis inferior brachii,donji spoljašnji kožni živac nadlakta,nervus cutaneus brachii lateralis inferior,confirmed
+Muscular branches of radial nerve,Rami musculares nervi radialis,mišićne grane žbičnog živca,rami musculares nervi radialis,confirmed
+Superior lateral brachial cutaneous nerve,Nervus cutaneus lateralis posterioris femoris,gornji spoljašnji kožni živac nadlakta,nervus cutaneus brachii lateralis superior,derived
+Muscular branches of axillary nerve,Rami musculares nervi axillaris,mišićne grane pazušnog živca,rami musculares nervi axillaris,derived
+Anterior branch of medial antebrachial cutaneous nerve,Ramus anterior nervi cutanei medialis antebrachii,prednja grana unutrašnjeg kožnog živca podlakta,ramus anterior nervi cutanei antebrachii medialis,derived
+Posterior branch of medial antebrachial cutaneous nerve,Ramus posterior nervi cutanei medialis antebrachii,zadnja grana unutrašnjeg kožnog živca podlakta,ramus posterior nervi cutanei antebrachii medialis,derived
+Medial antebrachial cutaneous nerve,Nervus cutaneus medialis antebrachii,unutrašnji kožni živac podlakta,nervus cutaneus antebrachii medialis,derived
+Dorsal digital branches of ulnar nerve,Rami digitales dorsales nervi ulnaris,dorzalne prstne grane lakatnog živca,rami digitales dorsales nervi ulnaris,unconfirmed
+Dorsal branch of ulnar nerve,Ramus dorsalis nervi ulnaris,zadnja kožna grana lakatnog živca,dorzalna grana lakatnog živca; ramus dorsalis nervi ulnaris,confirmed
+Proper palmar digital branches of ulnar nerve,Rami digitales palmares proprii nervi ulnaris,sopstvene dlanske prstne grane lakatnog živca,rami digitales palmares proprii nervi ulnaris,unconfirmed
+Common palmar digital branches of ulnar nerve,Rami digitales palmares communes nervi ulnaris,zajedničke dlanske prstne grane lakatnog živca,rami digitales palmares communes nervi ulnaris,unconfirmed
+Superficial branch of ulnar nerve,Ramus superficialis nervi ulnaris,površna grana lakatnog živca,ramus superficialis nervi ulnaris,derived
+Palmar branch of ulnar nerve,Ramus palmaris nervi ulnaris,dlanska grana lakatnog živca,ramus palmaris nervi ulnaris,unconfirmed
+Deep branch of ulnar nerve,Ramus profundus nervi ulnaris,duboka grana lakatnog živca,ramus profundus nervi ulnaris,derived
+Muscular branches of ulnar nerve,Rami musculares nervi ulnaris,mišićne grane lakatnog živca,rami musculares nervi ulnaris,derived
+Ulnar nerve,Nervus ulnaris,lakatni živac,ulnarni nerv; nervus ulnaris,confirmed
+Medial brachial cutaneous nerve,Nervus cutaneus medialis brachii,unutrašnji kožni živac nadlakta,nervus cutaneus brachii medialis,derived
+Proper palmar digital branches of median nerve,Rami digitales palmares proprii nervi mediani,sopstvene dlanske prstne grane središnjeg živca,rami digitales palmares proprii nervi mediani,unconfirmed
+Common palmar digital branches of median nerve,Rami digitales palmares communes nervi mediani,zajedničke dlanske prstne grane središnjeg živca,rami digitales palmares communes nervi mediani,unconfirmed
+(Communicating branch of median nerve with ulnar nerve),(Ramus communicans ulnaris nervi mediani),spojnička grana središnjeg živca sa lakatnim živcem,ramus communicans ulnaris nervi mediani,derived
+Median nerve,Nervus medianus,središnji živac,medijalni nerv; medijanus; nervus medianus,confirmed
+Anterior interosseous nerve of forearm,Nervus interosseus anterior antebrachii,prednji međukoštani živac podlakta,nervus interosseus anterior antebrachii,derived
+Palmar branch of median nerve,Ramus palmaris nervi mediani,dlanska grana središnjeg živca,ramus palmaris nervi mediani,unconfirmed
+Muscular branches of median nerve,Rami musculares nervi mediani,mišićne grane središnjeg živca,rami musculares nervi mediani,derived
+Intercostal nerves,Nervi intercostales,međurebarni živci,interkostalni nervi; nervi intercostales,confirmed
+Iliohypogastric nerve,Nervus iliohypogastricus,iliohipogastrični nerv,iliohipogastrični živac; nervus iliohypogastricus,confirmed
+Ilio-inguinal nerve,Nervus ilioinguinalis,ilioingvinalni nerv,ilioingvinalni živac; nervus ilioinguinalis,confirmed
+Infrapatellar branch of saphenous nerve,Ramus infrapatellaris nervi sapheni,infrapatelarna grana safenusnog živca,ramus infrapatellaris nervi sapheni,derived
+Saphenous nerve,Nervus saphenus,safenusni živac,safenus; nervus saphenus,derived
+Medial crural cutaneous branches of saphenous nerve,Rami cutanei mediales cruris nervi sapheni,unutrašnje kožne grane potkolenice safenusnog živca,rami cutanei cruris mediales nervi sapheni,derived
+Sural nerve,Nervus suralis,suralni živac,živac lista; nervus suralis,confirmed
+Sural communicating branch of common fibular nerve,Ramus communicans suralis nervi fibularis communis,suralna spojnička grana zajedničkog lišnjačkog živca,ramus communicans fibularis,derived
+Medial sural cutaneous nerve,Nervus cutaneus medialis surae,unutrašnji kožni živac lista,nervus cutaneus surae medialis,derived
+Anterior cutaneous branches of femoral nerve,Rami cutanei anteriores nervi femoralis,prednje kožne grane butnog živca,rami cutanei anteriores nervi femoralis,derived
+Femoral nerve,Nervus femoralis,butni živac,femoralni nerv; nervus femoralis,confirmed
+Lateral femoral cutaneous nerve,Nervus cutaneus lateralis femoris,spoljašnji kožni nerv butine,spoljašnji kožni živac buta; nervus cutaneus femoris lateralis,confirmed
+Obturator nerve,Nervus obturatorius,zaporni živac,zaporni nerv; nervus obturatorius,confirmed
+Posterior branch of obturator nerve,Ramus posterior nervi obturatorii,zadnja grana zapornog živca,ramus posterior nervi obturatorii,confirmed
+Anterior branch of obturator nerve,Ramus anterior nervi obturatorii,prednja grana zapornog živca,ramus anterior nervi obturatorii,confirmed
+Genitofemoral nerve,Nervus genitofemoralis,genitofemoralni nerv,genitofemoralni živac; nervus genitofemoralis,confirmed
+Femoral branch of genitofemoral nerve,Ramus femoralis nervi genitofemoralis,femoralna grana genitofemoralnog nerva,lumboingvinalna grana; ramus femoralis nervi genitofemoralis,confirmed
+Genital branch of genitofemoral nerve,Ramus genitalis nervi genitofemoralis,genitalna grana genitofemoralnog nerva,ramus genitalis nervi genitofemoralis,confirmed
+Dorsal digital branches of superficial fibular nerve,Rami digitales dorsales nervi fibularis superficialis,dorzalne prstne grane površnog lišnjačkog živca,rami digitales dorsales nervi fibularis superficialis,unconfirmed
+Superficial fibular nerve,Nervus fibularis superficialis,površni lišnjački živac,površni fibularni nerv; nervus fibularis superficialis,derived
+Medial dorsal cutaneous nerve of foot,Nervus cutaneus medialis dorsalis pedis,unutrašnji dorzalni kožni živac stopala,nervus cutaneus dorsalis medialis,unconfirmed
+Intermediate dorsal cutaneous nerve of foot,Nervus cutaneus intermedius dorsalis pedis,srednji dorzalni kožni živac stopala,nervus cutaneus dorsalis intermedius,unconfirmed
+Dorsal digital branches of deep fibular nerve,Rami digitales dorsales nervi fibularis profundi,dorzalne prstne grane dubokog lišnjačkog živca,rami digitales dorsales nervi fibularis profundi,unconfirmed
+Muscular branches of deep fibular nerve,Rami musculares nervi fibularis profundi,mišićne grane dubokog lišnjačkog živca,rami musculares nervi fibularis profundi,derived
+Deep fibular nerve,Nervus fibularis profundus,duboki lišnjački živac,duboki fibularni nerv; nervus fibularis profundus,derived
+Sciatic nerve,Nervus ischiadicus,veliki sedalni živac,išijadični živac; išijadikus; nervus ischiadicus,confirmed
+Tibial nerve,Nervus tibialis,golenjački živac,tibijalni nerv; nervus tibialis,confirmed
+Proper plantar digital branches of medial plantar nerve,Rami digitales plantares proprii nervi plantaris medialis,sopstvene tabanske prstne grane unutrašnjeg tabanskog živca,rami digitales plantares proprii nervi plantaris medialis,unconfirmed
+Common plantar digital branches of lateral plantar nerve,Rami digitales plantares communes nervi plantaris lateralis,zajedničke tabanske prstne grane spoljašnjeg tabanskog živca,rami digitales plantares communes nervi plantaris lateralis,unconfirmed
+Lateral plantar nerve,Nervus plantaris lateralis,spoljašnji tabanski živac,lateralni plantarni nerv; nervus plantaris lateralis,unconfirmed
+Medial plantar nerve,Nervus plantaris medialis,unutrašnji tabanski živac,medijalni plantarni nerv; nervus plantaris medialis,unconfirmed
+Common fibular nerve,Nervus fibularis communis,zajednički lišnjački živac,zajednički fibularni nerv; zajednički peronealni živac; nervus fibularis communis,confirmed
+Proper plantar digital branches of lateral plantar nerve,Rami digitales plantares proprii nervi plantaris lateralis,sopstvene tabanske prstne grane spoljašnjeg tabanskog živca,rami digitales plantares proprii nervi plantaris lateralis,unconfirmed
+Common plantar digital branches of medial plantar nerve,Rami digitales plantares communes nervi plantaris medialis,zajedničke tabanske prstne grane unutrašnjeg tabanskog živca,rami digitales plantares communes nervi plantaris medialis,unconfirmed
+Sympathetic nerves,Nervi sympathici,simpatički živci,nervi sympathici,derived
+Ganglia of sympathetic trunk,Ganglia trunci sympathici,ganglije simpatičkog stabla,ganglia trunci sympathici,derived
+Sympathetic trunk,Truncus sympathicus,simpatičko stablo,truncus sympathicus,confirmed
+Ciliary body-curve,,cilijarno telo,zrakasto telo; corpus ciliare,confirmed
+Lacrimal gland,Glandula lacrimalis,suzna žlezda,glandula lacrimalis,confirmed
+Ampulla of lacrimal canaliculus,Ampulla canaliculi lacrimalis,ampula suznog kanalića,ampulla canaliculi lacrimalis,confirmed
+Lacrimal canaliculus,Canaliculus lacrimalis,suzni kanalić,kanalikul; canaliculus lacrimalis,confirmed
+Lacrimal sac,Saccus lacrimalis,suzna kesa,suzna kesica; saccus lacrimalis,confirmed
+Nasolacrimal duct,Ductus nasolacrimalis,suzno-nosni kanal,nosno-suzni kanal; lakrimo-nazalni kanal; ductus nasolacrimalis,confirmed
+Suspensory ligament of eyeball,Ligamentum suspensorium bulbi,viseća veza očne jabučice,Lokvudova veza; ligamentum suspensorium bulbi,unconfirmed
+Tympanic membrane,Membrana tympanica,bubna opna,bubnica; membrana tympanica,confirmed
+Vestibule,Vestibulum,predvorje,trem; vestibulum,confirmed
+Cochlea,Cochlea,puž,pužnica; kohlea; cochlea,confirmed
+Cauda equina,Cauda equina,konjski rep,cauda equina,confirmed
+Auditory tube,Tuba auditiva,slušna truba,Eustahijeva truba; tuba auditiva,unconfirmed
+Wing of central lobule,Ala lobuli centralis,krilo centralnog režnjića,ala lobuli centralis,derived
+Uvula of vermis,Uvula vermis,uvula vermisa,resica vermisa; uvula vermis,unconfirmed
+Tuber of vermis,Tuber vermis,kvrga vermisa,tuber vermis,unconfirmed
+Tonsil of cerebellum,Tonsilla cerebelli,krajnik malog mozga,tonzila malog mozga; tonsilla cerebelli,unconfirmed
+Superior semilunar lobule,Lobulus semilunaris superior,gornji polumesečasti režnjić,lobulus semilunaris superior,derived
+Superior cerebellar peduncle,Pedunculus cerebellaris superior,gornji cerebelarni pedunkul,gornji krak malog mozga; pedunculus cerebellaris superior,confirmed
+Pyramis of vermis,Pyramis vermis,piramida vermisa,pyramis vermis,derived
+Posterior quadrangular lobule,Lobulus quadrangularis posterior,zadnji četvorougaoni režnjić,lobulus quadrangularis posterior,derived
+Peduncle of flocculus,Pedunculus flocculi,drška flokulusa,pedunculus flocculi,unconfirmed
+Nodule of vermis,Nodulus vermis,čvorić vermisa,nodulus,unconfirmed
+Lingula of cerebellum,Lingula cerebelli,jezičak malog mozga,lingula cerebelli,unconfirmed
+Inferior semilunar lobule,Lobulus semilunaris inferior,donji polumesečasti režnjić,lobulus semilunaris inferior,derived
+Gracile lobule,Lobulus gracilis,tanki režnjić,lobulus gracilis,derived
+Folium of vermis,Folium vermis,list vermisa,folium vermis,unconfirmed
+Flocculus,Flocculus,flokulus,pahuljica; flocculus,unconfirmed
+Declive,Declive,nagib vermisa,declive,unconfirmed
+Culmen,Culmen,vrh vermisa,culmen,unconfirmed
+Central lobule,Lobulus centralis vermis,centralni režnjić vermisa,lobulus centralis,derived
+Biventral lobule,Lobulus biventer,dvotrbušni režnjić,lobulus biventer,derived
+Anterior quadrangular lobule,Lobulus quadrangularis anterior,prednji četvorougaoni režnjić,lobulus quadrangularis anterior,derived
+Zonular fibres,Fibrae zonulares,vlakna cilijarne zonule,zonularna vlakna; Cinova zonula; fibrae zonulares,derived
+Vitreous body,Corpus vitreum,staklasto telo,corpus vitreum,confirmed
+Retina,Retina,mrežnjača,retina,confirmed
+Sclera,Sclera,beonjača,sclera,confirmed
+Posterior segment of eyeball,Segmentum posterius bulbi oculi,zadnji segment oka,zadnji segment očne jabučice; segmentum posterius bulbi,derived
+Meridians of eyeball,Meridiani bulbi oculi,meridijani očne jabučice,meridiani bulbi oculi,derived
+Lens,Lens,sočivo,očno sočivo; lens,confirmed
+Iris,Iris,dužica,šarenica; iris,confirmed
+Internal axis of eyeball,Axis internus bulbi oculi,unutrašnja osovina očne jabučice,axis internus bulbi oculi,derived
+External axis of eyeball,Axis externus bulbi oculi,spoljašnja osovina očne jabučice,axis externus bulbi oculi,derived
+Equator of eyeball,Aequator bulbi oculi,ekvator očne jabučice,aequator bulbi oculi,confirmed
+Cornea,Cornea,rožnjača,cornea,confirmed
+Anterior segment of eyeball,Segmentum anterius bulbi oculi,prednji segment oka,prednji segment očne jabučice; segmentum anterius bulbi,confirmed
+Anterior chamber of eyeball,Camera anterior bulbi oculi,prednja očna komora,camera anterior bulbi,confirmed
+Nucleus of trochlear nerve,Nucleus nervi trochlearis,jedro trohlearnog živca,nucleus nervi trochlearis,derived
+Posterior cochlear nucleus,Nucleus cochlearis posterior,zadnje kohlearno jedro,nucleus cochlearis posterior,derived
+Inferior salivatory nucleus,Nucleus salivatorius inferior,nucleus salivatorius inferior,donje pljuvačno jedro,confirmed
+Posterior nucleus of vagus nerve,Nucleus posterior nervi vagi,zadnje jedro živca lutaoca,dorzalno jedro vagusa; nucleus dorsalis nervi vagi,derived
+Nucleus of hypoglossal nerve,Nucleus nervi hypoglossi,jedro podjezičnog živca,nucleus nervi hypoglossi,derived
+Nucleus of solitary tract,Nucleus tractus solitarii,nucleus tractus solitarii,jedro usamljenog puta,confirmed
+Nucleus ambiguus,Nucleus ambiguus,nucleus ambiguus,dvojno jedro,confirmed
+White matter of spinal cord,Substantia alba medullae spinalis,bela masa kičmene moždine,substantia alba medullae spinalis,confirmed
+Gracile fasciculus,Fasciculus gracilis,Golov snop,tanki snop; fasciculus gracilis,derived
+Cuneate fasciculus,Fasciculus cuneatus,Burdahov snop,klinasti snop; fasciculus cuneatus,derived
+Medial vestibulospinal tract,Tractus vestibulospinalis medialis,medijalni vestibulospinalni put,tractus vestibulospinalis medialis,derived
+Intermediomedial nucleus,Nucleus intermediomedialis,intermediomedijalno jedro,nucleus intermediomedialis,derived
+Nucleus proprius,Nucleus proprius,nucleus proprius,sopstveno jedro zadnjeg roga,confirmed
+Intermediolateral nucleus,Nucleus intermediolateralis,intermediolateralno jedro,nucleus intermediolateralis,derived
+Spinal reticular process,Processus reticularis spinalis,retikularni nastavak kičmene moždine,processus reticularis,unconfirmed
+Lateral corticospinal tract,Tractus corticospinalis lateralis,lateralni kortikospinalni put,tractus corticospinalis lateralis; bočni piramidni put,confirmed
+Rubrospinal tract,Tractus rubrospinalis,rubrospinalni put,tractus rubrospinalis,confirmed
+Lateral reticulospinal tract,Tractus reticulospinalis lateralis,lateralni retikulospinalni put,tractus reticulospinalis lateralis (medullaris),derived
+Lateral vestibulospinal tract,Tractus vestibulospinalis lateralis,lateralni vestibulospinalni put,tractus vestibulospinalis lateralis,derived
+Medial reticulospinal tract,Tractus reticulospinalis medialis tractus,medijalni retikulospinalni put,tractus reticulospinalis medialis (pontinus),derived
+Anterior corticospinal tract,Tractus corticospinalis anterior,prednji kortikospinalni put,tractus corticospinalis anterior; prednji piramidni put,confirmed
+Anterior spinothalamic tract,Tractus spinothalamicus anterior,prednji spinotalamički put,tractus spinothalamicus anterior,confirmed
+Lateral spinothalamic tract,Tractus spinothalamicus lateralis,lateralni spinotalamički put,tractus spinothalamicus lateralis,derived
+Posterolateral tract,Fasciculus posterolateralis,Lisauerov put,dorzolateralni put; tractus posterolateralis,derived
+Posterior spinocerebellar tract,Tractus spinocerebellaris posterior,zadnji spinocerebelarni put,dorzalni spinocerebelarni put; Flechsigov put; tractus spinocerebellaris posterior,confirmed
+Anterior spinocerebellar tract,Tractus spinocerebellaris anterior,prednji spinocerebelarni put,Gowersov put; tractus spinocerebellaris anterior,derived
+Tectospinal tract,Tractus tectospinalis,tektospinalni put,tractus tectospinalis,derived
+Lateral intermediate substance,Substantia intermedia lateralis,lateralna intermedijarna zona,substantia intermedia lateralis,derived
+Posterior fasciculus proprius,Fasciculus proprius posterior,zadnji sopstveni snop,fasciculus proprius posterior (dorsalis),unconfirmed
+Lateral fasciculus proprius,Fasciculus proprius lateralis,lateralni sopstveni snop,fasciculus proprius lateralis,unconfirmed
+Posterior horn of spinal cord,Cornu posterius medullae spinalis,zadnji rog kičmene moždine,cornu posterius medullae spinalis; dorzalni rog,confirmed
+Anterior fasciculus proprius,Fasciculus proprius anterior,prednji sopstveni snop,fasciculus proprius anterior (ventralis),unconfirmed
+Anterior horn of spinal cord,Cornu anterius medullae spinalis,prednji rog kičmene moždine,cornu anterius medullae spinalis; ventralni rog,confirmed
+Spinotectal tract,Tractus spinotectalis,spinotektalni put,tractus spinotectalis,derived
+Spinal ganglion,Ganglion spinale,spinalni ganglion,kičmeni živčani čvor; ganglion spinale,confirmed
+Posterior root of spinal nerve,Radix posterior nervi spinalis,zadnji koren kičmenog živca,zadnji spinalni koren; radix posterior,confirmed
+Anterior root of spinal nerve,Radix anterior nervi spinalis,prednji koren kičmenog živca,prednji spinalni koren; radix anterior,confirmed
+Medial pectoral nerve,Nervus pectoralis medialis,unutrašnji grudni živac,medijalni pektoralni nerv; nervus pectoralis medialis,unconfirmed
+Superior subscapular nerve,Nervus subscapularis superior,gornji podlopatični živac,nervus subscapularis superior,confirmed
+Inferior subscapular nerve,Nervus subscapularis inferior,donji podlopatični živac,nervus subscapularis inferior,confirmed
+Thoracodorsal nerve,Nervus thoracodorsalis,grudno-leđni živac,torakodorzalni nerv; nervus thoracodorsalis,confirmed
+Superior gluteal nerve,Nervus gluteus superior,gornji glutealni živac,gornji sedalni živac; nervus gluteus superior,derived
+Nerve to piriformis muscle,Nervus musculi piriformis,živac kruškolikog mišića,nervus musculi piriformis,unconfirmed
+Nerve to quadratus femoris muscle,Nervus musculi quadrati femoris,živac četvorouglog mišića buta,nervus musculi quadrati femoris,unconfirmed
+Posterior femoral cutaneous nerve,Nervus cutaneus posterior femoris,zadnji kožni živac butine,nervus cutaneus femoris posterior,derived
+Anterior root of posterior femoral cutaneous nerve,Radix anterior nervi cutanei femoris,prednji koren zadnjeg kožnog živca butine,radix anterior nervi cutanei femoris posterioris,derived
+Posterior root of posterior femoral cutaneous nerve,Radix posterior nervi cutanei posterioris femoris,zadnji koren zadnjeg kožnog živca butine,radix posterior nervi cutanei femoris posterioris,derived
+Pudendal nerve,Nervus pudendalis,stidni živac,pudendalni živac; nervus pudendus,derived
+Uvula of palate,Uvula palatina,nepčana resica,resica; uvula,confirmed
+Gingiva,Gingiva,desni,gingiva,confirmed
+Parotid gland,Glandula parotidea,doušna žlezda,parotidna žlezda; zaušna žlezda,confirmed
+(Accessory parotid gland),(Glandula parotidea accessoria),(pomoćna doušna žlezda),akcesorna parotidna žlezda,derived
+Parotid duct,Ductus parotideus,parotidni kanal,Stenonov kanal; doušni kanal,confirmed
+Sublingual gland,Glandula sublingualis,podjezična žlezda,podjezična pljuvačna žlezda,confirmed
+Submandibular gland,Glandula submandibularis,podvilična žlezda,podvilična pljuvačna žlezda; submandibularna žlezda,confirmed
+Submandibular duct,Ductus submandibularis,podvilični kanal,Vartonov kanal,confirmed
+Tongue,Lingua,jezik,lingua,confirmed
+Oesophagus,Oesophagus,jednjak,ezofagus,confirmed
+Stomach,Gaster,želudac,gaster; ventrikulus,confirmed
+Duodenum,Duodenum,dvanaestopalačno crevo,duodenum,confirmed
+Jejunum,Jejunum,prazno crevo,jejunum; tašto crevo,confirmed
+Vermiform appendix,Appendix vermiformis,crvuljak,crvoliki nastavak; crvoliki apendiks; apendiks,confirmed
+Free taenia,Taenia libera,slobodna tenija,taenia libera; slobodna traka debelog creva,derived
+Mesocolic taenia,Taenia mesocolica,mezokolična tenija,taenia mesocolica; mezokolična traka,derived
+Omental taenia,Taenia omentalis,omentalna tenija,taenia omentalis; omentalna traka,derived
+Sigmoid colon,Colon sigmoideum,sigmoidni kolon,sigmoidni deo debelog creva; sigma,confirmed
+Ascending colon,Colon ascendens,ushodni kolon,ushodni deo debelog creva; uzlazno debelo crevo,confirmed
+Descending colon,Colon descendens,nishodni kolon,nishodni deo debelog creva; silazno debelo crevo,confirmed
+Transverse colon,Colon transversum,poprečni kolon,poprečni deo debelog creva,confirmed
+Left posterior lateral segment of liver (II),Segmentum posterius laterale sinistrum hepatis (II),levi posterolateralni segment jetre (II),segment II; levi zadnji lateralni segment,confirmed
+Left anterior lateral segment of liver (III),Segmentum anterius laterale sinistrum hepatis (III),levi anterolateralni segment jetre (III),segment III; levi prednji lateralni segment,confirmed
+Left medial segment of liver (IV),Segmentum mediale sinistrum hepatis (IV),levi medijalni segment jetre (IV),segment IV; kvadratni (četvrtasti) režanj = IVb,confirmed
+Anterior medial segment of liver (V),Segmentum anterius mediale dextrum hepatis (V),desni anteroinferiorni segment jetre (V),segment V; desni prednji medijalni segment (doslovno po lat.),confirmed
+Anterior lateral segment of liver (VI),Segmentum anterius laterale dextrum hepatis (VI),desni posteroinferiorni segment jetre (VI),segment VI; desni prednji lateralni segment (doslovno po lat.),confirmed
+Posterior lateral segment of liver (VII),Segmentum posterius laterale dextrum hepatis (VII),desni posterosuperiorni segment jetre (VII),segment VII; desni zadnji lateralni segment (doslovno po lat.),confirmed
+Posterior segment of liver (I),Segmentum posterius hepatis (I),repati režanj (segment I),segment I; kaudatni režanj; zadnji segment jetre (doslovno po lat.),confirmed
+Posterior medial segment of liver (VIII),Segmentum posterius mediale dextrum hepatis (VIII),desni anterosuperiorni segment jetre (VIII),segment VIII; desni zadnji medijalni segment (doslovno po lat.),confirmed
+Liver,Hepar,jetra,hepar,confirmed
+Gallbladder,Vesica biliaris,žučna kesa,žučni mehur; vesica fellea,confirmed
+Bile duct,Ductus biliaris,glavni žučovod,žučovod; zajednički žučni kanal; ductus choledochus,confirmed
+Pancreatic duct,Ductus pancreaticus,glavni pankreasni kanal,Virsungov kanal; glavni izvodni kanal gušterače,confirmed
+Accessory pancreatic duct,Ductus pancreaticus accessorius,pomoćni pankreasni kanal,Santorinijev kanal; pomoćni izvodni kanal gušterače,confirmed
+Pancreas,Pancreas,gušterača,pankreas,confirmed
+Epiglottis,Epiglottis,epiglotis,grkljanski poklopac; kapačna hrskavica (cartilago epiglottica),confirmed
+Trachea,Trachea,dušnik,traheja,confirmed
+Superior segmental bronchus of right lung (BVI),Bronchus segmentalis superior pulmonis dextri (BVI),gornji segmentni bronh desnog pluća (B6),DB6; apikalni segmentni bronh donjeg režnja; bronchus segmentalis superior,derived
+Lateral segmental bronchus of right lung (BIV),Bronchus segmentalis lateralis pulmonis dextri (BIV),lateralni segmentni bronh desnog pluća (B4),DB4; bočni segmentni bronh; bronchus segmentalis lateralis,derived
+Right inferior lobar bronchus,Bronchus lobaris inferior dexter,bronh za desni donji režanj,desni donji lobarni bronh; desna donja režanjska dušnica,derived
+Posterior basal segmental bronchus of right lung (BX),Bronchus segmentalis basalis posterior pulmonis dextri (BX),zadnji bazalni segmentni bronh desnog pluća (B10),DB10; posteriorni bazalni segmentni bronh; bronchus segmentalis basalis posterior,derived
+Medial basal segmental bronchus of right lung (BVII),Bronchus segmentalis basalis med. pulmonis dextri (BVII),medijalni bazalni segmentni bronh desnog pluća (B7),DB7; parakardijalni segmentni bronh; bronchus segmentalis basalis medialis (cardiacus),derived
+Lateral basal segmental bronchus of right lung (BIX),Bronchus segmentalis basalis lat. pulmonis dextri (BIX),lateralni bazalni segmentni bronh desnog pluća (B9),DB9; bočni bazalni segmentni bronh; bronchus segmentalis basalis lateralis,derived
+Anterior basal segmental bronchus of right lung (BVIII),Bronchus segmentalis basalis ant. pulmonis dextri (BVIII),prednji bazalni segmentni bronh desnog pluća (B8),DB8; bronchus segmentalis basalis anterior,derived
+Left superior lobar bronchus,Bronchus lobaris superior sinister,bronh za levi gornji režanj,levi gornji lobarni bronh; leva gornja režanjska dušnica,derived
+Apicoposterior segmental bronchus of left lung (BI+BII),Bronchus segmentalis apicopost. pulmonis sinistri (BI+BII),apikoposteriorni segmentni bronh levog pluća (B1+2),LB1+2; apikozadnji segmentni bronh; bronchus segmentalis apicoposterior,derived
+Anterior segmental bronchus of left lung (BIII),Bronchus segmentalis anterior pulmonis sinistri (BIII),prednji segmentni bronh levog pluća (B3),LB3; bronchus segmentalis anterior,derived
+Superior lingular segmental bronchus of left lung (BIV),Bronchus segm. lingularis sup. pulmonis sinistri (BIV),gornji lingularni segmentni bronh levog pluća (B4),LB4; bronchus lingularis superior,derived
+Inferior lingular segmental bronchus of left lung (BV),Bronchus segmentalis lingularis inf. pulmonis sinistri (BV),donji lingularni segmentni bronh levog pluća (B5),LB5; bronchus lingularis inferior,derived
+Superior segmental bronchus of left lung (BVI),Bronchus segmentalis superior pulmonis sinistri(bvi),gornji segmentni bronh levog pluća (B6),LB6; apikalni segmentni bronh donjeg režnja; bronchus segmentalis superior,derived
+Medial basal segmental bronchus of left lung (BVII),Bronchus segmentalis basalis med. pulmonis sinistri (BVII),medijalni bazalni segmentni bronh levog pluća (B7),LB7; bronchus segmentalis basalis medialis (cardiacus),derived
+Anterior basal segmental bronchus of left lung (BVIII),Bronchus segmentalis basalis ant. pulmonis sinistri (BVIII),prednji bazalni segmentni bronh levog pluća (B8),LB8; bronchus segmentalis basalis anterior,derived
+Left inferior lobar bronchus,Bronchus lobaris inferior sinister,bronh za levi donji režanj,levi donji lobarni bronh; leva donja režanjska dušnica,derived
+Lateral basal segmental bronchus of left lung (BIX),Bronchus segmentalis basalis lat. pulmonis sinistri (BIX),lateralni bazalni segmentni bronh levog pluća (B9),LB9; bočni bazalni segmentni bronh; bronchus segmentalis basalis lateralis,derived
+Left main bronchus,Bronchus principalis sinister,levi glavni bronh,leva glavna dušnica; levi primarni bronh,confirmed
+Anterior segmental bronchus of right lung (BIII),Bronchus segmentalis anterior pulmonis dextri (BIII),prednji segmentni bronh desnog pluća (B3),DB3; bronchus segmentalis anterior,derived
+Apical segmental bronchus of right lung (BI),Bronchus segmentalis apicalis pulmonis dextri (BI),apikalni segmentni bronh desnog pluća (B1),DB1; vršni segmentni bronh; bronchus segmentalis apicalis,derived
+Posterior segmental bronchus of right lung (BII),Bronchus segmentalis posterior pulmonis dextri (BII),zadnji segmentni bronh desnog pluća (B2),DB2; posteriorni segmentni bronh; bronchus segmentalis posterior,derived
+Right superior lobar bronchus,Bronchus lobaris superior dexter,bronh za desni gornji režanj,desni gornji lobarni bronh; desna gornja režanjska dušnica,confirmed
+Right main bronchus,Bronchus principalis dexter,desni glavni bronh,desna glavna dušnica; desni primarni bronh,confirmed
+Superior lobe of right lung,Lobus superior pulmonis dextri,gornji režanj desnog plućnog krila,desni gornji režanj; gornji režanj desnog pluća,confirmed
+Middle lobe of right lung,Lobus medius pulmonis dextri,srednji režanj desnog plućnog krila,desni srednji režanj; srednji režanj,confirmed
+Inferior lobe of right lung,Lobus inferior pulmonis dextri,donji režanj desnog plućnog krila,desni donji režanj; donji režanj desnog pluća,confirmed
+Superior lobe of left lung,Lobus superior pulmonis sinistri,gornji režanj levog plućnog krila,levi gornji režanj; gornji režanj levog pluća,confirmed
+Inferior lobe of left lung,Lobus inferior pulmonis sinistri,donji režanj levog plućnog krila,levi donji režanj; donji režanj levog pluća,confirmed
+Kidney,Ren,bubreg,ren,confirmed
+Urinary bladder,Vesica urinaria,mokraćna bešika,vesica urinaria,confirmed
+Urethra,Urethra,mokraćna cev,uretra,confirmed
+Renal pelvis,Pelvis renalis,bubrežna karlica,pelvis renalis; pijelon,confirmed
+Ureter,Ureter,mokraćovod,ureter,confirmed
+Testis,Testis,testis,semenik,confirmed
+Epididymis,Epididymis,pasemenik,epididimis,confirmed
+Ductus deferens,Ductus deferens,semevod,ductus deferens,confirmed
+Seminal gland,Glandula seminalis,semena kesica,semena vezikula; vesicula seminalis,confirmed
+Prostate,Prostata,prostata,kestenjača,confirmed
+Ejaculatory duct,Ductus ejaculatorius,ejakulatorni kanal,ductus ejaculatorius; izbacni kanal,confirmed
+Glans penis,Glans penis,glavić penisa,glans penis,confirmed
+Corpus cavernosum of penis,Corpus cavernosum penis,kavernozno telo penisa,corpus cavernosum penis; kavernozna tela,derived
+Corpus spongiosum of penis,Corpus spongiosum penis,spongiozno telo penisa,sunđerasto telo penisa; corpus spongiosum penis,confirmed
+Mesocolon,Mesocolon,mezokolon,opornjak debelog creva,confirmed
+Meso-appendix,Mesoappendix,mezoapendiks,opornjak crvuljka,confirmed
+Greater omentum,Omentum maius,veliki opornjak,veliki omentum; omentum majus,confirmed
+Lesser omentum,Omentum minus,mali opornjak,mali omentum; omentum minus,confirmed
+Adenohypophysis,Adenohypophysis,adenohipofiza,prednji režanj hipofize,confirmed
+Neurohypophysis,Neurohypophysis,neurohipofiza,zadnji režanj hipofize,confirmed
+Thyroid gland,Glandula thyreoidea,štitasta žlezda,štitna žlezda; tiroidna žlezda,confirmed
+Inferior parathyroid gland,Glandula parathyreoidea inferior,donja paraštitna žlezda,donja paraštitasta žlezda,confirmed
+Superior parathyroid gland,Glandula parathyreoidea superior,gornja paraštitna žlezda,gornja paraštitasta žlezda,confirmed
+Suprarenal gland,Glandula suprarenalis,nadbubrežna žlezda,adrenalna žlezda; glandula suprarenalis,confirmed
+Pineal gland,Glandula pinealis,epifiza,pinealna žlezda; šišarkasta žlezda,confirmed
+Middle lobar bronchus,Bronchus lobaris medius,bronh za srednji režanj,srednji lobarni bronh; srednja režanjska dušnica,confirmed
+Intermediate bronchus,Bronchus intermedius,intermedijalni bronh,intermedijerni bronh; bronchus intermedius,confirmed
+Medial segmental bronchus of right lung (BV),Bronchus segmentalis medialis pulmonis dextri (BV),medijalni segmentni bronh desnog pluća (B5),DB5; bronchus segmentalis medialis,derived
+Posterior basal segmental bronchus of left lung (BX),Bronchus segmentalis basalis posterior pulmonis sinistri (BX),zadnji bazalni segmentni bronh levog pluća (B10),LB10; posteriorni bazalni segmentni bronh; bronchus segmentalis basalis posterior,derived
+(Anteromedial basal segmental bronchus of left lung),(Bronchus segmentalis basalis anteromed. pulmonis sinistri),(anteromedijalni bazalni segmentni bronh levog pluća),LB7+8; bronchus segmentalis basalis anteromedialis,derived
+Mucosa of stomach,Tunica mucosa gastris,sluzokoža želuca,želudačna sluzokoža; tunica mucosa gastris,confirmed
+Pleura,Pleura,plućna maramica,pleura; porebrica,confirmed
+Oropharynx,Pars oralis pharyngis,usni deo ždrela,orofarinks; bukofarinks,confirmed
+Nasopharynx,Pars nasalis pharyngis,nosni deo ždrela,nazofarinks; epifarinks,confirmed
+Mucosa of nasal cavity,Tunica mucosa nasi,sluzokoža nosa,sluzokoža nosne duplje; tunica mucosa nasi,confirmed
+Laryngopharynx,Pars laryngea pharyngis,grkljanski deo ždrela,laringofarinks; hipofarinks,confirmed
+Soft palate,Palatum molle,meko nepce,palatum molle,confirmed
