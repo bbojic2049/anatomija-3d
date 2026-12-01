@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { parseCsv, fold, Names, displayName, sideText } from '../public/js/names.js';
 import { buildIndex, search } from '../public/js/search.js';
+import { correctionLinks } from '../public/js/feedback.js';
 import { buildPool, nextQuestion, Missed, isCorrectClick, termOf, regionOf, isBone, label } from '../public/js/quiz.js';
 
 const names = new Names([
@@ -142,4 +143,31 @@ test('avoid prevents the same term twice in a row', () => {
     const q = nextQuestion(pool, names, new Missed(mem()), { mode: 'find', lang: 'la', avoid: 'Femur' });
     assert.equal(q.item.en, 'Frontal bone');
   }
+});
+
+test('correction link pre-fills the issue form with the term only', () => {
+  const rec = { en: 'Femur', la: 'Os femoris' };
+  const { issue, form } = correctionLinks(rec, displayName(rec, names), 'Skelet');
+  const u = new URL(issue);
+  assert.equal(u.origin + u.pathname, 'https://github.com/bbojic2049/anatomija-3d/issues/new');
+  assert.equal(u.searchParams.get('template'), 'ispravka-naziva.yml');
+  assert.equal(u.searchParams.get('title'), 'Ispravka naziva: Os femoris');
+  assert.equal(u.searchParams.get('latin'), 'Os femoris (Femur)');
+  assert.equal(u.searchParams.get('trenutni'), 'Butna kost');
+  assert.equal(u.searchParams.get('gde'), 'Skelet');
+  assert.deepEqual([...u.searchParams.keys()].sort(), ['gde', 'latin', 'template', 'title', 'trenutni']);
+  assert.equal(form, '');
+});
+
+test('correction link: no Serbian name yet, and an optional form with pre-fill fields', () => {
+  const rec = { en: 'Radius', la: 'Radius' };
+  const cfg = { issueUrl: 'https://example.test/issues/new', issueTemplate: 't.yml',
+                formUrl: 'https://forms.example.test/r/abc?x=1', formFields: { latin: 'r1', current: null, where: 'r3' } };
+  const { issue, form } = correctionLinks(rec, displayName(rec, names), 'Skelet', cfg);
+  assert.equal(new URL(issue).searchParams.get('trenutni'), '(nema srpskog naziva)');
+  const f = new URL(form);
+  assert.equal(f.searchParams.get('x'), '1');
+  assert.equal(f.searchParams.get('r1'), 'Radius (Radius)');
+  assert.equal(f.searchParams.get('r3'), 'Skelet');
+  assert.equal([...f.searchParams.keys()].length, 3);
 });

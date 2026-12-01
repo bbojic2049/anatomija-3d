@@ -1,0 +1,40 @@
+name: Ispravka naziva
+description: Predloži ispravan srpski (ili latinski) naziv za kost, obeležje ili drugu strukturu.
+title: "Ispravka naziva: "
+labels: ["naziv"]
+body:
+  - type: markdown
+    attributes:
+      value: Hvala! Najviše pomaže kada navedeš izvor (udžbenik, izdanje, strana), jer naziv tek tada može da se označi kao potvrđen.
+  - type: input
+    id: latin
+    attributes:
+      label: Latinski naziv
+      description: Popunjava se sam kada dođeš preko veze iz alata.
+    validations:
+      required: true
+  - type: input
+    id: trenutni
+    attributes:
+      label: Naziv koji alat sada prikazuje
+  - type: input
+    id: gde
+    attributes:
+      label: Gde se nalazi
+      description: Sistem ili kost na kojoj je obeležje.
+  - type: input
+    id: predlog
+    attributes:
+      label: Ispravan naziv
+    validations:
+      required: true
+  - type: input
+    id: izvor
+    attributes:
+      label: Izvor
+      description: Udžbenik ili atlas, autor, izdanje, strana. Ako nemaš izvor, napiši na kom fakultetu se tako uči.
+      placeholder: "npr. Bošković, Anatomija čoveka, str. 45"
+  - type: textarea
+    id: napomena
+    attributes:
+      label: Napomena

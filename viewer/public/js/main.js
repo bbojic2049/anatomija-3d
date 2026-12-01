@@ -2,6 +2,7 @@
 import { Scene3D, webglAvailable } from './scene.js';
 import { parseCsv, Names, displayName, sideText } from './names.js';
 import { buildIndex, search } from './search.js';
+import { correctionLinks } from './feedback.js';
 import { REGIONS, buildPool, nextQuestion, Missed, isCorrectClick, termOf } from './quiz.js';
 
 const LAYERS = [
@@ -120,11 +121,21 @@ function landmarkListHtml(bone, activeId) {
   return `<h3>Obeležja (${list.length})</h3><ul class="lm-list">${rows}</ul>`;
 }
 
+// Small "suggest a correction" link shown next to every name's status.
+function fixHtml(d, rec) {
+  const where = rec.bone ? `${displayName(byId.get(rec.bone), names).primary} (obeležje)` : LAYER_LABEL[rec.layer];
+  const { issue, form } = correctionLinks(rec, d, where);
+  const text = d.hasSr ? 'predloži ispravku' : 'predloži naziv';
+  if (!form) return `<a class="fix" href="${esc(issue)}" target="_blank" rel="noopener">${text}</a>`;
+  return `<a class="fix" href="${esc(form)}" target="_blank" rel="noopener">${text}</a>`
+    + ` <a class="fix alt" href="${esc(issue)}" target="_blank" rel="noopener" title="Predlog preko GitHub-a">(GitHub)</a>`;
+}
+
 function statusHtml(d, rec) {
   if (d.hasSr) {
-    return `<p class="meta">Srpski naziv: ${STATUS_TEXT[d.status] || d.status}${d.alt ? ` · Takođe: ${esc(d.alt)}` : ''}</p>`;
+    return `<p class="meta">Srpski naziv: ${STATUS_TEXT[d.status] || d.status}${d.alt ? ` · Takođe: ${esc(d.alt)}` : ''} · ${fixHtml(d, rec)}</p>`;
   }
-  return rec.layer === 'skelet' || rec.bone ? '<p class="meta">Srpski naziv još nije unet.</p>' : '';
+  return `<p class="meta">Srpski naziv još nije unet. · ${fixHtml(d, rec)}</p>`;
 }
 
 // Phone layout: the info panel is a bottom sheet with a handle that collapses it.

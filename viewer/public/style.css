@@ -77,6 +77,9 @@ footer { grid-area: foot; display: flex; align-items: center; justify-content: c
 .lm-list small, #results small { display: block; color: var(--muted); font-style: italic; }
 .placeholder { color: var(--muted); }
 .link { color: var(--accent); cursor: pointer; text-decoration: underline; }
+.fix { color: var(--accent); font-size: 11px; white-space: nowrap; text-decoration: underline; text-underline-offset: 2px; }
+.fix:hover { color: #ffd08a; }
+.fix.alt { color: var(--muted); }
 
 .field { display: block; margin: 8px 0; }
 .field > span { display: block; font-size: 12px; color: var(--muted); margin-bottom: 3px; }
