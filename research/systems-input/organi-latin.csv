@@ -1,0 +1,103 @@
+﻿latin,english,group
+(Bronchus segmentalis basalis anteromed. pulmonis sinistri),(Anteromedial basal segmental bronchus of left lung),Bronchi/Tracheobronchial tree
+Bronchus segmentalis basalis ant. pulmonis sinistri (BVIII),Anterior basal segmental bronchus of left lung (BVIII),Bronchi/Tracheobronchial tree
+Bronchus segmentalis basalis ant. pulmonis dextri (BVIII),Anterior basal segmental bronchus of right lung (BVIII),Bronchi/Tracheobronchial tree
+Bronchus segmentalis anterior pulmonis sinistri (BIII),Anterior segmental bronchus of left lung (BIII),Bronchi/Tracheobronchial tree
+Bronchus segmentalis anterior pulmonis dextri (BIII),Anterior segmental bronchus of right lung (BIII),Bronchi/Tracheobronchial tree
+Bronchus segmentalis apicalis pulmonis dextri (BI),Apical segmental bronchus of right lung (BI),Bronchi/Tracheobronchial tree
+Bronchus segmentalis apicopost. pulmonis sinistri (BI+BII),Apicoposterior segmental bronchus of left lung (BI+BII),Bronchi/Tracheobronchial tree
+Bronchus segmentalis lingularis inf. pulmonis sinistri (BV),Inferior lingular segmental bronchus of left lung (BV),Bronchi/Tracheobronchial tree
+Bronchus intermedius,Intermediate bronchus,Bronchi/Tracheobronchial tree
+Bronchus segmentalis basalis lat. pulmonis sinistri (BIX),Lateral basal segmental bronchus of left lung (BIX),Bronchi/Tracheobronchial tree
+Bronchus segmentalis basalis lat. pulmonis dextri (BIX),Lateral basal segmental bronchus of right lung (BIX),Bronchi/Tracheobronchial tree
+Bronchus segmentalis lateralis pulmonis dextri (BIV),Lateral segmental bronchus of right lung (BIV),Bronchi/Tracheobronchial tree
+Bronchus lobaris inferior sinister,Left inferior lobar bronchus,Bronchi/Tracheobronchial tree
+Bronchus principalis sinister,Left main bronchus,Bronchi/Tracheobronchial tree
+Bronchus lobaris superior sinister,Left superior lobar bronchus,Bronchi/Tracheobronchial tree
+Bronchus segmentalis basalis med. pulmonis sinistri (BVII),Medial basal segmental bronchus of left lung (BVII),Bronchi/Tracheobronchial tree
+Bronchus segmentalis basalis med. pulmonis dextri (BVII),Medial basal segmental bronchus of right lung (BVII),Bronchi/Tracheobronchial tree
+Bronchus segmentalis medialis pulmonis dextri (BV),Medial segmental bronchus of right lung (BV),Bronchi/Tracheobronchial tree
+Bronchus lobaris medius,Middle lobar bronchus,Bronchi/Tracheobronchial tree
+Bronchus segmentalis basalis posterior pulmonis sinistri (BX),Posterior basal segmental bronchus of left lung (BX),Bronchi/Tracheobronchial tree
+Bronchus segmentalis basalis posterior pulmonis dextri (BX),Posterior basal segmental bronchus of right lung (BX),Bronchi/Tracheobronchial tree
+Bronchus segmentalis posterior pulmonis dextri (BII),Posterior segmental bronchus of right lung (BII),Bronchi/Tracheobronchial tree
+Bronchus lobaris inferior dexter,Right inferior lobar bronchus,Bronchi/Tracheobronchial tree
+Bronchus principalis dexter,Right main bronchus,Bronchi/Tracheobronchial tree
+Bronchus lobaris superior dexter,Right superior lobar bronchus,Bronchi/Tracheobronchial tree
+Bronchus segm. lingularis sup. pulmonis sinistri (BIV),Superior lingular segmental bronchus of left lung (BIV),Bronchi/Tracheobronchial tree
+Bronchus segmentalis superior pulmonis sinistri(bvi),Superior segmental bronchus of left lung (BVI),Bronchi/Tracheobronchial tree
+Bronchus segmentalis superior pulmonis dextri (BVI),Superior segmental bronchus of right lung (BVI),Bronchi/Tracheobronchial tree
+Colon ascendens,Ascending colon,Colon/Large intestine
+Colon descendens,Descending colon,Colon/Large intestine
+Colon sigmoideum,Sigmoid colon,Colon/Large intestine
+Colon transversum,Transverse colon,Colon/Large intestine
+Appendix vermiformis,Vermiform appendix,Colon/Large intestine
+Tunica mucosa gastris,Mucosa of stomach,Digestive canal/Digestive system
+Oesophagus,Oesophagus,Digestive canal/Digestive system
+Gaster,Stomach,Digestive canal/Digestive system
+Ductus pancreaticus accessorius,Accessory pancreatic duct,Digestive system/Visceral systems
+Segmentum anterius laterale dextrum hepatis (VI),Anterior lateral segment of liver (VI),Digestive system/Visceral systems
+Segmentum anterius mediale dextrum hepatis (V),Anterior medial segment of liver (V),Digestive system/Visceral systems
+Vesica biliaris,Gallbladder,Digestive system/Visceral systems
+Segmentum anterius laterale sinistrum hepatis (III),Left anterior lateral segment of liver (III),Digestive system/Visceral systems
+Segmentum mediale sinistrum hepatis (IV),Left medial segment of liver (IV),Digestive system/Visceral systems
+Segmentum posterius laterale sinistrum hepatis (II),Left posterior lateral segment of liver (II),Digestive system/Visceral systems
+Hepar,Liver,Digestive system/Visceral systems
+Pancreas,Pancreas,Digestive system/Visceral systems
+Ductus pancreaticus,Pancreatic duct,Digestive system/Visceral systems
+Segmentum posterius laterale dextrum hepatis (VII),Posterior lateral segment of liver (VII),Digestive system/Visceral systems
+Segmentum posterius mediale dextrum hepatis (VIII),Posterior medial segment of liver (VIII),Digestive system/Visceral systems
+Segmentum posterius hepatis (I),Posterior segment of liver (I),Digestive system/Visceral systems
+Glandula pinealis,Pineal gland,Endocrine glands/Visceral systems
+Glandula suprarenalis,Suprarenal gland,Endocrine glands/Visceral systems
+Glandula thyreoidea,Thyroid gland,Endocrine glands/Visceral systems
+Ductus biliaris,Bile duct,Extrahepatic bile ducts/Digestive system
+Adenohypophysis,Adenohypophysis,Hypophysis/Endocrine glands
+Neurohypophysis,Neurohypophysis,Hypophysis/Endocrine glands
+Epiglottis,Epiglottis,Larynx/Respiratory system
+Lobus inferior pulmonis sinistri,Inferior lobe of left lung,Left lung/Lungs
+Lobus superior pulmonis sinistri,Superior lobe of left lung,Left lung/Lungs
+(Glandula parotidea accessoria),(Accessory parotid gland),Major salivary glands/Salivary glands
+Ductus parotideus,Parotid duct,Major salivary glands/Salivary glands
+Glandula parotidea,Parotid gland,Major salivary glands/Salivary glands
+Glandula sublingualis,Sublingual gland,Major salivary glands/Salivary glands
+Ductus submandibularis,Submandibular duct,Major salivary glands/Salivary glands
+Glandula submandibularis,Submandibular gland,Major salivary glands/Salivary glands
+Ductus deferens,Ductus deferens,Male internal genitalia/Male genital system
+Ductus ejaculatorius,Ejaculatory duct,Male internal genitalia/Male genital system
+Epididymis,Epididymis,Male internal genitalia/Male genital system
+Prostata,Prostate,Male internal genitalia/Male genital system
+Glandula seminalis,Seminal gland,Male internal genitalia/Male genital system
+Testis,Testis,Male internal genitalia/Male genital system
+Gingiva,Gingiva,Mouth/Digestive system
+Palatum molle,Soft palate,Mouth/Digestive system
+Lingua,Tongue,Mouth/Digestive system
+Uvula palatina,Uvula of palate,Mouth/Digestive system
+Tunica mucosa nasi,Mucosa of nasal cavity,Nose/Respiratory system
+Glandula parathyreoidea inferior,Inferior parathyroid gland,Parathyroid glands/Endocrine glands
+Glandula parathyreoidea superior,Superior parathyroid gland,Parathyroid glands/Endocrine glands
+Corpus cavernosum penis,Corpus cavernosum of penis,Penis/Male external genitalia
+Corpus spongiosum penis,Corpus spongiosum of penis,Penis/Male external genitalia
+Glans penis,Glans penis,Penis/Male external genitalia
+Omentum maius,Greater omentum,Peritoneal structures/Abdominopelvic cavity
+Omentum minus,Lesser omentum,Peritoneal structures/Abdominopelvic cavity
+Mesoappendix,Meso-appendix,Peritoneal structures/Abdominopelvic cavity
+Mesocolon,Mesocolon,Peritoneal structures/Abdominopelvic cavity
+Pars laryngea pharyngis,Laryngopharynx,Pharynx/Digestive system
+Pars nasalis pharyngis,Nasopharynx,Pharynx/Digestive system
+Pars oralis pharyngis,Oropharynx,Pharynx/Digestive system
+Lobus inferior pulmonis dextri,Inferior lobe of right lung,Right lung/Lungs
+Lobus medius pulmonis dextri,Middle lobe of right lung,Right lung/Lungs
+Lobus superior pulmonis dextri,Superior lobe of right lung,Right lung/Lungs
+Duodenum,Duodenum,Small intestine/Digestive canal
+Jejunum,Jejunum,Small intestine/Digestive canal
+Taenia libera,Free taenia,Taeniae coli/Colon
+Taenia mesocolica,Mesocolic taenia,Taeniae coli/Colon
+Taenia omentalis,Omental taenia,Taeniae coli/Colon
+Pleura,Pleura,Thoracic cavity/Visceral systems
+Trachea,Trachea,Tracheobronchial tree/Respiratory system
+Ren,Kidney,Urinary system/Visceral systems
+Pelvis renalis,Renal pelvis,Urinary system/Visceral systems
+Ureter,Ureter,Urinary system/Visceral systems
+Urethra,Urethra,Urinary system/Visceral systems
+Vesica urinaria,Urinary bladder,Urinary system/Visceral systems

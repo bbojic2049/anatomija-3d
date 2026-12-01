@@ -6,6 +6,8 @@ Sources, in order of priority (later files are optional and used when present):
   research/skelet-strukture-latin-srpski.csv  keyed by latin + english (skeleton structures)
   research/obelezja-latin-srpski.csv          keyed by latin + english (bone landmarks)
   research/kosti-latin-srpski.csv             keyed by latin only (whole bones, checked first)
+  research/<layer>-latin-srpski.csv           keyed by english (other layers: misici, krvni, nervi,
+                                              zglobovi, organi, limfni); lowest priority
 Output columns: english, latin, serbian, alt, status
 The viewer looks names up by the English term, which is unique in Z-Anatomy.
 """
@@ -35,7 +37,9 @@ def read_csv(path):
     with open(path, encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
 
-def merge(terms, bones, structures, landmarks):
+SYSTEM_LAYERS = ("misici", "krvni", "nervi", "zglobovi", "organi", "limfni")
+
+def merge(terms, bones, structures, landmarks, systems=()):
     """terms: list of (english, latin). Returns rows for names-sr.csv.
 
     bones: rows keyed by latin. structures / landmarks: rows keyed by english.
@@ -46,7 +50,7 @@ def merge(terms, bones, structures, landmarks):
             for k in latin_keys(r["latin"]):
                 by_latin.setdefault(k, r)
     by_en = {}
-    for r in list(landmarks) + list(structures):          # structures win over landmarks
+    for r in list(systems) + list(landmarks) + list(structures):   # later lists win
         if r.get("serbian_primary"):
             by_en[fold(r["english"])] = r
     out, seen = [], set()
@@ -71,11 +75,16 @@ def main():
         S = json.load(f)
     with open(os.path.join(DATA, "landmarks.json"), encoding="utf-8") as f:
         L = json.load(f)
-    terms = [(s["en"], s["la"]) for s in S if s["layer"] == "skelet"] + [(l["en"], l["la"]) for l in L]
+    terms = ([(s["en"], s["la"]) for s in S if s["layer"] == "skelet"] + [(l["en"], l["la"]) for l in L]
+             + [(s["en"], s["la"]) for s in S if s["layer"] != "skelet"])
+    systems = []
+    for layer in SYSTEM_LAYERS:
+        systems += read_csv(os.path.join(RESEARCH, f"{layer}-latin-srpski.csv"))
     rows = merge(terms,
                  read_csv(os.path.join(RESEARCH, "kosti-latin-srpski.csv")),
                  read_csv(os.path.join(RESEARCH, "skelet-strukture-latin-srpski.csv")),
-                 read_csv(os.path.join(RESEARCH, "obelezja-latin-srpski.csv")))
+                 read_csv(os.path.join(RESEARCH, "obelezja-latin-srpski.csv")),
+                 systems)
     with open(os.path.join(DATA, "names-sr.csv"), "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["english", "latin", "serbian", "alt", "status"])
         w.writeheader()

@@ -35,5 +35,16 @@ class Merge(unittest.TestCase):
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0]["status"], "unconfirmed")
 
+    def test_system_layer_matched_by_english(self):
+        m = [{"english": "Biceps brachii", "latin": "Musculus biceps brachii", "serbian_primary": "dvoglavi mišić nadlaktice",
+              "serbian_alternative": "", "status": "confirmed"}]
+        rows = merge([("Biceps brachii", "Musculus biceps brachii")], [], [], [], m)
+        self.assertEqual(rows[0]["serbian"], "dvoglavi mišić nadlaktice")
+    def test_skeleton_wins_over_system_layer(self):
+        s = [{"english": "Head", "serbian_primary": "glava kosti", "status": "confirmed"}]
+        m = [{"english": "Head", "serbian_primary": "glava mišića", "status": "derived"}]
+        rows = merge([("Head", "Caput")], [], s, [], m)
+        self.assertEqual(rows[0]["serbian"], "glava kosti")
+
 if __name__ == "__main__":
     unittest.main()
